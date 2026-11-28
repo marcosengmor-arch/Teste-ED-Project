@@ -1,0 +1,223 @@
+{
+ "n": 1,
+ "titulo": "TRECHO 01 — 'Mounja gummy 08-03' (Drive), LEAD 0:00 → 1:18 — Jillian Michaels (avatar) e o truque da gelatina ensinado errado de propósito",
+ "inicio": "0:00",
+ "fim": "1:18",
+ "mini": [
+  {
+   "inicio": "0:00",
+   "fim": "0:20",
+   "prints": [
+    {
+     "ts": "0:00",
+     "legenda": "Abertura: Jillian Michaels (avatar, jaqueta de couro, microfone) no cenário 'REAL with Jillian Michaels', com b-roll de gelatina no canto; legenda 'forget everything'",
+     "arquivo": "t01_jillian_forget_everything_00-00-00.jpg"
+    },
+    {
+     "ts": "0:02",
+     "legenda": "B-roll: tigela com cubos de gelatina colorida; 'and heard about the gelatin trick'",
+     "arquivo": "t01_gelatina_colorida_tigela_00-00-02.jpg"
+    },
+    {
+     "ts": "0:04",
+     "legenda": "Prints de comentários ('why is no one telling the truth about this gelatin trick thing', 'wasted my money buying that expensive gelatin trick'); 'hundreds of women have been sending'",
+     "arquivo": "t01_prints_comentarios_frustracao_00-00-04.jpg"
+    },
+    {
+     "ts": "0:07",
+     "legenda": "B-roll: cubos de gelatina, pó e copo com limão; 'recipes they saw on'",
+     "arquivo": "t01_broll_gelatina_cubos_limao_00-00-07.jpg"
+    },
+    {
+     "ts": "0:09",
+     "legenda": "Logos do Facebook e do TikTok sobre o b-roll; 'Facebook and TikTok'",
+     "arquivo": "t01_logos_facebook_tiktok_00-00-09.jpg"
+    },
+    {
+     "ts": "0:12",
+     "legenda": "Tela preta; 'and the explanation is simple'",
+     "arquivo": "t01_tela_preta_explanation_00-00-12.jpg"
+    },
+    {
+     "ts": "0:14",
+     "legenda": "Jillian; 'most of these gelatin recipes are being taught the wrong way'",
+     "arquivo": "t01_jillian_recipes_wrong_way_00-00-14.jpg"
+    },
+    {
+     "ts": "0:18",
+     "legenda": "Jillian; 'just to take you to a long video'",
+     "arquivo": "t01_jillian_long_video_00-00-18.jpg"
+    }
+   ],
+   "falas": [
+    {
+     "falante": "JILLIAN MICHAELS (avatar, podcast 'REAL with Jillian Michaels')",
+     "en": "Forget everything you've seen and heard about the gelatin trick on the internet. Hundreds of women have been sending me messages over the past few weeks with the same frustration. They're trying recipes they saw on Facebook and TikTok, and they're not losing any weight. And the explanation is simple. Most of these gelatin recipes are being taught the wrong way on purpose, just to take you to a long video and sell you flour capsules at the end.",
+     "pt": "Esqueça tudo o que você viu e ouviu sobre o truque da gelatina na internet. Centenas de mulheres vêm me mandando mensagens nas últimas semanas com a mesma frustração. Elas estão testando receitas que viram no Facebook e no TikTok e não estão perdendo peso nenhum. E a explicação é simples. A maioria dessas receitas de gelatina está sendo ensinada do jeito errado de propósito, só para te levar a um vídeo longo e te vender cápsulas de farinha no final."
+    }
+   ]
+  },
+  {
+   "inicio": "0:21",
+   "fim": "0:49",
+   "prints": [
+    {
+     "ts": "0:21",
+     "legenda": "Panela com interrogação; 'when it's prepared the right way'",
+     "arquivo": "t01_panela_interrogacao_prepared_00-00-21.jpg"
+    },
+    {
+     "ts": "0:23",
+     "legenda": "Panela com interrogação; 'with the correct ingredients'",
+     "arquivo": "t01_interrogacao_correct_ingredients_00-00-23.jpg"
+    },
+    {
+     "ts": "0:25",
+     "legenda": "Mulher de top preto em PIP; 'gelatin can truly transform your body'",
+     "arquivo": "t01_mulher_asiatica_top_preto_00-00-25.jpg"
+    },
+    {
+     "ts": "0:27",
+     "legenda": "Lettering '14 POUNDS IN' sobre a mulher de top preto",
+     "arquivo": "t01_lettering_14_pounds_in_00-00-27.jpg"
+    },
+    {
+     "ts": "0:28",
+     "legenda": "Lettering '14 POUNDS IN JUST 10 DAYS'",
+     "arquivo": "t01_lettering_14_pounds_just_10_days_00-00-28.jpg"
+    },
+    {
+     "ts": "0:30",
+     "legenda": "Pó de gelatina na mão; 'because gelatin naturally contains'",
+     "arquivo": "t01_gelatina_po_mao_00-00-30.jpg"
+    },
+    {
+     "ts": "0:31",
+     "legenda": "Copo com limão e caixa de bicarbonato; 'two powerful amino acids'",
+     "arquivo": "t01_copo_limao_bicarbonato_00-00-31.jpg"
+    },
+    {
+     "ts": "0:34",
+     "legenda": "Jillian com lettering amarelo; 'glycine and proline'",
+     "arquivo": "t01_jillian_glycine_proline_00-00-34.jpg"
+    },
+    {
+     "ts": "0:35",
+     "legenda": "Cérebro 3D azul; 'act as biochemical signals'",
+     "arquivo": "t01_cerebro_3d_act_as_00-00-35.jpg"
+    },
+    {
+     "ts": "0:37",
+     "legenda": "Cérebro 3D; 'the natural activation of GLP-1 and GIP'",
+     "arquivo": "t01_cerebro_3d_natural_activation_00-00-37.jpg"
+    },
+    {
+     "ts": "0:42",
+     "legenda": "Glitch magenta na tela; 'gelatin needs to be combined'",
+     "arquivo": "t01_glitch_gelatin_needs_00-00-42.jpg"
+    },
+    {
+     "ts": "0:43",
+     "legenda": "Despejando creme na gelatina vermelha; 'combined with three specific homemade ingredients'",
+     "arquivo": "t01_despejando_creme_gelatina_vermelha_00-00-43.jpg"
+    },
+    {
+     "ts": "0:46",
+     "legenda": "Creme sobre a gelatina vermelha; 'that until now no one has shown'",
+     "arquivo": "t01_creme_gelatina_that_no_one_00-00-46.jpg"
+    },
+    {
+     "ts": "0:49",
+     "legenda": "Jillian; 'in the videos circulating online'",
+     "arquivo": "t01_jillian_videos_circulating_00-00-49.jpg"
+    }
+   ],
+   "falas": [
+    {
+     "falante": "JILLIAN MICHAELS (avatar, podcast 'REAL with Jillian Michaels')",
+     "en": "When it's prepared the right way, with the correct ingredients, gelatin can truly transform your body and help you lose at least 14 pounds in just 10 days. That happens because gelatin naturally contains 2 powerful amino acids, glycine and proline, which act as biochemical signals that support the natural activation of GLP-1 and GIP in the body. But for this to actually work, gelatin needs to be combined with 3 specific homemade ingredients that, until now, no one has shown in the videos circulating online.",
+     "pt": "Quando é preparada do jeito certo, com os ingredientes corretos, a gelatina pode transformar de verdade o seu corpo e te ajudar a perder pelo menos 14 libras em só 10 dias. Isso acontece porque a gelatina contém naturalmente 2 aminoácidos poderosos, a glicina e a prolina, que agem como sinais bioquímicos que apoiam a ativação natural do GLP-1 e do GIP no corpo. Mas, para isso funcionar de verdade, a gelatina precisa ser combinada com 3 ingredientes caseiros específicos que, até agora, ninguém mostrou nos vídeos que circulam na internet."
+    }
+   ]
+  },
+  {
+   "inicio": "0:50",
+   "fim": "1:18",
+   "prints": [
+    {
+     "ts": "0:50",
+     "legenda": "Jillian em P&B com moldura de TV; 'but doctor, which ingredients are those?'",
+     "arquivo": "t01_jillian_pb_but_doctor_00-00-50.jpg"
+    },
+    {
+     "ts": "0:52",
+     "legenda": "Jillian; 'on today's episode I'm going to reveal exactly how this works'",
+     "arquivo": "t01_jillian_on_todays_episode_00-00-52.jpg"
+    },
+    {
+     "ts": "0:57",
+     "legenda": "Fundo preto com grade; 'and walk you through the step by step of the real recipe'",
+     "arquivo": "t01_fundo_grade_step_by_step_00-00-57.jpg"
+    },
+    {
+     "ts": "1:00",
+     "legenda": "Mulher cansada à mesa em P&B com X vermelho; 'and no... there's no need for any diet at all'",
+     "arquivo": "t01_mulher_pb_x_vermelho_no_diet_00-01-00.jpg"
+    },
+    {
+     "ts": "1:04",
+     "legenda": "Panela com gelatina no fogo; 'when you use the correct gelatin recipe'",
+     "arquivo": "t01_panela_gelatina_correct_gelatin_00-01-04.jpg"
+    },
+    {
+     "ts": "1:06",
+     "legenda": "Mulher entediada diante da salada; 'there's no need for any diet at all'",
+     "arquivo": "t01_mulher_cozinha_salada_need_for_00-01-06.jpg"
+    },
+    {
+     "ts": "1:08",
+     "legenda": "Jillian; 'you can keep enjoying the foods you like without guilt'",
+     "arquivo": "t01_jillian_keep_enjoying_00-01-08.jpg"
+    },
+    {
+     "ts": "1:10",
+     "legenda": "Jillian; 'ladies, grab paper and pen'",
+     "arquivo": "t01_jillian_ladies_grab_pen_00-01-10.jpg"
+    },
+    {
+     "ts": "1:13",
+     "legenda": "Panela com gelatina; 'because if this mixture of 4 ingredients'",
+     "arquivo": "t01_panela_gelatina_because_00-01-13.jpg"
+    },
+    {
+     "ts": "1:14",
+     "legenda": "Despejando a gelatina amarela na forma; 'mixture of 4 ingredients doesn't make you lose weight'",
+     "arquivo": "t01_despejando_gelatina_forma_mixture_of_00-01-14.jpg"
+    },
+    {
+     "ts": "1:16",
+     "legenda": "Forma com gelatina amarela; 'weight, not even diets and exercise will'",
+     "arquivo": "t01_forma_gelatina_amarela_weight_00-01-16.jpg"
+    },
+    {
+     "ts": "1:18",
+     "legenda": "Jillian; 'exercise will' (fim do trecho)",
+     "arquivo": "t01_jillian_exercise_will_00-01-18.jpg"
+    }
+   ],
+   "falas": [
+    {
+     "falante": "VOZ DA ENTREVISTADORA (mulher em P&B)",
+     "en": "But doctor, which ingredients are those?",
+     "pt": "Mas, doutora, quais são esses ingredientes?"
+    },
+    {
+     "falante": "JILLIAN MICHAELS (avatar, podcast 'REAL with Jillian Michaels')",
+     "en": "On today's episode, I'm going to reveal exactly how this works, show what never appears in those internet videos, and walk you through the step-by-step of the real recipe. And no, I'm… In fact, when you use the correct gelatin recipe, there's no need for any diet at all. You can keep enjoying the foods you like without guilt. Ladies, grab paper and pen and write down this gelatin recipe. Because if this mixture of 4 ingredients doesn't make you lose weight, not even diets and exercise will.",
+     "pt": "No episódio de hoje, eu vou revelar exatamente como isso funciona, mostrar o que nunca aparece nesses vídeos da internet e te guiar pelo passo a passo da receita de verdade. E não, eu… Na verdade, quando você usa a receita correta da gelatina, não precisa de dieta nenhuma. Você pode continuar curtindo as comidas de que gosta, sem culpa. Senhoras, peguem papel e caneta e anotem esta receita da gelatina. Porque, se esta mistura de 4 ingredientes não te fizer emagrecer, nem dieta nem exercício vão fazer."
+    }
+   ]
+  }
+ ],
+ "fonte_trecho": "Vídeo 'Mounja gummy 08-03.mp4' (Drive, 1:18:52 no total, 1280x720 horizontal), trecho 0:00 → 1:18. Cenário do podcast 'REAL with Jillian Michaels' (avatar). Ao 0:50 entra uma voz feminina perguntando 'But doctor, which ingredients are those?' sobre a imagem da Jillian em P&B. Correções de ASR: 'flower capsules' → 'flour capsules' (cápsulas de farinha); 'And no, I'm In fact' pontuado como corte ('And no, I'm… In fact')."
+}

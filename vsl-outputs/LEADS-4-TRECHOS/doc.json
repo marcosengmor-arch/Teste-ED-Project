@@ -1,0 +1,2261 @@
+{
+ "titulo": "LEADS — 4 TRECHOS DE VSL (Mounja gummy, Leanzene, SodaSlim, LeafTide) — Transcrição EN + Tradução PT-BR + Prints",
+ "fonte": "Fonte: 4 vídeos do Drive, cada um extraído só no intervalo pedido: TRECHO 01 'Mounja gummy 08-03' (0:00 → 1:18), TRECHO 02 'Leanzene - VSL' (0:00 → 6:13), TRECHO 03 'SodaSlim 27/07' (0:00 → 5:32), TRECHO 04 'LeafTide 23/09' (0:00 → 2:31). Transcrição: AssemblyAI (speaker labels), falantes conferidos pelos frames. Tradução fiel: nomes, marcas, valores em dólares, libras e referências dos EUA mantidos como falados. Cada trecho é um bloco numerado; os mini-blocos trazem o intervalo de tempo dentro do vídeo de origem.",
+ "nota_prints": "Timing: cada mini-bloco traz o intervalo x → y em que a fala acontece no vídeo de origem. Prints: frames dos momentos mais importantes (letterings, provas, personagens, produto), nomeados tNN_descricao_HH-MM-SS.jpg na pasta frames/ (tNN = número do trecho).",
+ "correcoes_asr": "TRECHO 01: Vídeo 'Mounja gummy 08-03.mp4' (Drive, 1:18:52 no total, 1280x720 horizontal), trecho 0:00 → 1:18. Cenário do podcast 'REAL with Jillian Michaels' (avatar). Ao 0:50 entra uma voz feminina perguntando 'But doctor, which ingredients are those?' sobre a imagem da Jillian em P&B. Correções de ASR: 'flower capsules' → 'flour capsules' (cápsulas de farinha); 'And no, I'm In fact' pontuado como corte ('And no, I'm… In fact').\nTRECHO 02: Vídeo 'Leanzene - VSL.mp4' (Drive, 54:13 no total, 1280x720 horizontal), trecho 0:00 → 6:13. Dois cenários da Dra. Jen Ashton (avatar): regata branca com b-roll lateral (0:00 → 1:27) e blusa preta em fundo azul (1:28 em diante). Avatares de Melissa McCarthy (Kelly Clarkson Show) e Kelly Osbourne (live no Instagram), mais 2 depoimentos. Correções de ASR: 'I'm about to call the cops' mantido como falado (legenda 'I'M ABOUT TO CALL THE COPS ON'); 'Dr.' + 'Jen Ashton' unidos; cortes de edição em 0:53 ('including some… you see in the media') e 3:27 ('if you do it exactly the… If you follow'); 'slowly murdering your metabolism' (áudio) x legenda 'SLOWLY MASTERING YOUR METABOLISM': mantido o áudio; o trecho termina no meio da frase ('and then let…').\nTRECHO 03: Vídeo 'SodaSlim 27/07.mp4' (Drive, 47:19 no total, 576x720 vertical), trecho 0:00 → 5:32. Áudio transcrito a partir de um arquivo de áudio da lead (o Drive devolveu 'Quota exceeded' ao servidor de transcrição). Avatares: Dra. Ania (blazer azul claro, bandeja com bicarbonato Arm & Hammer e limão, fundo de outono), Oprah Winfrey (jardim), Dra. Jennifer Ashton (tela dividida), Adele; depoimentos de mulher com bebê, mulher de regata preta, demonstração com copos e 'mãe' loira (montagem com outras mulheres). Correções de ASR: 'Dr. Anya' → Dra. Ania; 'COVID of every newspaper' → 'cover'; a frase cortada em 1:32 ('I didn't have to change anything about my…') atribuída à Mulher 2 e separada da fala da Dra. Ania; 'Hi, I'm Dr. Jennifer Ashton' atribuído à Dra. Jennifer Ashton; o trecho termina na entrada do clipe da entrevista com a Oprah (estúdio 'Jenna').\nTRECHO 04: Vídeo 'LeafTide 23/09' (Drive, 1:03:03 no total, 576x720 vertical), trecho 0:00 → 2:31. Avatares: Oprah (podcast, abertura), Dra. Rhonda Patrick (regata verde, bancada com matcha, vinagre de maçã, sal rosa e limões), Melissa McCarthy (selfie de óculos escuros e cozinha), Kelly Clarkson, Rebel Wilson, Adele e Serena Williams com copos de matcha. Mesma estrutura do trecho 03 (SodaSlim) com o produto trocado: matcha no lugar do bicarbonato. Correções de ASR: 'Dr.' + 'Rhonda Patrick' unidos; 'online, online' deduplicado; o trecho termina no meio da frase ('just how simple this really…').",
+ "falantes": [
+  "JILLIAN MICHAELS (avatar, podcast 'REAL with Jillian Michaels')",
+  "VOZ DA ENTREVISTADORA (mulher em P&B)",
+  "DRA. JEN ASHTON (avatar)",
+  "MELISSA McCARTHY (avatar, Kelly Clarkson Show)",
+  "KELLY OSBOURNE (avatar, live no Instagram)",
+  "MULHER 1 (depoimento, cabelo cacheado, 2º filho)",
+  "MULHER 2 (depoimento, loira, 3 semanas)",
+  "MULHER 1 (UGC, com bebê)",
+  "DRA. ANIA (avatar, blazer azul claro, 'obesity specialist from Yale')",
+  "OPRAH WINFREY (avatar)",
+  "MULHER 2 (depoimento, regata preta)",
+  "MULHER 3 (demonstração com os copos)",
+  "DRA. JENNIFER ASHTON (avatar)",
+  "MÃE (depoimento, loira, pós-menopausa)",
+  "OPRAH WINFREY (avatar, podcast)",
+  "DRA. RHONDA PATRICK (avatar, regata verde, bancada com matcha)",
+  "MELISSA McCARTHY (avatar, óculos escuros, selfie)"
+ ],
+ "frames_dir": "VSL-Pipeline-LEADS4/frames",
+ "img_width_in": 2.35,
+ "blocos": [
+  {
+   "n": 1,
+   "titulo": "TRECHO 01 — 'Mounja gummy 08-03' (Drive), LEAD 0:00 → 1:18 — Jillian Michaels (avatar) e o truque da gelatina ensinado errado de propósito",
+   "inicio": "0:00",
+   "fim": "1:18",
+   "mini": [
+    {
+     "inicio": "0:00",
+     "fim": "0:20",
+     "prints": [
+      {
+       "ts": "0:00",
+       "legenda": "Abertura: Jillian Michaels (avatar, jaqueta de couro, microfone) no cenário 'REAL with Jillian Michaels', com b-roll de gelatina no canto; legenda 'forget everything'",
+       "arquivo": "t01_jillian_forget_everything_00-00-00.jpg"
+      },
+      {
+       "ts": "0:02",
+       "legenda": "B-roll: tigela com cubos de gelatina colorida; 'and heard about the gelatin trick'",
+       "arquivo": "t01_gelatina_colorida_tigela_00-00-02.jpg"
+      },
+      {
+       "ts": "0:04",
+       "legenda": "Prints de comentários ('why is no one telling the truth about this gelatin trick thing', 'wasted my money buying that expensive gelatin trick'); 'hundreds of women have been sending'",
+       "arquivo": "t01_prints_comentarios_frustracao_00-00-04.jpg"
+      },
+      {
+       "ts": "0:07",
+       "legenda": "B-roll: cubos de gelatina, pó e copo com limão; 'recipes they saw on'",
+       "arquivo": "t01_broll_gelatina_cubos_limao_00-00-07.jpg"
+      },
+      {
+       "ts": "0:09",
+       "legenda": "Logos do Facebook e do TikTok sobre o b-roll; 'Facebook and TikTok'",
+       "arquivo": "t01_logos_facebook_tiktok_00-00-09.jpg"
+      },
+      {
+       "ts": "0:12",
+       "legenda": "Tela preta; 'and the explanation is simple'",
+       "arquivo": "t01_tela_preta_explanation_00-00-12.jpg"
+      },
+      {
+       "ts": "0:14",
+       "legenda": "Jillian; 'most of these gelatin recipes are being taught the wrong way'",
+       "arquivo": "t01_jillian_recipes_wrong_way_00-00-14.jpg"
+      },
+      {
+       "ts": "0:18",
+       "legenda": "Jillian; 'just to take you to a long video'",
+       "arquivo": "t01_jillian_long_video_00-00-18.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "JILLIAN MICHAELS (avatar, podcast 'REAL with Jillian Michaels')",
+       "en": "Forget everything you've seen and heard about the gelatin trick on the internet. Hundreds of women have been sending me messages over the past few weeks with the same frustration. They're trying recipes they saw on Facebook and TikTok, and they're not losing any weight. And the explanation is simple. Most of these gelatin recipes are being taught the wrong way on purpose, just to take you to a long video and sell you flour capsules at the end.",
+       "pt": "Esqueça tudo o que você viu e ouviu sobre o truque da gelatina na internet. Centenas de mulheres vêm me mandando mensagens nas últimas semanas com a mesma frustração. Elas estão testando receitas que viram no Facebook e no TikTok e não estão perdendo peso nenhum. E a explicação é simples. A maioria dessas receitas de gelatina está sendo ensinada do jeito errado de propósito, só para te levar a um vídeo longo e te vender cápsulas de farinha no final."
+      }
+     ]
+    },
+    {
+     "inicio": "0:21",
+     "fim": "0:49",
+     "prints": [
+      {
+       "ts": "0:21",
+       "legenda": "Panela com interrogação; 'when it's prepared the right way'",
+       "arquivo": "t01_panela_interrogacao_prepared_00-00-21.jpg"
+      },
+      {
+       "ts": "0:23",
+       "legenda": "Panela com interrogação; 'with the correct ingredients'",
+       "arquivo": "t01_interrogacao_correct_ingredients_00-00-23.jpg"
+      },
+      {
+       "ts": "0:25",
+       "legenda": "Mulher de top preto em PIP; 'gelatin can truly transform your body'",
+       "arquivo": "t01_mulher_asiatica_top_preto_00-00-25.jpg"
+      },
+      {
+       "ts": "0:27",
+       "legenda": "Lettering '14 POUNDS IN' sobre a mulher de top preto",
+       "arquivo": "t01_lettering_14_pounds_in_00-00-27.jpg"
+      },
+      {
+       "ts": "0:28",
+       "legenda": "Lettering '14 POUNDS IN JUST 10 DAYS'",
+       "arquivo": "t01_lettering_14_pounds_just_10_days_00-00-28.jpg"
+      },
+      {
+       "ts": "0:30",
+       "legenda": "Pó de gelatina na mão; 'because gelatin naturally contains'",
+       "arquivo": "t01_gelatina_po_mao_00-00-30.jpg"
+      },
+      {
+       "ts": "0:31",
+       "legenda": "Copo com limão e caixa de bicarbonato; 'two powerful amino acids'",
+       "arquivo": "t01_copo_limao_bicarbonato_00-00-31.jpg"
+      },
+      {
+       "ts": "0:34",
+       "legenda": "Jillian com lettering amarelo; 'glycine and proline'",
+       "arquivo": "t01_jillian_glycine_proline_00-00-34.jpg"
+      },
+      {
+       "ts": "0:35",
+       "legenda": "Cérebro 3D azul; 'act as biochemical signals'",
+       "arquivo": "t01_cerebro_3d_act_as_00-00-35.jpg"
+      },
+      {
+       "ts": "0:37",
+       "legenda": "Cérebro 3D; 'the natural activation of GLP-1 and GIP'",
+       "arquivo": "t01_cerebro_3d_natural_activation_00-00-37.jpg"
+      },
+      {
+       "ts": "0:42",
+       "legenda": "Glitch magenta na tela; 'gelatin needs to be combined'",
+       "arquivo": "t01_glitch_gelatin_needs_00-00-42.jpg"
+      },
+      {
+       "ts": "0:43",
+       "legenda": "Despejando creme na gelatina vermelha; 'combined with three specific homemade ingredients'",
+       "arquivo": "t01_despejando_creme_gelatina_vermelha_00-00-43.jpg"
+      },
+      {
+       "ts": "0:46",
+       "legenda": "Creme sobre a gelatina vermelha; 'that until now no one has shown'",
+       "arquivo": "t01_creme_gelatina_that_no_one_00-00-46.jpg"
+      },
+      {
+       "ts": "0:49",
+       "legenda": "Jillian; 'in the videos circulating online'",
+       "arquivo": "t01_jillian_videos_circulating_00-00-49.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "JILLIAN MICHAELS (avatar, podcast 'REAL with Jillian Michaels')",
+       "en": "When it's prepared the right way, with the correct ingredients, gelatin can truly transform your body and help you lose at least 14 pounds in just 10 days. That happens because gelatin naturally contains 2 powerful amino acids, glycine and proline, which act as biochemical signals that support the natural activation of GLP-1 and GIP in the body. But for this to actually work, gelatin needs to be combined with 3 specific homemade ingredients that, until now, no one has shown in the videos circulating online.",
+       "pt": "Quando é preparada do jeito certo, com os ingredientes corretos, a gelatina pode transformar de verdade o seu corpo e te ajudar a perder pelo menos 14 libras em só 10 dias. Isso acontece porque a gelatina contém naturalmente 2 aminoácidos poderosos, a glicina e a prolina, que agem como sinais bioquímicos que apoiam a ativação natural do GLP-1 e do GIP no corpo. Mas, para isso funcionar de verdade, a gelatina precisa ser combinada com 3 ingredientes caseiros específicos que, até agora, ninguém mostrou nos vídeos que circulam na internet."
+      }
+     ]
+    },
+    {
+     "inicio": "0:50",
+     "fim": "1:18",
+     "prints": [
+      {
+       "ts": "0:50",
+       "legenda": "Jillian em P&B com moldura de TV; 'but doctor, which ingredients are those?'",
+       "arquivo": "t01_jillian_pb_but_doctor_00-00-50.jpg"
+      },
+      {
+       "ts": "0:52",
+       "legenda": "Jillian; 'on today's episode I'm going to reveal exactly how this works'",
+       "arquivo": "t01_jillian_on_todays_episode_00-00-52.jpg"
+      },
+      {
+       "ts": "0:57",
+       "legenda": "Fundo preto com grade; 'and walk you through the step by step of the real recipe'",
+       "arquivo": "t01_fundo_grade_step_by_step_00-00-57.jpg"
+      },
+      {
+       "ts": "1:00",
+       "legenda": "Mulher cansada à mesa em P&B com X vermelho; 'and no... there's no need for any diet at all'",
+       "arquivo": "t01_mulher_pb_x_vermelho_no_diet_00-01-00.jpg"
+      },
+      {
+       "ts": "1:04",
+       "legenda": "Panela com gelatina no fogo; 'when you use the correct gelatin recipe'",
+       "arquivo": "t01_panela_gelatina_correct_gelatin_00-01-04.jpg"
+      },
+      {
+       "ts": "1:06",
+       "legenda": "Mulher entediada diante da salada; 'there's no need for any diet at all'",
+       "arquivo": "t01_mulher_cozinha_salada_need_for_00-01-06.jpg"
+      },
+      {
+       "ts": "1:08",
+       "legenda": "Jillian; 'you can keep enjoying the foods you like without guilt'",
+       "arquivo": "t01_jillian_keep_enjoying_00-01-08.jpg"
+      },
+      {
+       "ts": "1:10",
+       "legenda": "Jillian; 'ladies, grab paper and pen'",
+       "arquivo": "t01_jillian_ladies_grab_pen_00-01-10.jpg"
+      },
+      {
+       "ts": "1:13",
+       "legenda": "Panela com gelatina; 'because if this mixture of 4 ingredients'",
+       "arquivo": "t01_panela_gelatina_because_00-01-13.jpg"
+      },
+      {
+       "ts": "1:14",
+       "legenda": "Despejando a gelatina amarela na forma; 'mixture of 4 ingredients doesn't make you lose weight'",
+       "arquivo": "t01_despejando_gelatina_forma_mixture_of_00-01-14.jpg"
+      },
+      {
+       "ts": "1:16",
+       "legenda": "Forma com gelatina amarela; 'weight, not even diets and exercise will'",
+       "arquivo": "t01_forma_gelatina_amarela_weight_00-01-16.jpg"
+      },
+      {
+       "ts": "1:18",
+       "legenda": "Jillian; 'exercise will' (fim do trecho)",
+       "arquivo": "t01_jillian_exercise_will_00-01-18.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "VOZ DA ENTREVISTADORA (mulher em P&B)",
+       "en": "But doctor, which ingredients are those?",
+       "pt": "Mas, doutora, quais são esses ingredientes?"
+      },
+      {
+       "falante": "JILLIAN MICHAELS (avatar, podcast 'REAL with Jillian Michaels')",
+       "en": "On today's episode, I'm going to reveal exactly how this works, show what never appears in those internet videos, and walk you through the step-by-step of the real recipe. And no, I'm… In fact, when you use the correct gelatin recipe, there's no need for any diet at all. You can keep enjoying the foods you like without guilt. Ladies, grab paper and pen and write down this gelatin recipe. Because if this mixture of 4 ingredients doesn't make you lose weight, not even diets and exercise will.",
+       "pt": "No episódio de hoje, eu vou revelar exatamente como isso funciona, mostrar o que nunca aparece nesses vídeos da internet e te guiar pelo passo a passo da receita de verdade. E não, eu… Na verdade, quando você usa a receita correta da gelatina, não precisa de dieta nenhuma. Você pode continuar curtindo as comidas de que gosta, sem culpa. Senhoras, peguem papel e caneta e anotem esta receita da gelatina. Porque, se esta mistura de 4 ingredientes não te fizer emagrecer, nem dieta nem exercício vão fazer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "TRECHO 02 — 'Leanzene - VSL' (Drive), LEAD 0:00 → 6:13 — Dra. Jen Ashton (avatar): o episódio do Today Show apagado e a verdadeira receita da gelatina salgada",
+   "inicio": "0:00",
+   "fim": "6:13",
+   "mini": [
+    {
+     "inicio": "0:00",
+     "fim": "0:38",
+     "prints": [
+      {
+       "ts": "0:00",
+       "legenda": "Abertura: Dra. Jen Ashton (avatar, regata branca) com b-roll do Today Show e gelatina; legenda 'A few years ago, I was invited to'",
+       "arquivo": "t02_jen_ashton_today_show_abertura_00-00-00.jpg"
+      },
+      {
+       "ts": "0:03",
+       "legenda": "Jen no estúdio do Today (b-roll); 'participate in the Today Show and I decided to share something'",
+       "arquivo": "t02_today_show_decided_to_share_00-00-03.jpg"
+      },
+      {
+       "ts": "0:07",
+       "legenda": "Mulher antes e depois com '270' riscado; 'I revealed how a woman went from'",
+       "arquivo": "t02_270_para_130_mulher_00-00-07.jpg"
+      },
+      {
+       "ts": "0:10",
+       "legenda": "'270' riscado e '130' em verde; '270 pounds to 130 pounds'",
+       "arquivo": "t02_270_130_verde_00-00-10.jpg"
+      },
+      {
+       "ts": "0:13",
+       "legenda": "Gelatina vermelha sendo cortada; 'in about 60 days'",
+       "arquivo": "t02_gelatina_vermelha_60_days_00-00-13.jpg"
+      },
+      {
+       "ts": "0:15",
+       "legenda": "Lettering 'Gelatin BASED Method'",
+       "arquivo": "t02_gelatin_based_method_lettering_00-00-15.jpg"
+      },
+      {
+       "ts": "0:17",
+       "legenda": "B-roll do Today Show; 'The episode aired'",
+       "arquivo": "t02_today_show_episode_aired_00-00-17.jpg"
+      },
+      {
+       "ts": "0:21",
+       "legenda": "Tela com glitch colorido; 'it just vanished'",
+       "arquivo": "t02_glitch_it_just_vanished_00-00-21.jpg"
+      },
+      {
+       "ts": "0:22",
+       "legenda": "Jen com 'NO SIGNAL' ao lado; 'It was taken down from everywhere'",
+       "arquivo": "t02_no_signal_taken_down_00-00-22.jpg"
+      },
+      {
+       "ts": "0:24",
+       "legenda": "Jen com tela de ruído; 'all platforms, all links'",
+       "arquivo": "t02_all_platforms_all_links_00-00-24.jpg"
+      },
+      {
+       "ts": "0:26",
+       "legenda": "Jen com Rebel Wilson ao lado; 'as if someone had pressed a button'",
+       "arquivo": "t02_rebel_wilson_pressed_a_button_00-00-26.jpg"
+      },
+      {
+       "ts": "0:28",
+       "legenda": "Jen com mulher de biquíni vermelho; 'to erase it from the internet'",
+       "arquivo": "t02_mulher_biquini_erase_internet_00-00-28.jpg"
+      },
+      {
+       "ts": "0:29",
+       "legenda": "Jen com Melissa McCarthy de preto; 'as if someone didn't want people to see it'",
+       "arquivo": "t02_melissa_mccarthy_want_people_00-00-29.jpg"
+      },
+      {
+       "ts": "0:31",
+       "legenda": "Jen com Kelly Osbourne de cabelo roxo; 'And after that, total silence'",
+       "arquivo": "t02_kelly_osbourne_total_silence_00-00-31.jpg"
+      },
+      {
+       "ts": "0:33",
+       "legenda": "Gelatina roxa na forma 'HORTIFRUTI' com foto '-17 lbs'; 'For years, I didn't hear anyone talk about'",
+       "arquivo": "t02_gelatina_hortifruti_17_lbs_00-00-33.jpg"
+      },
+      {
+       "ts": "0:37",
+       "legenda": "Gelatina com vinagre Bragg e bicarbonato; 'No mentions, no reports, nothing'",
+       "arquivo": "t02_gelatina_bragg_bicarbonato_00-00-37.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. JEN ASHTON (avatar)",
+       "en": "A few years ago, I was invited to participate in the Today Show, and I decided to share something that almost no one knew about until then. I revealed how a woman went from 270 pounds to 130 pounds in about 60 days using a simple gelatin-based method. The episode aired, and in less than 48 hours, it just vanished. It was taken down from everywhere. All platforms, all links. As if someone had pressed a button to erase it from the internet, as if someone didn't want people to see it. And after that, total silence. For years, I didn't hear anyone talk about that gelatin trick again. No mentions, no reports, nothing.",
+       "pt": "Alguns anos atrás, eu fui convidada a participar do Today Show e decidi compartilhar uma coisa que quase ninguém conhecia até então. Eu revelei como uma mulher foi de 270 libras para 130 libras em cerca de 60 dias usando um método simples à base de gelatina. O episódio foi ao ar e, em menos de 48 horas, simplesmente sumiu. Foi tirado do ar de todos os lugares. Todas as plataformas, todos os links. Como se alguém tivesse apertado um botão para apagar da internet, como se alguém não quisesse que as pessoas vissem. E depois disso, silêncio total. Por anos, eu não ouvi ninguém falar daquele truque da gelatina de novo. Nenhuma menção, nenhuma reportagem, nada."
+      }
+     ]
+    },
+    {
+     "inicio": "0:39",
+     "fim": "1:27",
+     "prints": [
+      {
+       "ts": "0:40",
+       "legenda": "Jen entre jarra Pyrex e mulher com jeans 'Size 20'; 'But now, in 2026'",
+       "arquivo": "t02_jen_pyrex_size_20_but_now_2026_00-00-40.jpg"
+      },
+      {
+       "ts": "0:44",
+       "legenda": "Jen com mulher 'Size 4'; 'I finally decided to come forward again'",
+       "arquivo": "t02_jen_size_4_come_forward_00-00-44.jpg"
+      },
+      {
+       "ts": "0:47",
+       "legenda": "Lettering 'EVERYTHING'; 'and explain everything'",
+       "arquivo": "t02_everything_lettering_00-00-47.jpg"
+      },
+      {
+       "ts": "0:49",
+       "legenda": "Tela 'NO SIGNAL' estilo VHS; 'even knowing there's a real risk'",
+       "arquivo": "t02_no_signal_vhs_real_risk_00-00-49.jpg"
+      },
+      {
+       "ts": "0:52",
+       "legenda": "'NO SIGNAL'; 'that they might try to take this video down again'",
+       "arquivo": "t02_no_signal_take_this_video_down_00-00-52.jpg"
+      },
+      {
+       "ts": "0:53",
+       "legenda": "Jen entre Oprah e Melissa McCarthy; 'so many celebrities, including some'",
+       "arquivo": "t02_oprah_melissa_so_many_celebrities_00-00-53.jpg"
+      },
+      {
+       "ts": "0:58",
+       "legenda": "Jen com Melissa McCarthy de azul; 'use this method in secret'",
+       "arquivo": "t02_melissa_azul_use_in_secret_00-00-58.jpg"
+      },
+      {
+       "ts": "1:01",
+       "legenda": "Jen com Oprah de roxo; 'while claiming publicly'",
+       "arquivo": "t02_oprah_roxo_claiming_publicly_00-01-01.jpg"
+      },
+      {
+       "ts": "1:03",
+       "legenda": "Oprah de roxo e Melissa; 'it was Ozempic or Mounjaro'",
+       "arquivo": "t02_oprah_ozempic_or_mounjaro_00-01-03.jpg"
+      },
+      {
+       "ts": "1:05",
+       "legenda": "Jen com corpo anatômico cheio de gordura amarela; 'why your doctor has probably never mentioned this'",
+       "arquivo": "t02_anatomia_gordura_amarela_doctor_00-01-05.jpg"
+      },
+      {
+       "ts": "1:09",
+       "legenda": "Corpo anatômico com gordura; 'even though it works'",
+       "arquivo": "t02_anatomia_gordura_even_though_works_00-01-09.jpg"
+      },
+      {
+       "ts": "1:11",
+       "legenda": "Jen entre barriga obesa e mulher obesa no mercado; 'it has absolutely nothing to do with your health'",
+       "arquivo": "t02_barriga_obesa_nothing_to_do_00-01-11.jpg"
+      },
+      {
+       "ts": "1:15",
+       "legenda": "Jen com jarra Pyrex e gelatina; 'So watch this video until the end'",
+       "arquivo": "t02_jen_pyrex_watch_this_video_00-01-15.jpg"
+      },
+      {
+       "ts": "1:20",
+       "legenda": "Gelatina vermelha na jarra Pyrex; 'in under 30 seconds'",
+       "arquivo": "t02_gelatina_vermelha_pyrex_under_30s_00-01-20.jpg"
+      },
+      {
+       "ts": "1:26",
+       "legenda": "Jen com gelatina; 'that you probably already have at home right now'",
+       "arquivo": "t02_gelatina_pyrex_at_home_right_now_00-01-26.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. JEN ASHTON (avatar)",
+       "en": "But now, in 2026, after 7 years of silence, I've finally decided to come forward again and explain everything. Even knowing there's a real risk that they might try to take this video down again. Because in this video, you'll understand why so many celebrities, including some you see in the media every day, use this method in secret, while claiming publicly it was Ozempic or Mounjaro. You'll also understand why your doctor has probably never mentioned this to you, even though it works. And even though it has absolutely nothing to do with your health. So, watch this video until the end. Because I'm gonna show you exactly how to prepare this gelatin method in your own kitchen in under 30 seconds, using simple ingredients that you probably already have at home right now.",
+       "pt": "Mas agora, em 2026, depois de 7 anos de silêncio, eu finalmente decidi vir a público de novo e explicar tudo. Mesmo sabendo que existe um risco real de tentarem derrubar este vídeo de novo. Porque, neste vídeo, você vai entender por que tantas celebridades, incluindo algumas que você vê na mídia todo dia, usam esse método em segredo, enquanto dizem publicamente que foi Ozempic ou Mounjaro. Você também vai entender por que o seu médico provavelmente nunca te falou disso, mesmo funcionando. E mesmo não tendo absolutamente nada a ver com a sua saúde. Então, assista a este vídeo até o fim. Porque eu vou te mostrar exatamente como preparar esse método da gelatina na sua própria cozinha em menos de 30 segundos, usando ingredientes simples que você provavelmente já tem em casa agora mesmo."
+      }
+     ]
+    },
+    {
+     "inicio": "1:28",
+     "fim": "2:03",
+     "prints": [
+      {
+       "ts": "1:28",
+       "legenda": "Cubos de gelatina vermelha e amarela; 'I'm about to call the cops'",
+       "arquivo": "t02_cubos_gelatina_call_the_cops_00-01-28.jpg"
+      },
+      {
+       "ts": "1:29",
+       "legenda": "Jen (blusa preta) com gelatina em forma de gelo; 'drop the bomb on anyone who keeps teaching'",
+       "arquivo": "t02_jen_preta_drop_the_bomb_00-01-29.jpg"
+      },
+      {
+       "ts": "1:31",
+       "legenda": "Homem de barba com gelatina; 'THE PINK GELATIN TRICK'",
+       "arquivo": "t02_homem_barba_pink_gelatin_trick_00-01-31.jpg"
+      },
+      {
+       "ts": "1:33",
+       "legenda": "Homem; 'THE WRONG WAY ON TIKTOK'",
+       "arquivo": "t02_homem_wrong_way_on_tiktok_00-01-33.jpg"
+      },
+      {
+       "ts": "1:35",
+       "legenda": "Jen com cubos; lettering 'GELATIN TRICK'",
+       "arquivo": "t02_jen_gelatin_trick_lettering_00-01-35.jpg"
+      },
+      {
+       "ts": "1:37",
+       "legenda": "Jen com mulher comendo gelatina; 'THE WAY THEY'RE TEACHING IT ONLINE, LET ME TELL YOU RIGHT NOW'",
+       "arquivo": "t02_jen_the_way_theyre_teaching_00-01-37.jpg"
+      },
+      {
+       "ts": "1:39",
+       "legenda": "Cartela 'IT'S NOT GOING TO WORK'",
+       "arquivo": "t02_its_not_going_to_work_00-01-39.jpg"
+      },
+      {
+       "ts": "1:40",
+       "legenda": "Gelatina vermelha e verde; 'REVOLUTIONARY weight loss discovery'",
+       "arquivo": "t02_gelatina_vermelha_verde_revolutionary_00-01-40.jpg"
+      },
+      {
+       "ts": "1:45",
+       "legenda": "Lettering '30 MILLION VIEWS ON'",
+       "arquivo": "t02_30_million_views_on_00-01-45.jpg"
+      },
+      {
+       "ts": "1:47",
+       "legenda": "Lettering com logo do TikTok",
+       "arquivo": "t02_30_million_tiktok_logo_00-01-47.jpg"
+      },
+      {
+       "ts": "1:48",
+       "legenda": "Jen (blusa preta, bancada) em fundo azul; 'THIS RECIPE USED TO BE A SECRET'",
+       "arquivo": "t02_jen_fundo_azul_secret_00-01-48.jpg"
+      },
+      {
+       "ts": "1:51",
+       "legenda": "Lettering 'IN THE AGENDA PROGRAM'",
+       "arquivo": "t02_in_the_agenda_program_00-01-51.jpg"
+      },
+      {
+       "ts": "1:53",
+       "legenda": "Jen com duas mulheres mostrando jeans largos; 'OVER 35 POUNDS IN JUST 1 MONTH'",
+       "arquivo": "t02_mulheres_jeans_over_35_pounds_00-01-53.jpg"
+      },
+      {
+       "ts": "1:57",
+       "legenda": "Jen com mulher 'watch me lose 50lbs'; 'without dieting, without hitting the gym'",
+       "arquivo": "t02_watch_me_lose_50lbs_00-01-57.jpg"
+      },
+      {
+       "ts": "2:02",
+       "legenda": "Lettering 'the reCIPe FINALLY LeAKed' com mulher de jeans largo",
+       "arquivo": "t02_the_recipe_finally_leaked_00-02-02.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. JEN ASHTON (avatar)",
+       "en": "I'm about to call the cops. I'm going to drop the bomb on anyone who keeps teaching the pink gelatin trick the wrong way on TikTok. And if you're doing this gelatin trick the way they're teaching it online, let me tell you right now, it's not going to work. What started as a revolutionary weight loss discovery has turned into just another internet fad with over 30 million views on TikTok. This recipe used to be a secret exclusive to my patients in the Agenda program, but after most of them lost over 35 pounds in just 1 month without dieting, without hitting the gym, and without injecting Ozempic or Mounjaro, the recipe finally leaked.",
+       "pt": "Eu estou prestes a chamar a polícia. Eu vou soltar a bomba em cima de quem continua ensinando o truque da gelatina rosa do jeito errado no TikTok. E, se você está fazendo esse truque da gelatina do jeito que estão ensinando na internet, deixa eu te dizer agora mesmo: não vai funcionar. O que começou como uma descoberta revolucionária para emagrecer virou só mais um modismo de internet com mais de 30 milhões de visualizações no TikTok. Esta receita costumava ser um segredo exclusivo das minhas pacientes no programa Agenda, mas, depois que a maioria delas perdeu mais de 35 libras em só 1 mês sem dieta, sem academia e sem injetar Ozempic ou Mounjaro, a receita finalmente vazou."
+      }
+     ]
+    },
+    {
+     "inicio": "2:04",
+     "fim": "2:30",
+     "prints": [
+      {
+       "ts": "2:04",
+       "legenda": "Mulher orando no sofá; 'But here's the big problem'",
+       "arquivo": "t02_mulher_orando_big_problem_00-02-04.jpg"
+      },
+      {
+       "ts": "2:06",
+       "legenda": "Mulher frustrada na geladeira; 'AND SO MANY WOMEN ARE GETTING FRUSTRATED'",
+       "arquivo": "t02_mulher_geladeira_so_many_women_00-02-06.jpg"
+      },
+      {
+       "ts": "2:13",
+       "legenda": "Jen; lettering 'TO REVEAL EVERYTHING'",
+       "arquivo": "t02_to_reveal_everything_00-02-13.jpg"
+      },
+      {
+       "ts": "2:14",
+       "legenda": "Jen; lettering 'the trUe sALtY GeLAtIN reCIPe'",
+       "arquivo": "t02_the_true_salty_gelatin_recipe_00-02-14.jpg"
+      },
+      {
+       "ts": "2:18",
+       "legenda": "Jen; lettering '9 PoUNds of BeLLY FAt Per weeK'",
+       "arquivo": "t02_9_pounds_of_belly_fat_per_week_00-02-18.jpg"
+      },
+      {
+       "ts": "2:20",
+       "legenda": "Jen com Melissa McCarthy 'BEFORE / AFTER'; 'THIS RECIPE IS SO POWERFUL'",
+       "arquivo": "t02_melissa_before_after_so_powerful_00-02-20.jpg"
+      },
+      {
+       "ts": "2:24",
+       "legenda": "Jen com Melissa McCarthy de prata; 'revealed on the Kelly Clarkson Show'",
+       "arquivo": "t02_melissa_prata_kelly_clarkson_show_00-02-24.jpg"
+      },
+      {
+       "ts": "2:27",
+       "legenda": "Jen com Melissa McCarthy de roxo; 'to lose just over 80 pounds'",
+       "arquivo": "t02_melissa_roxo_80_pounds_00-02-27.jpg"
+      },
+      {
+       "ts": "2:29",
+       "legenda": "Gelatina vermelha e Melissa McCarthy de preto; 'Dr. Jen Ashton's savory gelatin recipe'",
+       "arquivo": "t02_gelatina_vermelha_melissa_preto_00-02-29.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. JEN ASHTON (avatar)",
+       "en": "But here's the big problem. They're teaching it all wrong, and so many women are getting frustrated. That's why I decided to speak out in an exclusive segment on the Today Show to reveal everything about the true salty gelatin recipe that burns up to 9 pounds of belly fat per week. This recipe is so powerful that even celebrities like Melissa McCarthy revealed on the Kelly Clarkson Show that she used this salty gelatin recipe to lose just over 80 pounds.",
+       "pt": "Mas aqui está o grande problema. Estão ensinando tudo errado, e muitas mulheres estão ficando frustradas. Por isso eu decidi me pronunciar num segmento exclusivo no Today Show para revelar tudo sobre a verdadeira receita da gelatina salgada que queima até 9 libras de gordura da barriga por semana. Esta receita é tão poderosa que até celebridades como Melissa McCarthy revelaram no Kelly Clarkson Show que usaram esta receita da gelatina salgada para perder pouco mais de 80 libras."
+      }
+     ]
+    },
+    {
+     "inicio": "2:31",
+     "fim": "2:54",
+     "prints": [
+      {
+       "ts": "2:32",
+       "legenda": "Melissa McCarthy (avatar) no sofá do Kelly Clarkson Show; 'was the only thing that'",
+       "arquivo": "t02_melissa_kelly_clarkson_show_sofa_00-02-32.jpg"
+      },
+      {
+       "ts": "2:36",
+       "legenda": "Melissa; 'ACTUALLY HELPED ME LOSE REAL WEIGHT'",
+       "arquivo": "t02_melissa_actually_helped_me_00-02-36.jpg"
+      },
+      {
+       "ts": "2:38",
+       "legenda": "Melissa McCarthy mais gorda, blusa floral; 'Before, I couldn't even tie my shoes'",
+       "arquivo": "t02_melissa_gorda_floral_tie_shoes_00-02-38.jpg"
+      },
+      {
+       "ts": "2:42",
+       "legenda": "Melissa de rosa; 'my huge belly would bulge through my clothes'",
+       "arquivo": "t02_melissa_rosa_belly_bulge_00-02-42.jpg"
+      },
+      {
+       "ts": "2:46",
+       "legenda": "Vinagre Bragg e copo; 'just another one of those trendy methods designed to take your money'",
+       "arquivo": "t02_bragg_copo_trendy_methods_00-02-46.jpg"
+      },
+      {
+       "ts": "2:51",
+       "legenda": "Melissa McCarthy no palco (SNL); 'I LOST 80 POUNDS IN JUST 5 MONTHS USING NOTHING'",
+       "arquivo": "t02_melissa_snl_80_pounds_5_months_00-02-51.jpg"
+      },
+      {
+       "ts": "2:54",
+       "legenda": "Melissa; lettering 'BUT THE SAVORY GELATIN RECIPE'",
+       "arquivo": "t02_but_the_savory_gelatin_recipe_00-02-54.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "MELISSA McCARTHY (avatar, Kelly Clarkson Show)",
+       "en": "Dr. Jen Ashton's savory gelatin recipe was the only thing that actually helped me lose real weight. Before, I couldn't even tie my shoes. Every time I sat down, my huge belly would bulge through my clothes. When I saw Dr. Jen talking about it, I thought it was just another one of those trendy methods designed to take your money. But it actually works! I lost 80 pounds in just 5 months using nothing but the savory gelatin recipe.",
+       "pt": "A receita de gelatina salgada da Dra. Jen Ashton foi a única coisa que realmente me ajudou a perder peso de verdade. Antes, eu não conseguia nem amarrar os sapatos. Toda vez que eu sentava, a minha barriga enorme saltava pela roupa. Quando eu vi a Dra. Jen falando disso, achei que era só mais um daqueles métodos da moda feitos para pegar o seu dinheiro. Mas funciona de verdade! Eu perdi 80 libras em só 5 meses usando nada além da receita da gelatina salgada."
+      }
+     ]
+    },
+    {
+     "inicio": "2:55",
+     "fim": "3:26",
+     "prints": [
+      {
+       "ts": "2:58",
+       "legenda": "Jen em fundo preto; 'the true salty gelatin recipe to lose weight is'",
+       "arquivo": "t02_jen_fundo_preto_true_salty_00-02-58.jpg"
+      },
+      {
+       "ts": "3:01",
+       "legenda": "Lettering 'KELLY OSBOURNE'",
+       "arquivo": "t02_kelly_osbourne_lettering_00-03-01.jpg"
+      },
+      {
+       "ts": "3:02",
+       "legenda": "Kelly Osbourne (avatar) em live no Instagram com comentários; 'Judge me all you want'",
+       "arquivo": "t02_kelly_osbourne_live_judge_me_00-03-02.jpg"
+      },
+      {
+       "ts": "3:06",
+       "legenda": "Kelly; lettering 'I MANAGED TO LOSE'",
+       "arquivo": "t02_kelly_i_managed_to_lose_00-03-06.jpg"
+      },
+      {
+       "ts": "3:07",
+       "legenda": "Kelly; lettering '84 POUNDS'",
+       "arquivo": "t02_kelly_84_pounds_00-03-07.jpg"
+      },
+      {
+       "ts": "3:09",
+       "legenda": "Forma com cubos de gelatina vermelha; '1 cube of salty gelatin every single day'",
+       "arquivo": "t02_forma_cubos_gelatina_vermelha_00-03-09.jpg"
+      },
+      {
+       "ts": "3:17",
+       "legenda": "Cartela 'WITHOUT ANY EFFORT'",
+       "arquivo": "t02_without_any_effort_00-03-17.jpg"
+      },
+      {
+       "ts": "3:22",
+       "legenda": "Kelly em close; 'no dieting, no gym, and no fasting'",
+       "arquivo": "t02_kelly_closeup_no_dieting_00-03-22.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. JEN ASHTON (avatar)",
+       "en": "Another celebrity who also revealed she used the true salty gelatin recipe to lose weight is Kelly Osbourne.",
+       "pt": "Outra celebridade que também revelou ter usado a verdadeira receita da gelatina salgada para emagrecer é a Kelly Osbourne."
+      },
+      {
+       "falante": "KELLY OSBOURNE (avatar, live no Instagram)",
+       "en": "Judge me all you want. I didn't want to touch Ozempic or Mounjaro. I managed to lose 84 pounds just by eating 1 cube of salty gelatin every single day. Once I reached my goal, I stopped eating it, and I'm keeping the weight off without any effort— no dieting, no gym, and no fasting. I'm way happier with my body and my health now, and that's all that really matters.",
+       "pt": "Me julguem à vontade. Eu não queria encostar em Ozempic nem Mounjaro. Eu consegui perder 84 libras só comendo 1 cubo de gelatina salgada todo santo dia. Quando cheguei na minha meta, parei de comer, e estou mantendo o peso sem esforço nenhum: sem dieta, sem academia e sem jejum. Estou muito mais feliz com o meu corpo e a minha saúde agora, e é só isso que importa de verdade."
+      }
+     ]
+    },
+    {
+     "inicio": "3:27",
+     "fim": "4:04",
+     "prints": [
+      {
+       "ts": "3:27",
+       "legenda": "Cartela 'SO LISTEN CLOSELY'",
+       "arquivo": "t02_so_listen_closely_00-03-27.jpg"
+      },
+      {
+       "ts": "3:29",
+       "legenda": "Idosa mexendo panela na cozinha; 'this weight loss recipe can be made right in your own kitchen'",
+       "arquivo": "t02_idosa_cozinha_mexendo_00-03-29.jpg"
+      },
+      {
+       "ts": "3:34",
+       "legenda": "Jen em fundo azul; 'If you follow the recipe the way I'm about to show you'",
+       "arquivo": "t02_jen_fundo_azul_follow_the_recipe_00-03-34.jpg"
+      },
+      {
+       "ts": "3:36",
+       "legenda": "Mulheres magras (preto, biquíni branco, vestido bege); 'slim, beautiful, and healthy body'",
+       "arquivo": "t02_mulheres_magras_slim_beautiful_00-03-36.jpg"
+      },
+      {
+       "ts": "3:40",
+       "legenda": "Mulheres magras; 'long before summer hits'",
+       "arquivo": "t02_mulheres_before_summer_00-03-40.jpg"
+      },
+      {
+       "ts": "3:45",
+       "legenda": "Jen; 'the sALtY GeLAtIN reCIPe' ('But please, do not overdo it')",
+       "arquivo": "t02_the_salty_gelatin_recipe_do_not_overdo_00-03-45.jpg"
+      },
+      {
+       "ts": "3:50",
+       "legenda": "Cartela 'WITHOUT LOSING ANY MUSCLE MASS'",
+       "arquivo": "t02_without_losing_any_muscle_mass_00-03-50.jpg"
+      },
+      {
+       "ts": "3:54",
+       "legenda": "Jen; 'MORE THAN ONE CUBE OF THIS SALTY GELATIN'",
+       "arquivo": "t02_more_than_one_cube_00-03-54.jpg"
+      },
+      {
+       "ts": "4:01",
+       "legenda": "Mulher aplicando injeção no braço e gelatina; 'comparing the weight loss power of this salty gelatin'",
+       "arquivo": "t02_mulher_injecao_braco_gelatina_00-04-01.jpg"
+      },
+      {
+       "ts": "4:03",
+       "legenda": "Caneta de Ozempic e gelatina vermelha; 'to Ozempic and Mounjaro pens'",
+       "arquivo": "t02_caneta_ozempic_gelatina_vermelha_00-04-03.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. JEN ASHTON (avatar)",
+       "en": "So, listen closely, because this weight loss recipe can be made right in your own kitchen, and if you do it exactly the… If you follow the recipe the way I'm about to show you, you'll have a slim, beautiful, and healthy body long before summer hits. But please, do not overdo it. The salty gelatin recipe will make you lose weight quickly and steadily without losing any muscle mass. That's why there's no need to consume more than 1 cube of this salty gelatin. Some of my friends who are also doctors are actually comparing the weight loss power of this salty gelatin to Ozempic and Mounjaro pens.",
+       "pt": "Então, preste muita atenção, porque esta receita de emagrecimento pode ser feita na sua própria cozinha e, se você fizer exatamente do… Se você seguir a receita do jeito que eu vou mostrar, vai ter um corpo magro, bonito e saudável muito antes de o verão chegar. Mas, por favor, não exagere. A receita da gelatina salgada vai te fazer perder peso rápido e de forma constante sem perder nada de massa muscular. Por isso não há necessidade de consumir mais de 1 cubo desta gelatina salgada. Alguns amigos meus que também são médicos estão, na verdade, comparando o poder de emagrecimento desta gelatina salgada às canetas de Ozempic e Mounjaro."
+      }
+     ]
+    },
+    {
+     "inicio": "4:05",
+     "fim": "4:30",
+     "prints": [
+      {
+       "ts": "4:08",
+       "legenda": "Animação de sinapse; 'A HORMONAL GLITCH'",
+       "arquivo": "t02_sinapse_hormonal_glitch_00-04-08.jpg"
+      },
+      {
+       "ts": "4:11",
+       "legenda": "Animação de células azuis; 'forcing your body to store calories as fat'",
+       "arquivo": "t02_celulas_azuis_store_as_fat_00-04-11.jpg"
+      },
+      {
+       "ts": "4:16",
+       "legenda": "Jen; 'YOUR METABOLISM SPEEDS UP TO FOUR TIMES FASTER'",
+       "arquivo": "t02_your_metabolism_4_times_faster_00-04-16.jpg"
+      },
+      {
+       "ts": "4:19",
+       "legenda": "Células de gordura amarelas; 'the fat on your belly, your arms, and your legs'",
+       "arquivo": "t02_celulas_gordura_amarelas_00-04-19.jpg"
+      },
+      {
+       "ts": "4:22",
+       "legenda": "Mulher apertando o braço flácido; 'VANISH FOR GOOD'",
+       "arquivo": "t02_braco_flacido_vanish_for_good_00-04-22.jpg"
+      },
+      {
+       "ts": "4:26",
+       "legenda": "Mulher com jeans largo; 'Your inches will drop, your favorite clothes will finally fit again'",
+       "arquivo": "t02_jeans_largo_inches_drop_00-04-26.jpg"
+      },
+      {
+       "ts": "4:29",
+       "legenda": "Cartela 'AND YOUR SELF-ESTEEM AND CONFIDENCE WILL SKYROCKET'",
+       "arquivo": "t02_self_esteem_confidence_skyrocket_00-04-29.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. JEN ASHTON (avatar)",
+       "en": "The reason this simple recipe is so powerful is because it fixes a hormonal glitch that's been forcing your body to store calories as fat. And once that hormonal glitch is fixed, your metabolism speeds up to 4 times faster, and the fat on your belly, your arms, and your legs will vanish for good. Your inches will drop, your favorite clothes will finally fit again without hugging your belly, and your self-esteem and confidence will skyrocket.",
+       "pt": "O motivo de esta receita simples ser tão poderosa é que ela conserta uma falha hormonal que vem forçando o seu corpo a estocar calorias como gordura. E, quando essa falha hormonal é consertada, o seu metabolismo acelera até 4 vezes mais, e a gordura da sua barriga, dos seus braços e das suas pernas vai sumir de vez. Os seus centímetros vão cair, as suas roupas favoritas finalmente vão servir de novo sem apertar a barriga, e a sua autoestima e confiança vão disparar."
+      }
+     ]
+    },
+    {
+     "inicio": "4:31",
+     "fim": "4:59",
+     "prints": [
+      {
+       "ts": "4:32",
+       "legenda": "Mulher 1 (cabelo cacheado) com fotos de antes no mercado; 'I used to have that upper belly bulge'",
+       "arquivo": "t02_dep1_cacheada_upper_belly_00-04-32.jpg"
+      },
+      {
+       "ts": "4:41",
+       "legenda": "Foto da mulher 1 obesa; 'IN THIS PHOTO, I'M WAY OVERWEIGHT'",
+       "arquivo": "t02_dep1_in_this_photo_overweight_00-04-41.jpg"
+      },
+      {
+       "ts": "4:45",
+       "legenda": "Mulher 1; 'I HAD ZERO ENERGY FOR ANYTHING'",
+       "arquivo": "t02_dep1_zero_energy_00-04-45.jpg"
+      },
+      {
+       "ts": "4:53",
+       "legenda": "Mulher 1; 'USING THE SALTY GELATIN RECIPE'",
+       "arquivo": "t02_dep1_using_salty_gelatin_00-04-53.jpg"
+      },
+      {
+       "ts": "4:55",
+       "legenda": "Jen; lettering 'Dr. JeN AshtoN teAChes'",
+       "arquivo": "t02_dr_jen_ashton_teaches_00-04-55.jpg"
+      },
+      {
+       "ts": "4:57",
+       "legenda": "Mulher 1 sorrindo com prato de gelatina; 'I lost 40 pounds in just 7 weeks'",
+       "arquivo": "t02_dep1_prato_gelatina_40_pounds_00-04-57.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "MULHER 1 (depoimento, cabelo cacheado, 2º filho)",
+       "en": "I used to have that upper belly bulge and so much extra fat, it left my stomach looking huge and sagging at the same time after I had my second kid. In this photo, I'm way overweight. I was always tired. I had zero energy for anything. My self-esteem was at rock bottom, and I was honestly ashamed of my own body. But once I discovered and started using the salty gelatin recipe that Dr. Jen Ashton teaches, I lost 40 pounds in just 7 weeks.",
+       "pt": "Eu tinha aquela saliência na parte de cima da barriga e tanta gordura extra que o meu estômago parecia enorme e flácido ao mesmo tempo depois que tive o meu segundo filho. Nesta foto, eu estou muito acima do peso. Eu vivia cansada. Eu tinha zero energia para qualquer coisa. A minha autoestima estava no fundo do poço, e eu sinceramente tinha vergonha do meu próprio corpo. Mas, quando descobri e comecei a usar a receita da gelatina salgada que a Dra. Jen Ashton ensina, perdi 40 libras em só 7 semanas."
+      }
+     ]
+    },
+    {
+     "inicio": "5:00",
+     "fim": "5:15",
+     "prints": [
+      {
+       "ts": "5:00",
+       "legenda": "Mulher 2 (loira) com gelatina; 'Today, I'm starting my weight loss journey'",
+       "arquivo": "t02_dep2_loira_starting_journey_00-05-00.jpg"
+      },
+      {
+       "ts": "5:07",
+       "legenda": "Cartela '3 WEEKS LATER'",
+       "arquivo": "t02_3_weeks_later_00-05-07.jpg"
+      },
+      {
+       "ts": "5:09",
+       "legenda": "Mulher 2 depois; 'Girls, it's been 3 weeks today'",
+       "arquivo": "t02_dep2_3_semanas_depois_00-05-09.jpg"
+      },
+      {
+       "ts": "5:13",
+       "legenda": "Cubo de gelatina vermelha no prato; 'I've already lost 31 pounds'",
+       "arquivo": "t02_cubo_gelatina_prato_31_pounds_00-05-13.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "MULHER 2 (depoimento, loira, 3 semanas)",
+       "en": "Today, I'm starting my weight loss journey with the salty gelatin recipe And in 3 weeks, I'll be back to show you the results. Girls, it's been 3 weeks today since I started using the salty gelatin recipe, and I've already lost 31 pounds.",
+       "pt": "Hoje eu estou começando a minha jornada de emagrecimento com a receita da gelatina salgada, e em 3 semanas eu volto para mostrar os resultados. Meninas, hoje faz 3 semanas que comecei a usar a receita da gelatina salgada, e eu já perdi 31 libras."
+      }
+     ]
+    },
+    {
+     "inicio": "5:16",
+     "fim": "6:13",
+     "prints": [
+      {
+       "ts": "5:19",
+       "legenda": "Jen; 'TRUE SALTY GELATIN RECIPE'",
+       "arquivo": "t02_jen_true_salty_gelatin_recipe_2_00-05-19.jpg"
+      },
+      {
+       "ts": "5:21",
+       "legenda": "Pés na balança; 'lose weight and drop inches without the struggle'",
+       "arquivo": "t02_pes_balanca_00-05-21.jpg"
+      },
+      {
+       "ts": "5:25",
+       "legenda": "Jen; 'PAY CLOSE ATTENTION TO THIS VIDEO'",
+       "arquivo": "t02_pay_close_attention_to_this_video_00-05-25.jpg"
+      },
+      {
+       "ts": "5:29",
+       "legenda": "Jen; lettering 'A MAJOR BIG PHARMA SCAM'",
+       "arquivo": "t02_a_major_big_pharma_scam_00-05-29.jpg"
+      },
+      {
+       "ts": "5:37",
+       "legenda": "Jen; 'poison disguised AS HEALTHY FOOD'",
+       "arquivo": "t02_as_healthy_food_00-05-37.jpg"
+      },
+      {
+       "ts": "5:38",
+       "legenda": "Prateleira de supermercado; 'sitting right on your grocery store shelves'",
+       "arquivo": "t02_prateleira_supermercado_00-05-38.jpg"
+      },
+      {
+       "ts": "5:42",
+       "legenda": "Jen; 'SLOWLY MASTERING YOUR METABOLISM' (ASR: murdering)",
+       "arquivo": "t02_slowly_mastering_your_metabolism_00-05-42.jpg"
+      },
+      {
+       "ts": "5:43",
+       "legenda": "Cartela 'AND MAKING IT IMPOSSIBLE FOR YOU TO LOSE WEIGHT'",
+       "arquivo": "t02_impossible_to_lose_weight_00-05-43.jpg"
+      },
+      {
+       "ts": "5:50",
+       "legenda": "Animação de sinapse; 'the hormonal glitch that's forcing your body'",
+       "arquivo": "t02_sinapse_hormonal_glitch_2_00-05-50.jpg"
+      },
+      {
+       "ts": "5:53",
+       "legenda": "Células de gordura amarelas; 'THAT'S FORCING YOUR BODY TO STORE EVERY CALORIE'",
+       "arquivo": "t02_celulas_gordura_store_every_calorie_00-05-53.jpg"
+      },
+      {
+       "ts": "5:56",
+       "legenda": "Células de gordura; 'YOU EAT AS BELLY FAT'",
+       "arquivo": "t02_you_eat_as_belly_fat_00-05-56.jpg"
+      },
+      {
+       "ts": "5:58",
+       "legenda": "Jen; 'I'VE SHARED THE COMPLETE RECIPE AND STEP BY STEP INSTRUCTIONS'",
+       "arquivo": "t02_complete_recipe_step_by_step_00-05-58.jpg"
+      },
+      {
+       "ts": "6:01",
+       "legenda": "Cubo de gelatina vermelha no prato branco; 'the salty gelatin that fixes your hormone levels'",
+       "arquivo": "t02_cubo_gelatina_prato_branco_00-06-01.jpg"
+      },
+      {
+       "ts": "6:04",
+       "legenda": "Mão pegando o cubo de gelatina; 'keeps your body in constant fat-burning mode'",
+       "arquivo": "t02_mao_cubo_gelatina_fat_burning_00-06-04.jpg"
+      },
+      {
+       "ts": "6:09",
+       "legenda": "Jen; lettering 'wAtCh CAreFULLY'",
+       "arquivo": "t02_watch_carefully_00-06-09.jpg"
+      },
+      {
+       "ts": "6:11",
+       "legenda": "Jen; 'wAtCh CAreFULLY FoLLow eVerY steP'",
+       "arquivo": "t02_watch_carefully_follow_every_step_00-06-11.jpg"
+      },
+      {
+       "ts": "6:13",
+       "legenda": "Jen em fundo azul (fim do trecho, 6:13)",
+       "arquivo": "t02_jen_fim_trecho_00-06-13.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. JEN ASHTON (avatar)",
+       "en": "So, if you're finally ready to learn the true salty gelatin recipe that can help you lose weight and drop inches without the struggle, pay close attention to this video because I'm exposing a major Big Pharma scam designed to get you hooked on synthetic weight loss drugs. I've revealed firsthand a poison disguised as healthy food sitting right on your grocery store shelves that is slowly murdering your metabolism and making it impossible for you to lose weight. So you need to stop putting this in your grocery cart every single week. I also give a quick breakdown of the hormonal glitch that's forcing your body to store every calorie you eat as belly fat. And of course, I've shared the complete recipe and step-by-step instructions for the salty gelatin that fixes your hormone levels, supercharges your metabolism, and keeps your body in constant fat-burning mode. Watch carefully, follow every step, and then let…",
+       "pt": "Então, se você está finalmente pronta para aprender a verdadeira receita da gelatina salgada, que pode te ajudar a perder peso e medidas sem sofrimento, preste muita atenção neste vídeo, porque eu estou expondo um grande golpe da Big Pharma feito para te deixar viciada em remédios sintéticos de emagrecimento. Eu revelei em primeira mão um veneno disfarçado de comida saudável que está bem ali nas prateleiras do seu supermercado e que está lentamente assassinando o seu metabolismo e tornando impossível você emagrecer. Então você precisa parar de colocar isso no seu carrinho toda semana. Eu também faço um resumo rápido da falha hormonal que está forçando o seu corpo a estocar cada caloria que você come como gordura na barriga. E, claro, eu compartilhei a receita completa e as instruções passo a passo da gelatina salgada que conserta os seus níveis hormonais, turbina o seu metabolismo e mantém o seu corpo em modo constante de queima de gordura. Assista com atenção, siga cada passo e depois deixe…"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "titulo": "TRECHO 03 — 'SodaSlim 27/07' (Drive), LEAD 0:00 → 5:32 — Dra. Ania (avatar): o verdadeiro shot de água com bicarbonato da Oprah",
+   "inicio": "0:00",
+   "fim": "5:32",
+   "mini": [
+    {
+     "inicio": "0:00",
+     "fim": "0:04",
+     "prints": [
+      {
+       "ts": "0:00",
+       "legenda": "Abertura: mulher (UGC) com bebê no colo; legenda 'THIS IS THE REAL'",
+       "arquivo": "t03_mulher_bebe_this_is_the_real_00-00-00.jpg"
+      },
+      {
+       "ts": "0:01",
+       "legenda": "Lettering 'BAKING SODA' sobre mulher com caixa; 'WATER SHOT FROM OPRAH'",
+       "arquivo": "t03_baking_soda_water_shot_from_oprah_00-00-01.jpg"
+      },
+      {
+       "ts": "0:04",
+       "legenda": "Mulher com bebê; lettering '11 POUNDS'",
+       "arquivo": "t03_11_pounds_00-00-04.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "MULHER 1 (UGC, com bebê)",
+       "en": "This is the real baking soda water shot from Oprah. I tried it and lost over 11 pounds in just 10 days.",
+       "pt": "Este é o verdadeiro shot de água com bicarbonato da Oprah. Eu testei e perdi mais de 11 libras em só 10 dias."
+      }
+     ]
+    },
+    {
+     "inicio": "0:05",
+     "fim": "0:34",
+     "prints": [
+      {
+       "ts": "0:05",
+       "legenda": "Mulher com bebê; lettering '10 DAYS'",
+       "arquivo": "t03_10_days_00-00-05.jpg"
+      },
+      {
+       "ts": "0:06",
+       "legenda": "Dra. Ania (avatar, blazer azul claro, óculos) com bandeja de bicarbonato Arm & Hammer, limão e copo; 'THE REAL BAKING SODA WATER SHOT'",
+       "arquivo": "t03_ania_bandeja_bicarbonato_limao_00-00-06.jpg"
+      },
+      {
+       "ts": "0:08",
+       "legenda": "Oprah de óculos escuros; 'THAT OPRAH USED TO LOSE OVER 51 POUNDS'",
+       "arquivo": "t03_oprah_oculos_51_pounds_00-00-08.jpg"
+      },
+      {
+       "ts": "0:09",
+       "legenda": "Oprah magra de azul; 'Oprah'",
+       "arquivo": "t03_oprah_azul_magra_00-00-09.jpg"
+      },
+      {
+       "ts": "0:10",
+       "legenda": "Cartela 'CONTAINS ONE INGREDIENT'",
+       "arquivo": "t03_contains_one_ingredient_00-00-10.jpg"
+      },
+      {
+       "ts": "0:13",
+       "legenda": "Cartela 'THAT NO OTHER VERSION CIRCULATING ON THE INTERNET HAS'",
+       "arquivo": "t03_no_other_version_circulating_00-00-13.jpg"
+      },
+      {
+       "ts": "0:18",
+       "legenda": "Dra. Ania; lettering 'CORRECT VERSION'",
+       "arquivo": "t03_correct_version_lettering_00-00-18.jpg"
+      },
+      {
+       "ts": "0:19",
+       "legenda": "Caixas de Mounjaro; 'A VERSION'",
+       "arquivo": "t03_caixas_mounjaro_a_version_00-00-19.jpg"
+      },
+      {
+       "ts": "0:20",
+       "legenda": "Caixas de Mounjaro; lettering '6X MORE POWERFULL'",
+       "arquivo": "t03_6x_more_powerful_00-00-20.jpg"
+      },
+      {
+       "ts": "0:21",
+       "legenda": "Caneta de Mounjaro; lettering 'MOUNJARO'",
+       "arquivo": "t03_mounjaro_caneta_lettering_00-00-21.jpg"
+      },
+      {
+       "ts": "0:23",
+       "legenda": "Mulher loira no carro com copo e caixa de bicarbonato; 'AND YES I'M ACTUALLY GONNA SHOW YOU THE FULL FORMULA'",
+       "arquivo": "t03_mulher_carro_copo_full_formula_00-00-23.jpg"
+      },
+      {
+       "ts": "0:25",
+       "legenda": "Mulher magra de top amarelo; 'AS AN OBESITY SPECIALIST FROM YALE'",
+       "arquivo": "t03_mulher_top_amarelo_yale_00-00-25.jpg"
+      },
+      {
+       "ts": "0:27",
+       "legenda": "Dra. Ania; 'I SWEAR ON MY CAREER'",
+       "arquivo": "t03_ania_i_swear_on_my_career_00-00-27.jpg"
+      },
+      {
+       "ts": "0:30",
+       "legenda": "Cartela 'NEXT MONDAY'; 'WITH THIS SHOT'",
+       "arquivo": "t03_next_monday_00-00-30.jpg"
+      },
+      {
+       "ts": "0:32",
+       "legenda": "Dra. Ania; 'SO GRAB A PEN AND PAPER'",
+       "arquivo": "t03_ania_grab_a_pen_and_paper_00-00-32.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. ANIA (avatar, blazer azul claro, 'obesity specialist from Yale')",
+       "en": "The real baking soda water shot that Oprah used to lose over 51 pounds contains one ingredient that no other version circulating on the internet has. That's why it works and the others don't. Today, you're going to find out the correct version, a version up to 6 times more powerful than Mounjaro. And yes, I'm actually going to show you the full formula. As an obesity specialist from Yale, I swear on my career that you're going to lose at least 9 pounds by next Monday with this shot. So grab a pen and paper, because you're going to want to write this down.",
+       "pt": "O verdadeiro shot de água com bicarbonato que a Oprah usou para perder mais de 51 libras contém um ingrediente que nenhuma outra versão circulando na internet tem. É por isso que ele funciona e as outras não. Hoje você vai descobrir a versão correta, uma versão até 6 vezes mais poderosa que o Mounjaro. E sim, eu vou mesmo te mostrar a fórmula completa. Como especialista em obesidade de Yale, eu juro pela minha carreira que você vai perder pelo menos 9 libras até a próxima segunda-feira com este shot. Então pegue papel e caneta, porque você vai querer anotar isto."
+      }
+     ]
+    },
+    {
+     "inicio": "0:35",
+     "fim": "1:21",
+     "prints": [
+      {
+       "ts": "0:35",
+       "legenda": "Oprah (avatar) no jardim; 'I LEARNED THIS SHOT IN A'",
+       "arquivo": "t03_oprah_avatar_jardim_00-00-35.jpg"
+      },
+      {
+       "ts": "0:37",
+       "legenda": "Oprah; lettering '$3,000'",
+       "arquivo": "t03_oprah_3000_dollars_00-00-37.jpg"
+      },
+      {
+       "ts": "0:38",
+       "legenda": "Dra. Ania e Oprah abraçadas; 'PRIVATE CONSULTATION WITH DOCTOR ANIA'",
+       "arquivo": "t03_ania_e_oprah_private_consultation_00-00-38.jpg"
+      },
+      {
+       "ts": "0:41",
+       "legenda": "Kelly Clarkson de branco; 'Kelly Clarkson'",
+       "arquivo": "t03_kelly_clarkson_branco_00-00-41.jpg"
+      },
+      {
+       "ts": "0:43",
+       "legenda": "Adele de preto; 'Adele... USE TO MELT FAT FAST'",
+       "arquivo": "t03_adele_preto_00-00-43.jpg"
+      },
+      {
+       "ts": "0:46",
+       "legenda": "Mulher gorda de preto no espelho; 'IT'S ALMOST IMPOSSIBLE TO START THIS RITUAL TODAY'",
+       "arquivo": "t03_mulher_espelho_preta_impossible_00-00-46.jpg"
+      },
+      {
+       "ts": "0:49",
+       "legenda": "Mulher no espelho; lettering '9 POUNDS'",
+       "arquivo": "t03_mulher_espelho_9_pounds_00-00-49.jpg"
+      },
+      {
+       "ts": "0:51",
+       "legenda": "Oprah; 'IT WAS THE BEST THING I EVER DID'",
+       "arquivo": "t03_oprah_best_thing_i_ever_did_00-00-51.jpg"
+      },
+      {
+       "ts": "0:52",
+       "legenda": "Oprah em P&B; 'BECAUSE I DIDN'T FEEL COMFORTABLE IN FRONT OF CAMERAS'",
+       "arquivo": "t03_oprah_pb_didnt_feel_comfortable_00-00-52.jpg"
+      },
+      {
+       "ts": "0:56",
+       "legenda": "Oprah; lettering '20 POUNDS' ('AFTER I STOPPED OZEMPIC AND GAINED')",
+       "arquivo": "t03_oprah_20_pounds_00-00-56.jpg"
+      },
+      {
+       "ts": "0:57",
+       "legenda": "Oprah; lettering 'BACK' em vermelho com glitch",
+       "arquivo": "t03_oprah_back_glitch_00-00-57.jpg"
+      },
+      {
+       "ts": "1:00",
+       "legenda": "Oprah; 'WITHOUT DEPENDING ON INJECTIONS FOREVER'",
+       "arquivo": "t03_oprah_without_depending_injections_00-01-00.jpg"
+      },
+      {
+       "ts": "1:02",
+       "legenda": "Oprah de bege bebendo o shot no gramado; 'BUT IN JUST 10 DAYS OF TAKING THIS SHOT EVERY MORNING'",
+       "arquivo": "t03_oprah_bege_bebendo_copo_00-01-02.jpg"
+      },
+      {
+       "ts": "1:04",
+       "legenda": "Cartela 'FAT STARTED MELTING'",
+       "arquivo": "t03_fat_started_melting_00-01-04.jpg"
+      },
+      {
+       "ts": "1:06",
+       "legenda": "Cartela 'LIKE A BALLOON DEFLATING'",
+       "arquivo": "t03_like_a_balloon_deflating_00-01-06.jpg"
+      },
+      {
+       "ts": "1:08",
+       "legenda": "Oprah; 'THE TRUTH IS NO CELEBRITY WANTS TO STAY ON OZEMPIC OR SEMAGLUTIDE FOREVER'",
+       "arquivo": "t03_oprah_no_celebrity_ozempic_00-01-08.jpg"
+      },
+      {
+       "ts": "1:11",
+       "legenda": "Oprah; 'DEAL WITH SIDE EFFECTS OR GIVE UP THE FOODS THEY LOVE'",
+       "arquivo": "t03_oprah_deal_with_side_effects_00-01-11.jpg"
+      },
+      {
+       "ts": "1:14",
+       "legenda": "Oprah na cozinha com caixa de bicarbonato e copo; 'WITH THIS SIMPLE BAKING SODA SHOT'",
+       "arquivo": "t03_oprah_cozinha_bicarbonato_copo_00-01-14.jpg"
+      },
+      {
+       "ts": "1:16",
+       "legenda": "Mulher loira de moletom na cozinha; 'I DIDN'T HAVE TO CHANGE ANYTHING ABOUT MY LIFESTYLE'",
+       "arquivo": "t03_mulher_moletom_cozinha_lifestyle_00-01-16.jpg"
+      },
+      {
+       "ts": "1:19",
+       "legenda": "Oprah; 'THANK YOU DOCTOR ANIA'",
+       "arquivo": "t03_oprah_thank_you_doctor_ania_00-01-19.jpg"
+      },
+      {
+       "ts": "1:20",
+       "legenda": "Oprah; 'I FELT A RESPONSIBILITY TO SHARE THIS WITH OTHER WOMEN'",
+       "arquivo": "t03_oprah_responsibility_other_women_00-01-20.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "OPRAH WINFREY (avatar)",
+       "en": "I learned this shot in a $3,000 private consultation with Dr. Ania. It's the same shot that my friends Kelly Clarkson and Adele use to melt fat fast. Honestly, it's almost impossible to start this ritual today and not lose at least 9 pounds in 10 days. It was the best thing I ever did, because I didn't feel comfortable in front of cameras. After I stopped Ozempic and gained 20 pounds back, I thought I would never be able to lose weight again without depending on injections forever. But in just 10 days of taking this shot every morning, the fat started melting like a balloon deflating. And it wasn't just me. The truth is, no celebrity wants to stay on Ozempic or Mounjaro forever, deal with side effects, or give up the foods they love. With this simple baking soda shot, I didn't have to change anything about my lifestyle. Thank you, Dr. Ania. I felt a responsibility to share this with other women.",
+       "pt": "Eu aprendi este shot numa consulta particular de $3.000 com a Dra. Ania. É o mesmo shot que as minhas amigas Kelly Clarkson e Adele usam para derreter gordura rápido. Sinceramente, é quase impossível começar este ritual hoje e não perder pelo menos 9 libras em 10 dias. Foi a melhor coisa que eu já fiz, porque eu não me sentia confortável na frente das câmeras. Depois que parei o Ozempic e ganhei 20 libras de volta, achei que nunca mais conseguiria emagrecer sem depender de injeções para sempre. Mas, em só 10 dias tomando este shot toda manhã, a gordura começou a derreter como um balão murchando. E não foi só eu. A verdade é que nenhuma celebridade quer ficar no Ozempic ou no Mounjaro para sempre, lidar com efeitos colaterais ou abrir mão das comidas que ama. Com este shot simples de bicarbonato, eu não precisei mudar nada no meu estilo de vida. Obrigada, Dra. Ania. Eu senti a responsabilidade de compartilhar isso com outras mulheres."
+      }
+     ]
+    },
+    {
+     "inicio": "1:22",
+     "fim": "1:35",
+     "prints": [
+      {
+       "ts": "1:22",
+       "legenda": "Mulher 2 (regata preta) segurando calça larga; 'I USED TO HIDE BEHIND BAGGY DARK CLOTHES'",
+       "arquivo": "t03_mulher2_regata_preta_baggy_00-01-22.jpg"
+      },
+      {
+       "ts": "1:25",
+       "legenda": "Mulher 2; lettering '10 DAYS'",
+       "arquivo": "t03_mulher2_10_days_00-01-25.jpg"
+      },
+      {
+       "ts": "1:26",
+       "legenda": "Mulher 2; 'THE STUBBORN BELLY FAT SIMPLY DISAPPEARED'",
+       "arquivo": "t03_mulher2_stubborn_belly_fat_00-01-26.jpg"
+      },
+      {
+       "ts": "1:30",
+       "legenda": "Fotos de antes e depois das irmãs; 'MY TWO SISTERS TRIED THIS SHOT TOO'",
+       "arquivo": "t03_irmas_antes_depois_00-01-30.jpg"
+      },
+      {
+       "ts": "1:32",
+       "legenda": "Lettering 'BAKING SODA' sobre mulher na cozinha",
+       "arquivo": "t03_baking_soda_lettering_cozinha_00-01-32.jpg"
+      },
+      {
+       "ts": "1:34",
+       "legenda": "Mulher 2; 'I DIDN'T HAVE TO CHANGE ANYTHING ABOUT MY LIFESTYLE'",
+       "arquivo": "t03_mulher2_didnt_have_to_change_00-01-34.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "MULHER 2 (depoimento, regata preta)",
+       "en": "I used to hide behind baggy, dark clothes, but in just 10 days, the stubborn belly fat simply disappeared. And it wasn't just me. My 2 sisters tried this shot too. With this simple baking soda trick, I didn't have to change anything about my…",
+       "pt": "Eu me escondia atrás de roupas largas e escuras, mas, em só 10 dias, a gordura teimosa da barriga simplesmente desapareceu. E não foi só eu. As minhas 2 irmãs testaram este shot também. Com este truque simples do bicarbonato, eu não precisei mudar nada no meu…"
+      }
+     ]
+    },
+    {
+     "inicio": "1:36",
+     "fim": "2:35",
+     "prints": [
+      {
+       "ts": "1:36",
+       "legenda": "Dra. Ania; 'AFTER SEEING COUNTLESS VIDEOS ONLINE'",
+       "arquivo": "t03_ania_countless_videos_online_00-01-36.jpg"
+      },
+      {
+       "ts": "1:38",
+       "legenda": "Copo e bicarbonato em P&B; 'TEACHING THE WRONG VERSION OF THIS SHOT'",
+       "arquivo": "t03_copo_pb_wrong_version_00-01-38.jpg"
+      },
+      {
+       "ts": "1:40",
+       "legenda": "Caixa de bicarbonato em P&B; 'I DECIDED TO RECORD A VIDEO SHOWING THE TRUTH'",
+       "arquivo": "t03_caixa_bicarbonato_pb_record_video_00-01-40.jpg"
+      },
+      {
+       "ts": "1:44",
+       "legenda": "Dra. Ania; lettering '18 MILLION VIEWS'",
+       "arquivo": "t03_ania_18_million_views_00-01-44.jpg"
+      },
+      {
+       "ts": "1:46",
+       "legenda": "Mulher gorda 'before'; 'AND PEOPLE COMPLETELY SHOCKED'",
+       "arquivo": "t03_mulher_before_shocked_00-01-46.jpg"
+      },
+      {
+       "ts": "1:47",
+       "legenda": "Mulher de cardigã lilás; 'THAT SOMETHING SO SIMPLE'",
+       "arquivo": "t03_mulher_cardigan_something_so_simple_00-01-47.jpg"
+      },
+      {
+       "ts": "1:49",
+       "legenda": "Mulher com jeans largo; lettering 'LESS THAN $2'",
+       "arquivo": "t03_less_than_2_dollars_00-01-49.jpg"
+      },
+      {
+       "ts": "1:50",
+       "legenda": "Lettering 'LESS THAN $2 SO POWERFUL'",
+       "arquivo": "t03_less_than_2_so_powerful_00-01-50.jpg"
+      },
+      {
+       "ts": "1:54",
+       "legenda": "Dra. Ania; 'BAKING SODA GOES WAY BEYOND A SIMPLE KITCHEN INGREDIENT'",
+       "arquivo": "t03_ania_baking_soda_goes_way_beyond_00-01-54.jpg"
+      },
+      {
+       "ts": "1:57",
+       "legenda": "Mãos na bancada com limão, copo com gelo e bicarbonato; 'WHEN COMBINED WITH LEMON'",
+       "arquivo": "t03_bancada_limao_copo_gelo_00-01-57.jpg"
+      },
+      {
+       "ts": "1:59",
+       "legenda": "Bancada; 'ICE COLD WATER AND THIS YELLOW BARIATRIC POWDER'",
+       "arquivo": "t03_yellow_bariatric_powder_00-01-59.jpg"
+      },
+      {
+       "ts": "2:02",
+       "legenda": "Animação de células vermelhas; 'IT WORKS BY ACTIVATING'",
+       "arquivo": "t03_celulas_vermelhas_activating_00-02-02.jpg"
+      },
+      {
+       "ts": "2:04",
+       "legenda": "Animação; 'THE IMMEDIATE RELEASE OF TWO SATIETY HORMONES'",
+       "arquivo": "t03_two_satiety_hormones_00-02-04.jpg"
+      },
+      {
+       "ts": "2:06",
+       "legenda": "Moléculas GLP-1 e GIP; 'THAT WERE DORMANT IN YOUR BODY'",
+       "arquivo": "t03_glp1_gip_dormant_00-02-06.jpg"
+      },
+      {
+       "ts": "2:08",
+       "legenda": "Seringa em close; 'THE SAME ONES THAT ARE SYNTHETICALLY AND DANGEROUSLY REPLICATED'",
+       "arquivo": "t03_seringa_synthetically_replicated_00-02-08.jpg"
+      },
+      {
+       "ts": "2:11",
+       "legenda": "Médico de jaleco; 'BY MEDICATIONS'",
+       "arquivo": "t03_medico_jaleco_medications_00-02-11.jpg"
+      },
+      {
+       "ts": "2:12",
+       "legenda": "Canetas de Ozempic e Mounjaro; 'LIKE OZEMPIC AND MOUNJARO'",
+       "arquivo": "t03_canetas_ozempic_mounjaro_00-02-12.jpg"
+      },
+      {
+       "ts": "2:14",
+       "legenda": "Dra. Ania; 'BUT HERE'S WHAT NOBODY IS TALKING ABOUT'",
+       "arquivo": "t03_ania_nobody_is_talking_about_00-02-14.jpg"
+      },
+      {
+       "ts": "2:18",
+       "legenda": "Dra. Ania; 'ACTIVATES THESE HORMONES FOR ONLY A FEW HOURS'",
+       "arquivo": "t03_ania_only_a_few_hours_00-02-18.jpg"
+      },
+      {
+       "ts": "2:21",
+       "legenda": "Casal na bancada com bicarbonato e vinagre; 'THE CORRECT VERSION KEEPS THESE HORMONES ACTIVE'",
+       "arquivo": "t03_casal_bancada_correct_version_00-02-21.jpg"
+      },
+      {
+       "ts": "2:23",
+       "legenda": "Adele (avatar) na cozinha com bicarbonato; '24 HOURS A DAY EVEN WHILE YOU SLEEP'",
+       "arquivo": "t03_adele_cozinha_bicarbonato_00-02-23.jpg"
+      },
+      {
+       "ts": "2:26",
+       "legenda": "Dra. Ania; 'THAT'S WHY THE WEIGHT GOES AWAY AND DOESN'T COME BACK'",
+       "arquivo": "t03_ania_weight_doesnt_come_back_00-02-26.jpg"
+      },
+      {
+       "ts": "2:30",
+       "legenda": "Antes e depois 'If I can do it, you can do it'; 'YOUR BODY STARTS BURNING THE FAT STORED IN YOUR BELLY'",
+       "arquivo": "t03_antes_depois_if_i_can_do_it_00-02-30.jpg"
+      },
+      {
+       "ts": "2:33",
+       "legenda": "Antes e depois (rosa); 'ARMS AND THIGHS'",
+       "arquivo": "t03_antes_depois_arms_and_thighs_00-02-33.jpg"
+      },
+      {
+       "ts": "2:35",
+       "legenda": "Lettering '24 HOURS A DAY'",
+       "arquivo": "t03_24_hours_a_day_00-02-35.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. ANIA (avatar, blazer azul claro, 'obesity specialist from Yale')",
+       "en": "After seeing countless videos online teaching the wrong version of this shot, I decided to record a video showing the truth. The result? Over 18 million views and people completely shocked that something so simple, costing less than $2, could be so powerful. And contrary to what everyone thinks, baking soda goes way beyond a simple kitchen ingredient. When combined with lemon, ice-cold water, and this yellow bariatric powder, it works by activating the immediate release of 2 satiety hormones that were dormant in your body. The same ones that are synthetically and dangerously replicated by medications like Ozempic and Mounjaro. But here's what nobody is talking about. The version circulating on the internet activates these hormones for only a few hours. The correct version keeps these hormones active 24 hours a day, even while you sleep. That's why the weight goes away and doesn't come back. Your appetite disappears. Your body starts burning the fat stored in your belly, arms, and thighs 24 hours a day, 7 days a week.",
+       "pt": "Depois de ver inúmeros vídeos na internet ensinando a versão errada deste shot, eu decidi gravar um vídeo mostrando a verdade. O resultado? Mais de 18 milhões de visualizações e pessoas completamente chocadas que algo tão simples, custando menos de $2, pudesse ser tão poderoso. E, ao contrário do que todo mundo pensa, o bicarbonato vai muito além de um simples ingrediente de cozinha. Quando combinado com limão, água gelada e este pó bariátrico amarelo, ele funciona ativando a liberação imediata de 2 hormônios da saciedade que estavam adormecidos no seu corpo. Os mesmos que são replicados de forma sintética e perigosa por remédios como Ozempic e Mounjaro. Mas aqui está o que ninguém está falando. A versão que circula na internet ativa esses hormônios por só algumas horas. A versão correta mantém esses hormônios ativos 24 horas por dia, mesmo enquanto você dorme. É por isso que o peso vai embora e não volta. O seu apetite desaparece. O seu corpo começa a queimar a gordura estocada na barriga, nos braços e nas coxas 24 horas por dia, 7 dias por semana."
+      }
+     ]
+    },
+    {
+     "inicio": "2:36",
+     "fim": "2:55",
+     "prints": [
+      {
+       "ts": "2:36",
+       "legenda": "Lettering '7 DAYS A WEEK'",
+       "arquivo": "t03_7_days_a_week_00-02-36.jpg"
+      },
+      {
+       "ts": "2:37",
+       "legenda": "Mulher 3 (top branco) com dois copos e tigela; 'TWO SOURCES of fat and carbohydrate'",
+       "arquivo": "t03_mulher3_copos_two_sources_00-02-37.jpg"
+      },
+      {
+       "ts": "2:41",
+       "legenda": "Chaleira despejando água no copo; 'JUST PLAIN WATER'",
+       "arquivo": "t03_chaleira_plain_water_00-02-41.jpg"
+      },
+      {
+       "ts": "2:43",
+       "legenda": "Copos; 'THE FAT IS STILL THERE'",
+       "arquivo": "t03_copos_fat_still_there_00-02-43.jpg"
+      },
+      {
+       "ts": "2:46",
+       "legenda": "Mulher 3 com o frasco; 'NOW LET'S TEST DR. ANIA'S BAKING SODA WATER SHOT'",
+       "arquivo": "t03_mulher3_dr_anias_baking_00-02-46.jpg"
+      },
+      {
+       "ts": "2:48",
+       "legenda": "Despejando o shot no copo; 'LET'S POUR IT AND SEE WHAT HAPPENS'",
+       "arquivo": "t03_despejando_shot_lets_pour_00-02-48.jpg"
+      },
+      {
+       "ts": "2:51",
+       "legenda": "Copo com a gordura; 'IS MELTING. IT REALLY WORKS.'",
+       "arquivo": "t03_copo_is_melting_00-02-51.jpg"
+      },
+      {
+       "ts": "2:54",
+       "legenda": "Mulher 3 mexendo o copo; 'THIS BURNING ALL THE UNWANTED FAT FROM YOUR BODY'",
+       "arquivo": "t03_mulher3_all_the_unwanted_fat_00-02-54.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "MULHER 3 (demonstração com os copos)",
+       "en": "Here we have 2 sources of fat and carbohydrates, similar to what we have in our body. Let's add just plain water. See, the fat is still there. The same thing happens in your body. Now let's test Dr. Ania's baking soda water shot. Let's pour it over the fat and see what happens. See, the fat is melting. It really works. Imagine this burning all the unwanted fat from your body.",
+       "pt": "Aqui temos 2 fontes de gordura e carboidratos, parecidas com o que temos no nosso corpo. Vamos adicionar só água pura. Viu, a gordura continua lá. A mesma coisa acontece no seu corpo. Agora vamos testar o shot de água com bicarbonato da Dra. Ania. Vamos despejar sobre a gordura e ver o que acontece. Viu, a gordura está derretendo. Funciona de verdade. Imagine isso queimando toda a gordura indesejada do seu corpo."
+      }
+     ]
+    },
+    {
+     "inicio": "2:56",
+     "fim": "3:38",
+     "prints": [
+      {
+       "ts": "2:56",
+       "legenda": "Dra. Ania; 'IT'S LIKE TRICKING YOUR METABOLISM INTO DOING EXACTLY WHAT YOU WANT'",
+       "arquivo": "t03_ania_tricking_your_metabolism_00-02-56.jpg"
+      },
+      {
+       "ts": "3:00",
+       "legenda": "Cartela 'SIMPLE' / 'NATURAL'",
+       "arquivo": "t03_simple_natural_00-03-00.jpg"
+      },
+      {
+       "ts": "3:02",
+       "legenda": "Barriga magra; 'WORKS ON THE VERY FIRST DAY'",
+       "arquivo": "t03_works_on_the_very_first_day_00-03-02.jpg"
+      },
+      {
+       "ts": "3:04",
+       "legenda": "Despejando bicarbonato na tigela; 'WITH JUST ONE SPOON A DAY'",
+       "arquivo": "t03_caixa_bicarbonato_one_spoon_00-03-04.jpg"
+      },
+      {
+       "ts": "3:06",
+       "legenda": "Mulher de top preto e jeans largo (celular); 'TO REPLACE YOUR ENTIRE WARDROBE'",
+       "arquivo": "t03_mulher_top_preto_replace_wardrobe_00-03-06.jpg"
+      },
+      {
+       "ts": "3:08",
+       "legenda": "Mulher com jeans largo; 'IN A WEEK AFTER ALL THE BUZZ'",
+       "arquivo": "t03_mulher_jeans_largo_in_a_week_00-03-08.jpg"
+      },
+      {
+       "ts": "3:10",
+       "legenda": "Dra. Ania; 'THIS BAKING SODA TRICK LEFT THE CELEBRITY WORLD'",
+       "arquivo": "t03_ania_celebrity_world_00-03-10.jpg"
+      },
+      {
+       "ts": "3:11",
+       "legenda": "Jennifer Aniston em evento; 'THIS BAKING SODA TRICK LEFT THE CELEBRITY WORLD'",
+       "arquivo": "t03_jennifer_aniston_celebrity_00-03-11.jpg"
+      },
+      {
+       "ts": "3:12",
+       "legenda": "Rebel Wilson com amiga; 'AND MADE ITS WAY TO YOU'",
+       "arquivo": "t03_rebel_wilson_made_its_way_00-03-12.jpg"
+      },
+      {
+       "ts": "3:15",
+       "legenda": "Antes e depois com '121,300'; 'IT HAS ALREADY HELPED OVER'",
+       "arquivo": "t03_121300_antes_depois_00-03-15.jpg"
+      },
+      {
+       "ts": "3:17",
+       "legenda": "Lettering 'MEN AND WOMAN' / '25 AND 80'",
+       "arquivo": "t03_men_and_woman_25_and_80_00-03-17.jpg"
+      },
+      {
+       "ts": "3:20",
+       "legenda": "Bandeiras dos EUA e do Canadá; 'FROM THE UNITED STATES TO CANADA'",
+       "arquivo": "t03_bandeiras_eua_canada_00-03-20.jpg"
+      },
+      {
+       "ts": "3:22",
+       "legenda": "Corpo anatômico com gordura amarela; 'THE AUTOMATIC BURNING OF OVER 11 POUNDS OF FAT'",
+       "arquivo": "t03_anatomia_gordura_11_pounds_00-03-22.jpg"
+      },
+      {
+       "ts": "3:25",
+       "legenda": "Corpo anatômico; 'EVERY 10 DAYS'",
+       "arquivo": "t03_every_10_days_00-03-25.jpg"
+      },
+      {
+       "ts": "3:27",
+       "legenda": "Mulher no laptop; 'WITHOUT CHANGING A SINGLE SECOND OF THEIR ROUTINE'",
+       "arquivo": "t03_mulher_laptop_routine_00-03-27.jpg"
+      },
+      {
+       "ts": "3:30",
+       "legenda": "Dra. Ania; 'ONCE AGAIN THAT THIS METHOD WORKS FOR ANYONE'",
+       "arquivo": "t03_ania_works_for_anyone_00-03-30.jpg"
+      },
+      {
+       "ts": "3:33",
+       "legenda": "Cartela preta 'DOCTOR JENNIFER ASHTON'",
+       "arquivo": "t03_doctor_jennifer_ashton_cartela_00-03-33.jpg"
+      },
+      {
+       "ts": "3:34",
+       "legenda": "Dra. Jennifer Ashton (avatar) em cima e Dra. Ania embaixo (tela dividida); 'DOCTOR JENNIFER ASHTON'",
+       "arquivo": "t03_jen_ashton_e_ania_split_00-03-34.jpg"
+      },
+      {
+       "ts": "3:38",
+       "legenda": "Tela dividida; 'AND HOW IT CAN HELP YOU LOSE WEIGHT'",
+       "arquivo": "t03_jen_ashton_lose_weight_00-03-38.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. ANIA (avatar, blazer azul claro, 'obesity specialist from Yale')",
+       "en": "It's like tricking your metabolism into doing exactly what you want. Simple, natural, and it works on the very first day. With just 1 spoon a day, you're going to need to replace your entire wardrobe in a week. After all the buzz, this baking soda trick left the celebrity world and made its way to you. It has already helped over 121,300 men and women between 25 and 80 years old, from the United States to Canada, activating the automatic burning of over 11 pounds of fat every 10 days, without changing a single second of their routine. And to prove once again that this method works for anyone, I brought renowned physician Dr. Jennifer Ashton to talk about this baking soda water shot and how it can help you lose weight in record time, with no side effects.",
+       "pt": "É como enganar o seu metabolismo para que ele faça exatamente o que você quer. Simples, natural, e funciona já no primeiro dia. Com só 1 colher por dia, você vai precisar trocar o guarda-roupa inteiro em uma semana. Depois de todo o alvoroço, este truque do bicarbonato saiu do mundo das celebridades e chegou até você. Ele já ajudou mais de 121.300 homens e mulheres entre 25 e 80 anos, dos Estados Unidos ao Canadá, ativando a queima automática de mais de 11 libras de gordura a cada 10 dias, sem mudar um único segundo da rotina. E, para provar mais uma vez que este método funciona para qualquer pessoa, eu trouxe a renomada médica Dra. Jennifer Ashton para falar sobre este shot de água com bicarbonato e como ele pode te ajudar a emagrecer em tempo recorde, sem efeitos colaterais."
+      }
+     ]
+    },
+    {
+     "inicio": "3:39",
+     "fim": "4:28",
+     "prints": [
+      {
+       "ts": "3:40",
+       "legenda": "Tela dividida; 'WITH NO SIDE EFFECTS'",
+       "arquivo": "t03_jen_ashton_no_side_effects_00-03-40.jpg"
+      },
+      {
+       "ts": "3:41",
+       "legenda": "Mãe (loira, regata preta); 'AFTER MENOPAUSE'",
+       "arquivo": "t03_mae_loira_after_menopause_00-03-41.jpg"
+      },
+      {
+       "ts": "3:44",
+       "legenda": "Mãe; 'I FELT BLOATED HEAVY'",
+       "arquivo": "t03_mae_bloated_heavy_00-03-44.jpg"
+      },
+      {
+       "ts": "3:49",
+       "legenda": "Mãe; 'BUT WITH MY CRAZY MOM ROUTINE I'",
+       "arquivo": "t03_mae_crazy_mom_routine_00-03-49.jpg"
+      },
+      {
+       "ts": "3:53",
+       "legenda": "Mãe; 'OR DO THE EXERCISES MY DOCTOR RECOMMENDED'",
+       "arquivo": "t03_mae_exercises_doctor_recommended_00-03-53.jpg"
+      },
+      {
+       "ts": "3:56",
+       "legenda": "Mulher ruiva no espelho; 'I TRIED OZEMPIC FOR THREE MONTHS'",
+       "arquivo": "t03_ruiva_espelho_ozempic_3_months_00-03-56.jpg"
+      },
+      {
+       "ts": "3:59",
+       "legenda": "Mulher com a mão na cabeça; 'I LOST WEIGHT BUT STOPPED BECAUSE OF THE NAUSEA'",
+       "arquivo": "t03_mulher_nausea_00-03-59.jpg"
+      },
+      {
+       "ts": "4:01",
+       "legenda": "Lettering 'WEIGHT CAME BACK DOUBLE'",
+       "arquivo": "t03_weight_came_back_double_00-04-01.jpg"
+      },
+      {
+       "ts": "4:03",
+       "legenda": "Lettering 'LESS THAN A MONTH'",
+       "arquivo": "t03_less_than_a_month_00-04-03.jpg"
+      },
+      {
+       "ts": "4:05",
+       "legenda": "Despejando o shot amarelo na jarra com limões; 'DOCTOR ANIA'S BAKING SODA WATER SHOT'",
+       "arquivo": "t03_despejando_shot_amarelo_jarra_00-04-05.jpg"
+      },
+      {
+       "ts": "4:07",
+       "legenda": "Mulher loira no carro com copo; 'HONESTLY I STILL CAN'T BELIEVE IT'",
+       "arquivo": "t03_mulher_carro_cant_believe_it_00-04-07.jpg"
+      },
+      {
+       "ts": "4:11",
+       "legenda": "Mãe; lettering '38 POUNDS'",
+       "arquivo": "t03_mae_38_pounds_00-04-11.jpg"
+      },
+      {
+       "ts": "4:15",
+       "legenda": "Pizza; 'I'M STILL EATING MY PIZZA ON FRIDAYS'",
+       "arquivo": "t03_pizza_fridays_00-04-15.jpg"
+      },
+      {
+       "ts": "4:18",
+       "legenda": "Chocolate quente com marshmallows; 'AND MY HOT CHOCOLATE IN THE MORNING'",
+       "arquivo": "t03_hot_chocolate_morning_00-04-18.jpg"
+      },
+      {
+       "ts": "4:22",
+       "legenda": "Mãe; 'DOCTOR ANYA PEOPLE DESERVE TO KNOW ABOUT THIS METHOD'",
+       "arquivo": "t03_mae_people_deserve_to_know_00-04-22.jpg"
+      },
+      {
+       "ts": "4:28",
+       "legenda": "Mãe; 'IT CAN WORK FOR ANYONE'",
+       "arquivo": "t03_mae_it_can_work_for_anyone_00-04-28.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. JENNIFER ASHTON (avatar)",
+       "en": "Hi, I'm Dr. Jennifer Ashton, and I'm a renowned physician.",
+       "pt": "Oi, eu sou a Dra. Jennifer Ashton, e sou uma médica renomada."
+      },
+      {
+       "falante": "MÃE (depoimento, loira, pós-menopausa)",
+       "en": "After menopause, my body was never the same. I felt bloated, heavy, unattractive, and I knew I needed to change something. But with my crazy mom routine, I just couldn't stick to a diet or do the exercises my doctor recommended. I tried Ozempic for 3 months. I lost weight but stopped because of the nausea, and the weight came back double in less than a month. Thank God I started taking Dr. Ania's baking soda water shot. Honestly, I still can't… I can't believe it. It really works! I lost 38 pounds without changing absolutely anything in my diet. I'm still eating my pizza on Fridays and my hot chocolate in the morning. I'm recording this video because you need to share this with everyone. Dr. Ania, people deserve to know about this method. If it worked for me, someone who's always on the go, it can work for anyone.",
+       "pt": "Depois da menopausa, o meu corpo nunca mais foi o mesmo. Eu me sentia inchada, pesada, sem atrativo, e sabia que precisava mudar alguma coisa. Mas, com a minha rotina maluca de mãe, eu simplesmente não conseguia seguir uma dieta nem fazer os exercícios que o meu médico recomendava. Eu tentei Ozempic por 3 meses. Perdi peso, mas parei por causa da náusea, e o peso voltou em dobro em menos de um mês. Graças a Deus eu comecei a tomar o shot de água com bicarbonato da Dra. Ania. Sinceramente, eu ainda não… eu não consigo acreditar. Funciona de verdade! Eu perdi 38 libras sem mudar absolutamente nada na minha dieta. Continuo comendo a minha pizza às sextas e o meu chocolate quente de manhã. Estou gravando este vídeo porque você precisa compartilhar isso com todo mundo. Dra. Ania, as pessoas merecem conhecer este método. Se funcionou para mim, alguém que vive na correria, pode funcionar para qualquer pessoa."
+      }
+     ]
+    },
+    {
+     "inicio": "4:29",
+     "fim": "5:05",
+     "prints": [
+      {
+       "ts": "4:29",
+       "legenda": "Dra. Ania; 'WHAT YOU'RE ABOUT TO SEE IS A SLAP IN THE FACE TO'",
+       "arquivo": "t03_ania_slap_in_the_face_00-04-29.jpg"
+      },
+      {
+       "ts": "4:31",
+       "legenda": "Tigela vermelha; lettering 'DIETS'",
+       "arquivo": "t03_diets_tigela_vermelha_00-04-31.jpg"
+      },
+      {
+       "ts": "4:32",
+       "legenda": "Mulher treinando; lettering 'WORKOUT PROGRAMS'",
+       "arquivo": "t03_workout_programs_00-04-32.jpg"
+      },
+      {
+       "ts": "4:34",
+       "legenda": "Homem de regata cozinhando; 'INFLUENCERS WHO SAY YOU LIKE NEED TO EAT'",
+       "arquivo": "t03_influencers_eat_like_rabbit_00-04-34.jpg"
+      },
+      {
+       "ts": "4:37",
+       "legenda": "Página da BBC com vídeo da Dra. Ania; 'SCIENTIFICALLY PROVEN BY THE TOP RESEARCHERS AT YALE AND HARVARD'",
+       "arquivo": "t03_bbc_empire_state_yale_harvard_00-04-37.jpg"
+      },
+      {
+       "ts": "4:42",
+       "legenda": "Dra. Ania; 'THIS ISN'T ON THE COVER OF EVERY NEWSPAPER'",
+       "arquivo": "t03_ania_cover_of_every_newspaper_00-04-42.jpg"
+      },
+      {
+       "ts": "4:46",
+       "legenda": "Cientista de jaleco; 'BECAUSE THE PHARMACEUTICAL INDUSTRY'",
+       "arquivo": "t03_cientista_jaleco_pharmaceutical_00-04-46.jpg"
+      },
+      {
+       "ts": "4:48",
+       "legenda": "Cientista no microscópio; 'HAS BEEN MANIPULATING THIS MARKET'",
+       "arquivo": "t03_microscopio_manipulating_market_00-04-48.jpg"
+      },
+      {
+       "ts": "4:51",
+       "legenda": "Dra. Ania; 'DEPENDENT AND TRAPPED IN LONG EXPENSIVE TREATMENTS'",
+       "arquivo": "t03_ania_dependent_and_trapped_00-04-51.jpg"
+      },
+      {
+       "ts": "4:54",
+       "legenda": "Tigelas de vidro com mistura; 'ONCE YOU FOLLOW THIS STEP BY STEP'",
+       "arquivo": "t03_tigelas_vidro_step_by_step_00-04-54.jpg"
+      },
+      {
+       "ts": "4:57",
+       "legenda": "Células; 'AND PERMANENTLY ACTIVATE'",
+       "arquivo": "t03_celulas_permanently_activate_00-04-57.jpg"
+      },
+      {
+       "ts": "4:58",
+       "legenda": "Lettering 'HORMONE POWER'",
+       "arquivo": "t03_hormone_power_00-04-58.jpg"
+      },
+      {
+       "ts": "5:00",
+       "legenda": "Barriga com gordura amarela; 'NO MATTER HOW MUCH YOU EAT'",
+       "arquivo": "t03_barriga_gordura_no_matter_how_much_00-05-00.jpg"
+      },
+      {
+       "ts": "5:02",
+       "legenda": "Barriga magra; 'NO EXPENSIVE MEDICATIONS OR SURGERIES'",
+       "arquivo": "t03_no_expensive_medications_00-05-02.jpg"
+      },
+      {
+       "ts": "5:04",
+       "legenda": "Dra. Ania; 'THIS WORKS REGARDLESS OF YOUR AGE, GENETICS OR WEIGHT HISTORY'",
+       "arquivo": "t03_ania_regardless_of_your_age_00-05-04.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. ANIA (avatar, blazer azul claro, 'obesity specialist from Yale')",
+       "en": "What you're about to see is a slap in the face to diets, workout programs, and those influencers who say you need to eat like a rabbit to lose weight. You're about to discover something scientifically proven by the top researchers at Yale and Harvard. The only reason this isn't on the cover of every newspaper and magazine is because the pharmaceutical industry has been manipulating this market for years. They want to keep people like you dependent and trapped in long, expensive treatments. Once you follow this step by step, you're going to safely and permanently activate the hormones that will force the fat out, no matter how much you eat. No expensive medications or surgeries. This works regardless of your age, genetics, or weight history.",
+       "pt": "O que você está prestes a ver é um tapa na cara das dietas, dos programas de treino e daqueles influenciadores que dizem que você precisa comer como um coelho para emagrecer. Você está prestes a descobrir algo comprovado cientificamente pelos maiores pesquisadores de Yale e Harvard. O único motivo de isto não estar na capa de todo jornal e revista é que a indústria farmacêutica vem manipulando este mercado há anos. Eles querem manter pessoas como você dependentes e presas em tratamentos longos e caros. Quando você seguir este passo a passo, vai ativar de forma segura e permanente os hormônios que vão forçar a gordura para fora, não importa o quanto você coma. Sem remédios caros nem cirurgias. Isto funciona independentemente da sua idade, genética ou histórico de peso."
+      }
+     ]
+    },
+    {
+     "inicio": "5:06",
+     "fim": "5:32",
+     "prints": [
+      {
+       "ts": "5:07",
+       "legenda": "Tigela com mistura amarela; 'SO HERE'S THE INVITATION I HAVE FOR YOU'",
+       "arquivo": "t03_tigela_amarela_invitation_00-05-07.jpg"
+      },
+      {
+       "ts": "5:10",
+       "legenda": "Tigela amarela; 'ARE YOU WILLING TO SEE HOW A SIMPLE SHOT OF'",
+       "arquivo": "t03_are_you_willing_simple_shot_00-05-10.jpg"
+      },
+      {
+       "ts": "5:11",
+       "legenda": "Lettering 'BAKING SODA' sobre a mistura",
+       "arquivo": "t03_baking_soda_lettering_amarelo_00-05-11.jpg"
+      },
+      {
+       "ts": "5:13",
+       "legenda": "Casal; lettering 'LEMON AND YELLOW PORDER'",
+       "arquivo": "t03_lemon_and_yellow_powder_00-05-13.jpg"
+      },
+      {
+       "ts": "5:15",
+       "legenda": "Casal na bancada; 'IS GOING TO MAKE YOU LOSE AT LEAST'",
+       "arquivo": "t03_casal_lose_at_least_00-05-15.jpg"
+      },
+      {
+       "ts": "5:16",
+       "legenda": "Mulher no carro; lettering '9 POUNDS NEXT WEEK'",
+       "arquivo": "t03_9_pounds_next_week_00-05-16.jpg"
+      },
+      {
+       "ts": "5:18",
+       "legenda": "Mulher no carro; lettering 'EAT MORE EXERCISE LESS'",
+       "arquivo": "t03_eat_more_exercise_less_00-05-18.jpg"
+      },
+      {
+       "ts": "5:20",
+       "legenda": "Dra. Ania; 'IF YOU SAID YES GREAT'",
+       "arquivo": "t03_ania_if_you_said_yes_00-05-20.jpg"
+      },
+      {
+       "ts": "5:22",
+       "legenda": "Dra. Ania; 'I CAN ALREADY TELL YOU'RE A SMART WOMAN'",
+       "arquivo": "t03_ania_smart_woman_00-05-22.jpg"
+      },
+      {
+       "ts": "5:25",
+       "legenda": "Dra. Ania; 'FROM MY INTERVIEW WITH OPRAH'",
+       "arquivo": "t03_ania_interview_with_oprah_00-05-25.jpg"
+      },
+      {
+       "ts": "5:26",
+       "legenda": "Dra. Ania e Oprah despejando bicarbonato na tigela; 'WHERE I EXPLAIN EXACTLY HOW TO PREPARE THIS SHOT'",
+       "arquivo": "t03_ania_oprah_despejando_bicarbonato_00-05-26.jpg"
+      },
+      {
+       "ts": "5:30",
+       "legenda": "Dra. Ania; 'THE RIGHT WAY PAY VERY CLOSE ATTENTION TO EVERY DETAIL'",
+       "arquivo": "t03_ania_pay_close_attention_00-05-30.jpg"
+      },
+      {
+       "ts": "5:32",
+       "legenda": "Estúdio de TV ('Jenna') com Oprah e Dra. Ania no sofá (5:32, início do clipe)",
+       "arquivo": "t03_estudio_jenna_oprah_ania_00-05-32.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. ANIA (avatar, blazer azul claro, 'obesity specialist from Yale')",
+       "en": "So, here's the invitation I have for you. Are you willing to see how a simple shot of baking soda mixed with lemon and this $2 yellow powder is going to make you lose at least 9 pounds next week, even if you eat more and exercise less? If you said yes, great! I can already tell you're a smart woman. Now I'm going to show you the clip from my interview with Oprah where I explain exactly how to prepare this shot the right way. Pay very close attention to every detail.",
+       "pt": "Então, aqui está o convite que eu tenho para você. Você está disposta a ver como um simples shot de bicarbonato misturado com limão e este pó amarelo de $2 vai te fazer perder pelo menos 9 libras na semana que vem, mesmo comendo mais e se exercitando menos? Se você disse sim, ótimo! Eu já consigo ver que você é uma mulher inteligente. Agora eu vou te mostrar o clipe da minha entrevista com a Oprah, onde eu explico exatamente como preparar este shot do jeito certo. Preste muita atenção em cada detalhe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "titulo": "TRECHO 04 — 'LeafTide 23/09' (Drive), LEAD 0:00 → 2:31 — O truque do matcha da Melissa McCarthy e a Dra. Rhonda Patrick (avatares)",
+   "inicio": "0:00",
+   "fim": "2:31",
+   "mini": [
+    {
+     "inicio": "0:00",
+     "fim": "0:13",
+     "prints": [
+      {
+       "ts": "0:00",
+       "legenda": "Abertura: Oprah (avatar) no sofá com microfone de podcast; legenda 'controversial matcha trick'",
+       "arquivo": "t04_oprah_podcast_controversial_00-00-00.jpg"
+      },
+      {
+       "ts": "0:02",
+       "legenda": "Melissa McCarthy antes e depois no tapete vermelho; 'McCarthy... go from a size XL to a size S'",
+       "arquivo": "t04_melissa_mccarthy_tapete_vermelho_00-00-02.jpg"
+      },
+      {
+       "ts": "0:06",
+       "legenda": "Mão batendo matcha na tigela; 'viral on social'",
+       "arquivo": "t04_matcha_tigela_viral_00-00-06.jpg"
+      },
+      {
+       "ts": "0:08",
+       "legenda": "Oprah; 'Pay close attention for the next 32 seconds'",
+       "arquivo": "t04_oprah_pay_close_32_seconds_00-00-08.jpg"
+      },
+      {
+       "ts": "0:11",
+       "legenda": "Foto de Rhonda Patrick (jaleco, pipeta) em moldura; 'Rhonda Patrick is about'",
+       "arquivo": "t04_rhonda_patrick_laboratorio_00-00-11.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "OPRAH WINFREY (avatar, podcast)",
+       "en": "The controversial matcha trick that Melissa McCarthy used to go from a size XL to a size S is going viral on social media. Pay close attention for the next 32 seconds because Dr. Rhonda Patrick is about to reveal the recipe.",
+       "pt": "O polêmico truque do matcha que a Melissa McCarthy usou para ir do tamanho XL ao tamanho S está viralizando nas redes sociais. Preste muita atenção pelos próximos 32 segundos, porque a Dra. Rhonda Patrick está prestes a revelar a receita."
+      }
+     ]
+    },
+    {
+     "inicio": "0:14",
+     "fim": "0:35",
+     "prints": [
+      {
+       "ts": "0:14",
+       "legenda": "Dra. Rhonda Patrick (avatar, regata verde) na bancada com copo de matcha, caixa 'ORGANIC MATCHA', vinagre e limões; 'The real matcha'",
+       "arquivo": "t04_rhonda_regata_verde_copo_matcha_00-00-14.jpg"
+      },
+      {
+       "ts": "0:16",
+       "legenda": "Melissa McCarthy antes e depois (vestido roxo e dourado) em moldura; 'recipe that Melissa McCarthy used to lose 60 pounds'",
+       "arquivo": "t04_melissa_antes_depois_roxo_00-00-16.jpg"
+      },
+      {
+       "ts": "0:19",
+       "legenda": "Matcha sendo batido com logo do TikTok; 'is not the one being shared all over social media'",
+       "arquivo": "t04_matcha_batendo_tiktok_00-00-19.jpg"
+      },
+      {
+       "ts": "0:22",
+       "legenda": "Copo com gelo e X vermelho; 'That version simply doesn't work'",
+       "arquivo": "t04_copo_gelo_x_vermelho_00-00-22.jpg"
+      },
+      {
+       "ts": "0:23",
+       "legenda": "Dra. Rhonda; 'Today, I'm going to show you the correct version'",
+       "arquivo": "t04_rhonda_today_im_going_to_show_00-00-23.jpg"
+      },
+      {
+       "ts": "0:25",
+       "legenda": "Gráfico 'Mounjaro Efficiency in Relation to Duration of Use' x 'Efficiency of the Matcha Method'; 'a version 3 times more powerful than Mounjaro'",
+       "arquivo": "t04_grafico_mounjaro_efficiency_00-00-25.jpg"
+      },
+      {
+       "ts": "0:29",
+       "legenda": "Prateleira com potes de 'Premium Matcha Green Tea' e etiqueta $8.99; 'So go to Walmart and grab a simple package of matcha'",
+       "arquivo": "t04_prateleira_matcha_walmart_8_99_00-00-29.jpg"
+      },
+      {
+       "ts": "0:32",
+       "legenda": "Dra. Rhonda gesticulando; 'because Melissa McCarthy is about to show you exactly'",
+       "arquivo": "t04_rhonda_melissa_is_about_to_show_00-00-32.jpg"
+      },
+      {
+       "ts": "0:34",
+       "legenda": "Copo de matcha sendo mexido; 'how you can prepare this recipe at home starting today'",
+       "arquivo": "t04_copo_matcha_mexendo_prepare_00-00-34.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. RHONDA PATRICK (avatar, regata verde, bancada com matcha)",
+       "en": "The real matcha recipe that Melissa McCarthy used to lose 60 pounds is not the one being shared all over social media. That version simply doesn't work. Today, I'm going to show you the correct version, a version that is up to 3 times more powerful than Mounjaro. So go to Walmart and grab a simple package of matcha because Melissa McCarthy is about to show you exactly how you can prepare this recipe at home starting today.",
+       "pt": "A verdadeira receita de matcha que a Melissa McCarthy usou para perder 60 libras não é a que está sendo compartilhada por todas as redes sociais. Aquela versão simplesmente não funciona. Hoje eu vou te mostrar a versão correta, uma versão até 3 vezes mais poderosa que o Mounjaro. Então vá ao Walmart e pegue um pacote simples de matcha, porque a Melissa McCarthy está prestes a te mostrar exatamente como você pode preparar esta receita em casa a partir de hoje."
+      }
+     ]
+    },
+    {
+     "inicio": "0:36",
+     "fim": "1:06",
+     "prints": [
+      {
+       "ts": "0:37",
+       "legenda": "Melissa McCarthy (avatar, óculos escuros, moletom) em selfie ao ar livre; 'I learned this recipe during a private'",
+       "arquivo": "t04_melissa_selfie_oculos_i_learned_00-00-37.jpg"
+      },
+      {
+       "ts": "0:39",
+       "legenda": "Melissa; '$3,000 consultation with Dr. Rhonda Patrick'",
+       "arquivo": "t04_melissa_3000_consultation_00-00-39.jpg"
+      },
+      {
+       "ts": "0:42",
+       "legenda": "Foto de Rhonda Patrick e Melissa McCarthy juntas em moldura; 'back when she worked as an endocrinologist in Hollywood'",
+       "arquivo": "t04_rhonda_e_melissa_foto_00-00-42.jpg"
+      },
+      {
+       "ts": "0:46",
+       "legenda": "Kelly Clarkson (avatar) preparando matcha na cozinha; 'my friends Kelly Clarkson and Rebel Wilson'",
+       "arquivo": "t04_kelly_clarkson_matcha_cozinha_00-00-46.jpg"
+      },
+      {
+       "ts": "0:48",
+       "legenda": "Rebel Wilson (avatar) bebendo matcha de canudo; 'use to melt fat quickly'",
+       "arquivo": "t04_rebel_wilson_bebendo_matcha_00-00-48.jpg"
+      },
+      {
+       "ts": "0:51",
+       "legenda": "Melissa; 'it's almost impossible to start this recipe today'",
+       "arquivo": "t04_melissa_impossible_to_start_00-00-51.jpg"
+      },
+      {
+       "ts": "0:53",
+       "legenda": "Antes e depois de mulheres em moldura; 'and not lose at least 15 pounds'",
+       "arquivo": "t04_antes_depois_mulheres_15_pounds_00-00-53.jpg"
+      },
+      {
+       "ts": "0:56",
+       "legenda": "Melissa; 'It was the best thing I ever did'",
+       "arquivo": "t04_melissa_the_best_thing_i_ever_did_00-00-56.jpg"
+      },
+      {
+       "ts": "1:01",
+       "legenda": "Melissa McCarthy mais gorda no tapete vermelho; 'I used to hide behind loose, dark clothes'",
+       "arquivo": "t04_melissa_gorda_tapete_hide_behind_00-01-01.jpg"
+      },
+      {
+       "ts": "1:03",
+       "legenda": "Melissa de jaqueta jeans; 'dark clothes'",
+       "arquivo": "t04_melissa_jeans_dark_clothes_00-01-03.jpg"
+      },
+      {
+       "ts": "1:04",
+       "legenda": "Melissa magra no espelho (regata preta); 'but in just 10 days, my belly deflated like a balloon'",
+       "arquivo": "t04_melissa_espelho_regata_preta_10_days_00-01-04.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "MELISSA McCARTHY (avatar, óculos escuros, selfie)",
+       "en": "I learned this recipe during a private $3,000 consultation with Dr. Rhonda Patrick back when she worked as an endocrinologist in Hollywood. This is the same recipe my friends Kelly Clarkson and Rebel Wilson use to melt fat quickly. Honestly, it's almost impossible to start this recipe today and not lose at least 15 pounds. It was the best thing I ever did because I no longer felt comfortable in front of the cameras. I used to hide behind loose, dark clothes, but in just 10 days, my belly deflated like a balloon.",
+       "pt": "Eu aprendi esta receita numa consulta particular de $3.000 com a Dra. Rhonda Patrick, na época em que ela trabalhava como endocrinologista em Hollywood. É a mesma receita que as minhas amigas Kelly Clarkson e Rebel Wilson usam para derreter gordura rápido. Sinceramente, é quase impossível começar esta receita hoje e não perder pelo menos 15 libras. Foi a melhor coisa que eu já fiz, porque eu não me sentia mais confortável na frente das câmeras. Eu me escondia atrás de roupas largas e escuras, mas, em só 10 dias, a minha barriga murchou como um balão."
+      }
+     ]
+    },
+    {
+     "inicio": "1:07",
+     "fim": "1:30",
+     "prints": [
+      {
+       "ts": "1:07",
+       "legenda": "Melissa no espelho; 'And it wasn't just me'",
+       "arquivo": "t04_melissa_espelho_just_me_00-01-07.jpg"
+      },
+      {
+       "ts": "1:08",
+       "legenda": "Kelly Clarkson com copo de matcha em moldura; 'Kelly Clarkson'",
+       "arquivo": "t04_kelly_clarkson_copo_matcha_moldura_00-01-08.jpg"
+      },
+      {
+       "ts": "1:09",
+       "legenda": "Rebel Wilson com copo de matcha; 'Rebel Wilson'",
+       "arquivo": "t04_rebel_wilson_copo_matcha_moldura_00-01-09.jpg"
+      },
+      {
+       "ts": "1:10",
+       "legenda": "Adele com copo de matcha; 'Adele'",
+       "arquivo": "t04_adele_copo_matcha_moldura_00-01-10.jpg"
+      },
+      {
+       "ts": "1:11",
+       "legenda": "Serena Williams com copo de matcha; 'Serena Williams'",
+       "arquivo": "t04_serena_williams_copo_matcha_00-01-11.jpg"
+      },
+      {
+       "ts": "1:12",
+       "legenda": "Melissa; 'They all use this trick'",
+       "arquivo": "t04_melissa_they_all_use_this_trick_00-01-12.jpg"
+      },
+      {
+       "ts": "1:15",
+       "legenda": "Canetas de Ozempic; 'no celebrity wants to keep using Ozempic forever'",
+       "arquivo": "t04_canetas_ozempic_no_celebrity_00-01-15.jpg"
+      },
+      {
+       "ts": "1:18",
+       "legenda": "Caneta de Ozempic na mão; 'deal with side effects'",
+       "arquivo": "t04_caneta_ozempic_mao_side_effects_00-01-18.jpg"
+      },
+      {
+       "ts": "1:19",
+       "legenda": "Mulher comendo hambúrguer no carro; 'or stop eating the foods they love'",
+       "arquivo": "t04_mulher_carro_hamburguer_the_foods_00-01-19.jpg"
+      },
+      {
+       "ts": "1:20",
+       "legenda": "Melissa McCarthy (avatar) na cozinha batendo matcha com saco 'ORGANIC MATCHA'; 'I adapted my entire lifestyle'",
+       "arquivo": "t04_melissa_cozinha_matcha_i_adapted_00-01-20.jpg"
+      },
+      {
+       "ts": "1:24",
+       "legenda": "Melissa na cozinha sorrindo; 'with this simple matcha trick'",
+       "arquivo": "t04_melissa_cozinha_sorrindo_matcha_trick_00-01-24.jpg"
+      },
+      {
+       "ts": "1:25",
+       "legenda": "Melissa (selfie); 'Thank you, Dr. Rhonda Patrick'",
+       "arquivo": "t04_melissa_thank_you_dr_patrick_00-01-25.jpg"
+      },
+      {
+       "ts": "1:28",
+       "legenda": "Melissa; 'I felt that I had a responsibility to share this with other women'",
+       "arquivo": "t04_melissa_responsibility_women_00-01-28.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "MELISSA McCARTHY (avatar, óculos escuros, selfie)",
+       "en": "And it wasn't just me. Kelly Clarkson, Rebel Wilson, Adele, Serena Williams: they all use this trick. The truth is, no celebrity wants to keep using Ozempic forever, deal with side effects, or stop eating the foods they love. I adapted my entire lifestyle with this simple matcha trick. Thank you, Dr. Rhonda Patrick. I felt that I had a responsibility to share this with other women.",
+       "pt": "E não foi só eu. Kelly Clarkson, Rebel Wilson, Adele, Serena Williams: todas usam este truque. A verdade é que nenhuma celebridade quer continuar usando Ozempic para sempre, lidar com efeitos colaterais ou parar de comer as comidas que ama. Eu adaptei todo o meu estilo de vida com este truque simples do matcha. Obrigada, Dra. Rhonda Patrick. Eu senti que tinha a responsabilidade de compartilhar isso com outras mulheres."
+      }
+     ]
+    },
+    {
+     "inicio": "1:31",
+     "fim": "2:02",
+     "prints": [
+      {
+       "ts": "1:31",
+       "legenda": "Dra. Rhonda; 'After seeing countless videos online'",
+       "arquivo": "t04_rhonda_after_seeing_countless_videos_00-01-31.jpg"
+      },
+      {
+       "ts": "1:32",
+       "legenda": "Mulher bebendo em P&B; 'videos online teaching the wrong version'",
+       "arquivo": "t04_mulher_pb_bebendo_videos_online_00-01-32.jpg"
+      },
+      {
+       "ts": "1:33",
+       "legenda": "Liquidificador em P&B; 'wrong version of this recipe'",
+       "arquivo": "t04_liquidificador_pb_wrong_version_00-01-33.jpg"
+      },
+      {
+       "ts": "1:35",
+       "legenda": "Dra. Rhonda; 'I decided to record a video showing the truth'",
+       "arquivo": "t04_rhonda_decided_to_record_00-01-35.jpg"
+      },
+      {
+       "ts": "1:37",
+       "legenda": "Rhonda na cozinha (desfocado); 'More than 2 million views'",
+       "arquivo": "t04_rhonda_cozinha_desfocada_more_than_2_00-01-37.jpg"
+      },
+      {
+       "ts": "1:38",
+       "legenda": "Página do YouTube com o vídeo 'Matcha Green Tea' em moldura; '2 million views'",
+       "arquivo": "t04_youtube_matcha_video_million_views_00-01-38.jpg"
+      },
+      {
+       "ts": "1:40",
+       "legenda": "Antes e depois (blusa floral e verde) em moldura; 'people completely shocked to discover'",
+       "arquivo": "t04_antes_depois_floral_verde_00-01-40.jpg"
+      },
+      {
+       "ts": "1:42",
+       "legenda": "Antes e depois (cinza e preto); 'that something so simple, costing'",
+       "arquivo": "t04_antes_depois_cinza_costing_00-01-42.jpg"
+      },
+      {
+       "ts": "1:43",
+       "legenda": "Antes e depois (azul); 'less than a dollar'",
+       "arquivo": "t04_antes_depois_azul_a_dollar_00-01-43.jpg"
+      },
+      {
+       "ts": "1:44",
+       "legenda": "Antes e depois (vestido rosa) em moldura rosa; 'could be so powerful'",
+       "arquivo": "t04_antes_depois_rosa_so_powerful_00-01-44.jpg"
+      },
+      {
+       "ts": "1:45",
+       "legenda": "Dra. Rhonda; 'Almost no one understands why this works'",
+       "arquivo": "t04_rhonda_almost_no_one_understands_00-01-45.jpg"
+      },
+      {
+       "ts": "1:47",
+       "legenda": "Rhonda e a prima brindando com copos de matcha; 'My cousin was the first person I tested this on'",
+       "arquivo": "t04_rhonda_e_prima_brindando_matcha_00-01-47.jpg"
+      },
+      {
+       "ts": "1:50",
+       "legenda": "Prima antes e depois no espelho (regata vermelha e verde); 'She lost almost 24 pounds in just 21 days'",
+       "arquivo": "t04_prima_antes_depois_espelho_00-01-50.jpg"
+      },
+      {
+       "ts": "1:53",
+       "legenda": "Animação 'GLP-1 → START ACTION' do receptor; 'because this recipe activates the same GLP-1 fat-burning switch'",
+       "arquivo": "t04_glp1_start_action_animacao_00-01-53.jpg"
+      },
+      {
+       "ts": "1:56",
+       "legenda": "Animação de moléculas azuis; 'fat-burning switch used by weight loss injections'",
+       "arquivo": "t04_moleculas_azuis_fat_burning_00-01-56.jpg"
+      },
+      {
+       "ts": "1:59",
+       "legenda": "Mulher apertando a barriga; 'without needles'",
+       "arquivo": "t04_mulher_barriga_needles_00-01-59.jpg"
+      },
+      {
+       "ts": "2:00",
+       "legenda": "Mulher comendo salada; 'without extreme diets'",
+       "arquivo": "t04_mulher_salada_extreme_diets_00-02-00.jpg"
+      },
+      {
+       "ts": "2:01",
+       "legenda": "Notas de dólar; 'and without spending thousands of dollars'",
+       "arquivo": "t04_notas_dolar_without_spending_00-02-01.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. RHONDA PATRICK (avatar, regata verde, bancada com matcha)",
+       "en": "After seeing countless videos online teaching the wrong version of this recipe, I decided to record a video showing the truth. The result? More than 2 million views, and people completely shocked to discover that something so simple, costing less than a dollar, could be so powerful. Almost no one understands why this works. My cousin was the first person I tested this on, and no, this wasn't luck. She lost almost 24 pounds in just 21 days because this recipe activates the same GLP-1 fat-burning switch used by weight loss injections, without needles, without extreme diets, and without spending thousands of dollars.",
+       "pt": "Depois de ver inúmeros vídeos na internet ensinando a versão errada desta receita, eu decidi gravar um vídeo mostrando a verdade. O resultado? Mais de 2 milhões de visualizações e pessoas completamente chocadas ao descobrir que algo tão simples, custando menos de um dólar, pudesse ser tão poderoso. Quase ninguém entende por que isto funciona. A minha prima foi a primeira pessoa em quem eu testei isto, e não, não foi sorte. Ela perdeu quase 24 libras em só 21 dias, porque esta receita ativa o mesmo interruptor de queima de gordura do GLP-1 usado pelas injeções de emagrecimento, sem agulhas, sem dietas extremas e sem gastar milhares de dólares."
+      }
+     ]
+    },
+    {
+     "inicio": "2:03",
+     "fim": "2:31",
+     "prints": [
+      {
+       "ts": "2:04",
+       "legenda": "Rhonda em 'live' no Instagram em moldura; 'before you roll your eyes and say this is impossible'",
+       "arquivo": "t04_rhonda_live_instagram_roll_your_eyes_00-02-04.jpg"
+      },
+      {
+       "ts": "2:06",
+       "legenda": "Rhonda em live despejando no copo; 'I tested this mechanism live to prove it'",
+       "arquivo": "t04_rhonda_live_i_tested_this_mechanism_00-02-06.jpg"
+      },
+      {
+       "ts": "2:09",
+       "legenda": "Saco de matcha 'MADE IN JAPAN' na toalha xadrez; 'When this recipe is prepared the right way'",
+       "arquivo": "t04_saco_matcha_made_in_japan_00-02-09.jpg"
+      },
+      {
+       "ts": "2:11",
+       "legenda": "Xícara com matcha e água; 'and not the way that went viral'",
+       "arquivo": "t04_xicara_matcha_agua_and_not_00-02-11.jpg"
+      },
+      {
+       "ts": "2:13",
+       "legenda": "Antes e depois (mulher loira) em moldura; 'you can still lose'",
+       "arquivo": "t04_antes_depois_loira_you_can_still_00-02-13.jpg"
+      },
+      {
+       "ts": "2:14",
+       "legenda": "Antes e depois (top marrom) em moldura; '26 pounds by the end of October'",
+       "arquivo": "t04_antes_depois_26_pounds_00-02-14.jpg"
+      },
+      {
+       "ts": "2:17",
+       "legenda": "Antes e depois (cinza e preto); 'and finally make 2026'",
+       "arquivo": "t04_antes_depois_make_2026_00-02-17.jpg"
+      },
+      {
+       "ts": "2:18",
+       "legenda": "Antes e depois (top preto); 'the year your body truly changes'",
+       "arquivo": "t04_antes_depois_preto_your_body_00-02-18.jpg"
+      },
+      {
+       "ts": "2:20",
+       "legenda": "Dra. Rhonda; 'I'm not building suspense. I'm not selling a shortcut.'",
+       "arquivo": "t04_rhonda_im_not_building_suspense_00-02-20.jpg"
+      },
+      {
+       "ts": "2:23",
+       "legenda": "Close do matcha verde; 'I'm gonna give you the exact recipe'",
+       "arquivo": "t04_matcha_verde_close_the_exact_00-02-23.jpg"
+      },
+      {
+       "ts": "2:24",
+       "legenda": "Jarra com matcha; 'so you can do this today'",
+       "arquivo": "t04_jarra_matcha_you_can_do_this_00-02-24.jpg"
+      },
+      {
+       "ts": "2:25",
+       "legenda": "Dra. Rhonda; 'So if this video appeared for you right now'",
+       "arquivo": "t04_rhonda_if_this_video_appeared_00-02-25.jpg"
+      },
+      {
+       "ts": "2:27",
+       "legenda": "Dra. Rhonda; 'stay with me, because when you realize'",
+       "arquivo": "t04_rhonda_stay_with_me_00-02-27.jpg"
+      },
+      {
+       "ts": "2:30",
+       "legenda": "Dra. Rhonda; 'just how simple this really…' (fim do trecho, 2:31)",
+       "arquivo": "t04_rhonda_just_how_simple_00-02-30.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "DRA. RHONDA PATRICK (avatar, regata verde, bancada com matcha)",
+       "en": "And before you roll your eyes and say this is impossible, I tested this mechanism live to prove it. When this recipe is prepared the right way, and not the way that went viral, you can still lose up to 26 pounds by the end of October, and finally make 2026 the year your body truly changes. I'm not building suspense. I'm not selling a shortcut. I'm gonna give you the exact recipe so you can do this today. So if this video appeared for you right now, stay with me, because when you realize just how simple this really…",
+       "pt": "E, antes de você revirar os olhos e dizer que isso é impossível, eu testei este mecanismo ao vivo para provar. Quando esta receita é preparada do jeito certo, e não do jeito que viralizou, você ainda consegue perder até 26 libras até o fim de outubro e finalmente fazer de 2026 o ano em que o seu corpo muda de verdade. Eu não estou criando suspense. Não estou vendendo atalho. Eu vou te dar a receita exata para você fazer isso hoje. Então, se este vídeo apareceu para você agora, fique comigo, porque, quando você perceber como isto é simples de verdade…"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

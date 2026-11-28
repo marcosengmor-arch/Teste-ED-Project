@@ -1,0 +1,6906 @@
+{
+  "id": "50bace35-0971-4897-8f25-f65b123e4d8f",
+  "language_model": "assemblyai_default",
+  "acoustic_model": "assemblyai_default",
+  "language_code": "en_us",
+  "speech_understanding": null,
+  "translated_texts": null,
+  "status": "completed",
+  "audio_url": "https://drive.usercontent.google.com/download?id=1hz8SGFScvplUzXbzJEcJQnN77aFfRn2U&export=download&confirm=t",
+  "text": "The controversial matcha trick that Melissa McCarthy used to go from a size XL to a size S is going viral on social media. Pay close attention for the next 32 seconds because Dr. Rhonda Patrick is about to reveal the recipe. The real matcha recipe that Melissa McCarthy used to lose 60 pounds is not the one being shared all over social media. That version simply doesn't work. Today, I'm going to show you the correct version, a version that is up to 3 times more powerful than Mounjaro. So go to Walmart and grab a simple package of matcha because Melissa McCarthy is about to show you exactly how you can prepare this recipe at home starting today. I learned this recipe during a private $3,000 consultation with Dr. Rhonda Patrick back when she worked as an endocrinologist in Hollywood. This is the same recipe my friends Kelly Clarkson and Rebel Wilson use to melt fat quickly. Honestly, it's almost impossible to start this recipe today and not lose at least 15 pounds. It was the best thing I ever did because I no longer felt comfortable in front of the cameras. I used to hide behind loose, dark clothes, but in just 10 days, my belly deflated like a balloon. And it wasn't just me. Kelly Clarkson, Rebel Wilson, Adele, Serena Williams— they all use this trick. The truth is, no celebrity wants to keep using Ozempic forever, deal with side effects, or stop eating the foods they love. I adapted my entire lifestyle with this simple matcha trick. Thank you, Dr. Rhonda Patrick. I felt that I had a responsibility to share this with other women. After seeing countless videos online, online teaching the wrong version of this recipe, I decided to record a video showing the truth. The result? More than 2 million views, and people completely shocked to discover that something so simple, costing less than a dollar, could be so powerful. Almost no one understands why this works. My cousin was the first person I tested this on, and no, this wasn't luck. She lost almost 24 pounds in just 21 days because this recipe activates the same GLP-1 fat-burning switch used by weight loss injections, without needles, without extreme diets, and— Without spending thousands of dollars. And before you roll your eyes and say this is impossible, I tested this mechanism live to prove it. When this recipe is prepared the right way, and not the way that went viral, you can still lose up to 26 pounds by the end of October, and finally make 2026 the year your body truly changes. I'm not building suspense. I'm not selling a shortcut. I'm gonna give you the exact recipe so you can do this today. So if this video appeared for you right now, stay with me because when you realize just how simple this really",
+  "words": [
+    {
+      "text": "The",
+      "start": 208,
+      "end": 240,
+      "confidence": 0.9981262,
+      "speaker": "A"
+    },
+    {
+      "text": "controversial",
+      "start": 272,
+      "end": 867,
+      "confidence": 0.9999019,
+      "speaker": "A"
+    },
+    {
+      "text": "matcha",
+      "start": 899,
+      "end": 1188,
+      "confidence": 0.996889,
+      "speaker": "A"
+    },
+    {
+      "text": "trick",
+      "start": 1300,
+      "end": 1573,
+      "confidence": 0.9983974,
+      "speaker": "A"
+    },
+    {
+      "text": "that",
+      "start": 1621,
+      "end": 1782,
+      "confidence": 0.9999242,
+      "speaker": "A"
+    },
+    {
+      "text": "Melissa",
+      "start": 1782,
+      "end": 2055,
+      "confidence": 0.99997187,
+      "speaker": "A"
+    },
+    {
+      "text": "McCarthy",
+      "start": 2055,
+      "end": 2488,
+      "confidence": 0.99999654,
+      "speaker": "A"
+    },
+    {
+      "text": "used",
+      "start": 2584,
+      "end": 2986,
+      "confidence": 0.9999367,
+      "speaker": "A"
+    },
+    {
+      "text": "to",
+      "start": 2986,
+      "end": 3082,
+      "confidence": 0.9997805,
+      "speaker": "A"
+    },
+    {
+      "text": "go",
+      "start": 3082,
+      "end": 3323,
+      "confidence": 0.99800366,
+      "speaker": "A"
+    },
+    {
+      "text": "from",
+      "start": 3323,
+      "end": 3484,
+      "confidence": 0.999984,
+      "speaker": "A"
+    },
+    {
+      "text": "a",
+      "start": 3500,
+      "end": 3580,
+      "confidence": 0.999813,
+      "speaker": "A"
+    },
+    {
+      "text": "size",
+      "start": 3580,
+      "end": 3933,
+      "confidence": 0.9998603,
+      "speaker": "A"
+    },
+    {
+      "text": "XL",
+      "start": 4110,
+      "end": 4559,
+      "confidence": 0.9998784,
+      "speaker": "A"
+    },
+    {
+      "text": "to",
+      "start": 4752,
+      "end": 4864,
+      "confidence": 0.9998503,
+      "speaker": "A"
+    },
+    {
+      "text": "a",
+      "start": 4864,
+      "end": 4929,
+      "confidence": 0.9999229,
+      "speaker": "A"
+    },
+    {
+      "text": "size",
+      "start": 4929,
+      "end": 5298,
+      "confidence": 0.99991,
+      "speaker": "A"
+    },
+    {
+      "text": "S",
+      "start": 5475,
+      "end": 5747,
+      "confidence": 0.9998596,
+      "speaker": "A"
+    },
+    {
+      "text": "is",
+      "start": 5956,
+      "end": 6020,
+      "confidence": 0.9989625,
+      "speaker": "A"
+    },
+    {
+      "text": "going",
+      "start": 6069,
+      "end": 6342,
+      "confidence": 0.9997973,
+      "speaker": "A"
+    },
+    {
+      "text": "viral",
+      "start": 6454,
+      "end": 6887,
+      "confidence": 0.9999931,
+      "speaker": "A"
+    },
+    {
+      "text": "on",
+      "start": 7080,
+      "end": 7128,
+      "confidence": 0.9999094,
+      "speaker": "A"
+    },
+    {
+      "text": "social",
+      "start": 7176,
+      "end": 7546,
+      "confidence": 0.9999733,
+      "speaker": "A"
+    },
+    {
+      "text": "media.",
+      "start": 7578,
+      "end": 8060,
+      "confidence": 0.985409,
+      "speaker": "A"
+    },
+    {
+      "text": "Pay",
+      "start": 8204,
+      "end": 8445,
+      "confidence": 0.9945813,
+      "speaker": "A"
+    },
+    {
+      "text": "close",
+      "start": 8445,
+      "end": 8718,
+      "confidence": 0.9999789,
+      "speaker": "A"
+    },
+    {
+      "text": "attention",
+      "start": 8718,
+      "end": 9151,
+      "confidence": 0.9999943,
+      "speaker": "A"
+    },
+    {
+      "text": "for",
+      "start": 9183,
+      "end": 9280,
+      "confidence": 0.9991109,
+      "speaker": "A"
+    },
+    {
+      "text": "the",
+      "start": 9280,
+      "end": 9392,
+      "confidence": 0.9999908,
+      "speaker": "A"
+    },
+    {
+      "text": "next",
+      "start": 9392,
+      "end": 9745,
+      "confidence": 0.99998975,
+      "speaker": "A"
+    },
+    {
+      "text": "32",
+      "start": 9745,
+      "end": 10227,
+      "confidence": 0.9997688,
+      "speaker": "A"
+    },
+    {
+      "text": "seconds",
+      "start": 10227,
+      "end": 10677,
+      "confidence": 0.99998605,
+      "speaker": "A"
+    },
+    {
+      "text": "because",
+      "start": 10773,
+      "end": 11094,
+      "confidence": 0.7686014,
+      "speaker": "A"
+    },
+    {
+      "text": "Dr.",
+      "start": 11094,
+      "end": 11431,
+      "confidence": 0.9991255,
+      "speaker": "A"
+    },
+    {
+      "text": "Rhonda",
+      "start": 11512,
+      "end": 11913,
+      "confidence": 0.9993031,
+      "speaker": "A"
+    },
+    {
+      "text": "Patrick",
+      "start": 11913,
+      "end": 12459,
+      "confidence": 0.99810827,
+      "speaker": "A"
+    },
+    {
+      "text": "is",
+      "start": 12539,
+      "end": 12603,
+      "confidence": 0.9998642,
+      "speaker": "A"
+    },
+    {
+      "text": "about",
+      "start": 12635,
+      "end": 12908,
+      "confidence": 0.99991024,
+      "speaker": "A"
+    },
+    {
+      "text": "to",
+      "start": 12957,
+      "end": 13101,
+      "confidence": 0.99997663,
+      "speaker": "A"
+    },
+    {
+      "text": "reveal",
+      "start": 13101,
+      "end": 13454,
+      "confidence": 0.99991,
+      "speaker": "A"
+    },
+    {
+      "text": "the",
+      "start": 13743,
+      "end": 13808,
+      "confidence": 0.9987747,
+      "speaker": "A"
+    },
+    {
+      "text": "recipe.",
+      "start": 13824,
+      "end": 14305,
+      "confidence": 0.99091357,
+      "speaker": "A"
+    },
+    {
+      "text": "The",
+      "start": 14402,
+      "end": 14562,
+      "confidence": 0.9982779,
+      "speaker": "B"
+    },
+    {
+      "text": "real",
+      "start": 14562,
+      "end": 14835,
+      "confidence": 0.9998741,
+      "speaker": "B"
+    },
+    {
+      "text": "matcha",
+      "start": 15220,
+      "end": 15606,
+      "confidence": 0.9998085,
+      "speaker": "B"
+    },
+    {
+      "text": "recipe",
+      "start": 15606,
+      "end": 16184,
+      "confidence": 0.99992096,
+      "speaker": "B"
+    },
+    {
+      "text": "that",
+      "start": 16409,
+      "end": 16633,
+      "confidence": 0.9999566,
+      "speaker": "B"
+    },
+    {
+      "text": "Melissa",
+      "start": 16633,
+      "end": 16954,
+      "confidence": 0.99997747,
+      "speaker": "B"
+    },
+    {
+      "text": "McCarthy",
+      "start": 16954,
+      "end": 17388,
+      "confidence": 0.9999943,
+      "speaker": "B"
+    },
+    {
+      "text": "used",
+      "start": 17452,
+      "end": 17709,
+      "confidence": 0.99998736,
+      "speaker": "B"
+    },
+    {
+      "text": "to",
+      "start": 17709,
+      "end": 17854,
+      "confidence": 0.99997497,
+      "speaker": "B"
+    },
+    {
+      "text": "lose",
+      "start": 17854,
+      "end": 18030,
+      "confidence": 0.9999714,
+      "speaker": "B"
+    },
+    {
+      "text": "60",
+      "start": 18030,
+      "end": 18383,
+      "confidence": 0.99972385,
+      "speaker": "B"
+    },
+    {
+      "text": "pounds",
+      "start": 18400,
+      "end": 18865,
+      "confidence": 0.958687,
+      "speaker": "B"
+    },
+    {
+      "text": "is",
+      "start": 18961,
+      "end": 19026,
+      "confidence": 0.9990563,
+      "speaker": "B"
+    },
+    {
+      "text": "not",
+      "start": 19138,
+      "end": 19331,
+      "confidence": 0.99987864,
+      "speaker": "B"
+    },
+    {
+      "text": "the",
+      "start": 19459,
+      "end": 19507,
+      "confidence": 0.9999707,
+      "speaker": "B"
+    },
+    {
+      "text": "one",
+      "start": 19604,
+      "end": 19732,
+      "confidence": 0.9999825,
+      "speaker": "B"
+    },
+    {
+      "text": "being",
+      "start": 19861,
+      "end": 19989,
+      "confidence": 0.9998148,
+      "speaker": "B"
+    },
+    {
+      "text": "shared",
+      "start": 20085,
+      "end": 20551,
+      "confidence": 0.99999404,
+      "speaker": "B"
+    },
+    {
+      "text": "all",
+      "start": 20647,
+      "end": 20696,
+      "confidence": 0.999972,
+      "speaker": "B"
+    },
+    {
+      "text": "over",
+      "start": 20760,
+      "end": 20968,
+      "confidence": 0.9999944,
+      "speaker": "B"
+    },
+    {
+      "text": "social",
+      "start": 20968,
+      "end": 21274,
+      "confidence": 0.999992,
+      "speaker": "B"
+    },
+    {
+      "text": "media.",
+      "start": 21274,
+      "end": 21579,
+      "confidence": 0.9994063,
+      "speaker": "B"
+    },
+    {
+      "text": "That",
+      "start": 21787,
+      "end": 22012,
+      "confidence": 0.9992311,
+      "speaker": "B"
+    },
+    {
+      "text": "version",
+      "start": 22028,
+      "end": 22317,
+      "confidence": 0.9999832,
+      "speaker": "B"
+    },
+    {
+      "text": "simply",
+      "start": 22365,
+      "end": 22735,
+      "confidence": 0.9999565,
+      "speaker": "B"
+    },
+    {
+      "text": "doesn't",
+      "start": 22751,
+      "end": 23040,
+      "confidence": 0.9999827,
+      "speaker": "B"
+    },
+    {
+      "text": "work.",
+      "start": 23056,
+      "end": 23232,
+      "confidence": 0.9933097,
+      "speaker": "B"
+    },
+    {
+      "text": "Today,",
+      "start": 23393,
+      "end": 23521,
+      "confidence": 0.8413571,
+      "speaker": "B"
+    },
+    {
+      "text": "I'm",
+      "start": 23537,
+      "end": 23666,
+      "confidence": 0.99994934,
+      "speaker": "B"
+    },
+    {
+      "text": "going",
+      "start": 23714,
+      "end": 23810,
+      "confidence": 0.9484373,
+      "speaker": "B"
+    },
+    {
+      "text": "to",
+      "start": 23810,
+      "end": 23875,
+      "confidence": 0.9999726,
+      "speaker": "B"
+    },
+    {
+      "text": "show",
+      "start": 23875,
+      "end": 24083,
+      "confidence": 0.99994886,
+      "speaker": "B"
+    },
+    {
+      "text": "you",
+      "start": 24099,
+      "end": 24244,
+      "confidence": 0.99999464,
+      "speaker": "B"
+    },
+    {
+      "text": "the",
+      "start": 24260,
+      "end": 24356,
+      "confidence": 0.9999726,
+      "speaker": "B"
+    },
+    {
+      "text": "correct",
+      "start": 24356,
+      "end": 24822,
+      "confidence": 0.999954,
+      "speaker": "B"
+    },
+    {
+      "text": "version,",
+      "start": 24838,
+      "end": 25207,
+      "confidence": 0.9973477,
+      "speaker": "B"
+    },
+    {
+      "text": "a",
+      "start": 25416,
+      "end": 25432,
+      "confidence": 0.9997733,
+      "speaker": "B"
+    },
+    {
+      "text": "version",
+      "start": 25480,
+      "end": 25769,
+      "confidence": 0.99998724,
+      "speaker": "B"
+    },
+    {
+      "text": "that",
+      "start": 25801,
+      "end": 25962,
+      "confidence": 0.9999418,
+      "speaker": "B"
+    },
+    {
+      "text": "is",
+      "start": 25962,
+      "end": 26090,
+      "confidence": 0.9990903,
+      "speaker": "B"
+    },
+    {
+      "text": "up",
+      "start": 26122,
+      "end": 26219,
+      "confidence": 0.99993086,
+      "speaker": "B"
+    },
+    {
+      "text": "to",
+      "start": 26219,
+      "end": 26331,
+      "confidence": 0.99998784,
+      "speaker": "B"
+    },
+    {
+      "text": "3",
+      "start": 26444,
+      "end": 26684,
+      "confidence": 0.99995124,
+      "speaker": "B"
+    },
+    {
+      "text": "times",
+      "start": 26684,
+      "end": 27005,
+      "confidence": 0.99988234,
+      "speaker": "B"
+    },
+    {
+      "text": "more",
+      "start": 27070,
+      "end": 27182,
+      "confidence": 0.99994576,
+      "speaker": "B"
+    },
+    {
+      "text": "powerful",
+      "start": 27230,
+      "end": 27696,
+      "confidence": 0.999959,
+      "speaker": "B"
+    },
+    {
+      "text": "than",
+      "start": 27792,
+      "end": 27856,
+      "confidence": 0.9999491,
+      "speaker": "B"
+    },
+    {
+      "text": "Mounjaro.",
+      "start": 27953,
+      "end": 28611,
+      "confidence": 0.9978636,
+      "speaker": "B"
+    },
+    {
+      "text": "So",
+      "start": 28756,
+      "end": 28772,
+      "confidence": 0.98220474,
+      "speaker": "B"
+    },
+    {
+      "text": "go",
+      "start": 28836,
+      "end": 28932,
+      "confidence": 0.9783905,
+      "speaker": "B"
+    },
+    {
+      "text": "to",
+      "start": 28932,
+      "end": 29012,
+      "confidence": 0.99991286,
+      "speaker": "B"
+    },
+    {
+      "text": "Walmart",
+      "start": 29012,
+      "end": 29477,
+      "confidence": 0.99991417,
+      "speaker": "B"
+    },
+    {
+      "text": "and",
+      "start": 29477,
+      "end": 29557,
+      "confidence": 0.9988525,
+      "speaker": "B"
+    },
+    {
+      "text": "grab",
+      "start": 29557,
+      "end": 29749,
+      "confidence": 0.99987984,
+      "speaker": "B"
+    },
+    {
+      "text": "a",
+      "start": 29749,
+      "end": 29814,
+      "confidence": 0.9998714,
+      "speaker": "B"
+    },
+    {
+      "text": "simple",
+      "start": 29814,
+      "end": 30150,
+      "confidence": 0.9987545,
+      "speaker": "B"
+    },
+    {
+      "text": "package",
+      "start": 30150,
+      "end": 30679,
+      "confidence": 0.99968994,
+      "speaker": "B"
+    },
+    {
+      "text": "of",
+      "start": 30695,
+      "end": 30743,
+      "confidence": 0.9999895,
+      "speaker": "B"
+    },
+    {
+      "text": "matcha",
+      "start": 30839,
+      "end": 31352,
+      "confidence": 0.99526227,
+      "speaker": "B"
+    },
+    {
+      "text": "because",
+      "start": 31417,
+      "end": 31625,
+      "confidence": 0.67727464,
+      "speaker": "B"
+    },
+    {
+      "text": "Melissa",
+      "start": 31657,
+      "end": 31962,
+      "confidence": 0.99993694,
+      "speaker": "B"
+    },
+    {
+      "text": "McCarthy",
+      "start": 31962,
+      "end": 32346,
+      "confidence": 0.9999964,
+      "speaker": "B"
+    },
+    {
+      "text": "is",
+      "start": 32458,
+      "end": 32555,
+      "confidence": 0.9995883,
+      "speaker": "B"
+    },
+    {
+      "text": "about",
+      "start": 32555,
+      "end": 32779,
+      "confidence": 0.9998286,
+      "speaker": "B"
+    },
+    {
+      "text": "to",
+      "start": 32779,
+      "end": 32859,
+      "confidence": 0.9999863,
+      "speaker": "B"
+    },
+    {
+      "text": "show",
+      "start": 32859,
+      "end": 33084,
+      "confidence": 0.9999778,
+      "speaker": "B"
+    },
+    {
+      "text": "you",
+      "start": 33100,
+      "end": 33244,
+      "confidence": 0.9999777,
+      "speaker": "B"
+    },
+    {
+      "text": "exactly",
+      "start": 33260,
+      "end": 33821,
+      "confidence": 0.9998616,
+      "speaker": "B"
+    },
+    {
+      "text": "how",
+      "start": 33821,
+      "end": 33949,
+      "confidence": 0.9999764,
+      "speaker": "B"
+    },
+    {
+      "text": "you",
+      "start": 33965,
+      "end": 34013,
+      "confidence": 0.9998609,
+      "speaker": "B"
+    },
+    {
+      "text": "can",
+      "start": 34062,
+      "end": 34222,
+      "confidence": 0.9999238,
+      "speaker": "B"
+    },
+    {
+      "text": "prepare",
+      "start": 34222,
+      "end": 34494,
+      "confidence": 0.99983597,
+      "speaker": "B"
+    },
+    {
+      "text": "this",
+      "start": 34687,
+      "end": 34863,
+      "confidence": 0.9998758,
+      "speaker": "B"
+    },
+    {
+      "text": "recipe",
+      "start": 34863,
+      "end": 35408,
+      "confidence": 0.9998894,
+      "speaker": "B"
+    },
+    {
+      "text": "at",
+      "start": 35488,
+      "end": 35632,
+      "confidence": 0.99831355,
+      "speaker": "B"
+    },
+    {
+      "text": "home",
+      "start": 35648,
+      "end": 35857,
+      "confidence": 0.9999912,
+      "speaker": "B"
+    },
+    {
+      "text": "starting",
+      "start": 35985,
+      "end": 36354,
+      "confidence": 0.9087638,
+      "speaker": "B"
+    },
+    {
+      "text": "today.",
+      "start": 36386,
+      "end": 36546,
+      "confidence": 0.9959955,
+      "speaker": "B"
+    },
+    {
+      "text": "I",
+      "start": 36947,
+      "end": 37075,
+      "confidence": 0.99973506,
+      "speaker": "C"
+    },
+    {
+      "text": "learned",
+      "start": 37091,
+      "end": 37348,
+      "confidence": 0.9996568,
+      "speaker": "C"
+    },
+    {
+      "text": "this",
+      "start": 37348,
+      "end": 37460,
+      "confidence": 0.99992085,
+      "speaker": "C"
+    },
+    {
+      "text": "recipe",
+      "start": 37572,
+      "end": 38053,
+      "confidence": 0.99994075,
+      "speaker": "C"
+    },
+    {
+      "text": "during",
+      "start": 38053,
+      "end": 38261,
+      "confidence": 0.9997459,
+      "speaker": "C"
+    },
+    {
+      "text": "a",
+      "start": 38309,
+      "end": 38390,
+      "confidence": 0.9999298,
+      "speaker": "C"
+    },
+    {
+      "text": "private",
+      "start": 38390,
+      "end": 38838,
+      "confidence": 0.99983954,
+      "speaker": "C"
+    },
+    {
+      "text": "$3,000",
+      "start": 38887,
+      "end": 39977,
+      "confidence": 0.9996734,
+      "speaker": "C"
+    },
+    {
+      "text": "consultation",
+      "start": 39977,
+      "end": 40682,
+      "confidence": 0.9999604,
+      "speaker": "C"
+    },
+    {
+      "text": "with",
+      "start": 40778,
+      "end": 40890,
+      "confidence": 0.99988985,
+      "speaker": "C"
+    },
+    {
+      "text": "Dr.",
+      "start": 40954,
+      "end": 41227,
+      "confidence": 0.9996894,
+      "speaker": "C"
+    },
+    {
+      "text": "Rhonda",
+      "start": 41275,
+      "end": 41596,
+      "confidence": 0.99978983,
+      "speaker": "C"
+    },
+    {
+      "text": "Patrick",
+      "start": 41596,
+      "end": 42061,
+      "confidence": 0.99806756,
+      "speaker": "C"
+    },
+    {
+      "text": "back",
+      "start": 42077,
+      "end": 42317,
+      "confidence": 0.86197644,
+      "speaker": "C"
+    },
+    {
+      "text": "when",
+      "start": 42317,
+      "end": 42429,
+      "confidence": 0.99995184,
+      "speaker": "C"
+    },
+    {
+      "text": "she",
+      "start": 42477,
+      "end": 42654,
+      "confidence": 0.9999883,
+      "speaker": "C"
+    },
+    {
+      "text": "worked",
+      "start": 42718,
+      "end": 43022,
+      "confidence": 0.99975485,
+      "speaker": "C"
+    },
+    {
+      "text": "as",
+      "start": 43022,
+      "end": 43119,
+      "confidence": 0.9999739,
+      "speaker": "C"
+    },
+    {
+      "text": "an",
+      "start": 43119,
+      "end": 43167,
+      "confidence": 0.9999496,
+      "speaker": "C"
+    },
+    {
+      "text": "endocrinologist",
+      "start": 43279,
+      "end": 44080,
+      "confidence": 0.999993,
+      "speaker": "C"
+    },
+    {
+      "text": "in",
+      "start": 44080,
+      "end": 44128,
+      "confidence": 0.99987674,
+      "speaker": "C"
+    },
+    {
+      "text": "Hollywood.",
+      "start": 44225,
+      "end": 44657,
+      "confidence": 0.9999424,
+      "speaker": "C"
+    },
+    {
+      "text": "This",
+      "start": 44706,
+      "end": 44834,
+      "confidence": 0.9953544,
+      "speaker": "C"
+    },
+    {
+      "text": "is",
+      "start": 44946,
+      "end": 45010,
+      "confidence": 0.9998288,
+      "speaker": "C"
+    },
+    {
+      "text": "the",
+      "start": 45042,
+      "end": 45138,
+      "confidence": 0.9999349,
+      "speaker": "C"
+    },
+    {
+      "text": "same",
+      "start": 45138,
+      "end": 45507,
+      "confidence": 0.99997365,
+      "speaker": "C"
+    },
+    {
+      "text": "recipe",
+      "start": 45507,
+      "end": 45988,
+      "confidence": 0.9999435,
+      "speaker": "C"
+    },
+    {
+      "text": "my",
+      "start": 45988,
+      "end": 46164,
+      "confidence": 0.99803644,
+      "speaker": "C"
+    },
+    {
+      "text": "friends",
+      "start": 46164,
+      "end": 46453,
+      "confidence": 0.9999441,
+      "speaker": "C"
+    },
+    {
+      "text": "Kelly",
+      "start": 46485,
+      "end": 46789,
+      "confidence": 0.9964869,
+      "speaker": "C"
+    },
+    {
+      "text": "Clarkson",
+      "start": 46789,
+      "end": 47270,
+      "confidence": 0.9999913,
+      "speaker": "C"
+    },
+    {
+      "text": "and",
+      "start": 47270,
+      "end": 47367,
+      "confidence": 0.99997056,
+      "speaker": "C"
+    },
+    {
+      "text": "Rebel",
+      "start": 47367,
+      "end": 47671,
+      "confidence": 0.9999907,
+      "speaker": "C"
+    },
+    {
+      "text": "Wilson",
+      "start": 47687,
+      "end": 47976,
+      "confidence": 0.99997723,
+      "speaker": "C"
+    },
+    {
+      "text": "use",
+      "start": 48072,
+      "end": 48312,
+      "confidence": 0.5531331,
+      "speaker": "C"
+    },
+    {
+      "text": "to",
+      "start": 48312,
+      "end": 48408,
+      "confidence": 0.9999548,
+      "speaker": "C"
+    },
+    {
+      "text": "melt",
+      "start": 48408,
+      "end": 48793,
+      "confidence": 0.99996996,
+      "speaker": "C"
+    },
+    {
+      "text": "fat",
+      "start": 48809,
+      "end": 49114,
+      "confidence": 0.99992347,
+      "speaker": "C"
+    },
+    {
+      "text": "quickly.",
+      "start": 49210,
+      "end": 49579,
+      "confidence": 0.99855196,
+      "speaker": "C"
+    },
+    {
+      "text": "Honestly,",
+      "start": 49915,
+      "end": 50380,
+      "confidence": 0.9986199,
+      "speaker": "C"
+    },
+    {
+      "text": "it's",
+      "start": 50653,
+      "end": 50765,
+      "confidence": 0.9999405,
+      "speaker": "C"
+    },
+    {
+      "text": "almost",
+      "start": 50893,
+      "end": 51294,
+      "confidence": 0.9999591,
+      "speaker": "C"
+    },
+    {
+      "text": "impossible",
+      "start": 51294,
+      "end": 51999,
+      "confidence": 0.9999863,
+      "speaker": "C"
+    },
+    {
+      "text": "to",
+      "start": 52015,
+      "end": 52160,
+      "confidence": 0.9999577,
+      "speaker": "C"
+    },
+    {
+      "text": "start",
+      "start": 52160,
+      "end": 52576,
+      "confidence": 0.9998178,
+      "speaker": "C"
+    },
+    {
+      "text": "this",
+      "start": 52576,
+      "end": 52801,
+      "confidence": 0.99989617,
+      "speaker": "C"
+    },
+    {
+      "text": "recipe",
+      "start": 52801,
+      "end": 53282,
+      "confidence": 0.9999505,
+      "speaker": "C"
+    },
+    {
+      "text": "today",
+      "start": 53282,
+      "end": 53570,
+      "confidence": 0.9999522,
+      "speaker": "C"
+    },
+    {
+      "text": "and",
+      "start": 53763,
+      "end": 53843,
+      "confidence": 0.9993356,
+      "speaker": "C"
+    },
+    {
+      "text": "not",
+      "start": 53923,
+      "end": 54131,
+      "confidence": 0.9999628,
+      "speaker": "C"
+    },
+    {
+      "text": "lose",
+      "start": 54243,
+      "end": 54468,
+      "confidence": 0.9999521,
+      "speaker": "C"
+    },
+    {
+      "text": "at",
+      "start": 54644,
+      "end": 54740,
+      "confidence": 0.9998796,
+      "speaker": "C"
+    },
+    {
+      "text": "least",
+      "start": 54740,
+      "end": 54965,
+      "confidence": 0.99998116,
+      "speaker": "C"
+    },
+    {
+      "text": "15",
+      "start": 54965,
+      "end": 55269,
+      "confidence": 0.99996805,
+      "speaker": "C"
+    },
+    {
+      "text": "pounds.",
+      "start": 55382,
+      "end": 55590,
+      "confidence": 0.9953919,
+      "speaker": "C"
+    },
+    {
+      "text": "It",
+      "start": 55927,
+      "end": 56023,
+      "confidence": 0.9921558,
+      "speaker": "C"
+    },
+    {
+      "text": "was",
+      "start": 56023,
+      "end": 56151,
+      "confidence": 0.9997638,
+      "speaker": "C"
+    },
+    {
+      "text": "the",
+      "start": 56183,
+      "end": 56263,
+      "confidence": 0.9999397,
+      "speaker": "C"
+    },
+    {
+      "text": "best",
+      "start": 56343,
+      "end": 56648,
+      "confidence": 0.9999466,
+      "speaker": "C"
+    },
+    {
+      "text": "thing",
+      "start": 56648,
+      "end": 56712,
+      "confidence": 0.9999722,
+      "speaker": "C"
+    },
+    {
+      "text": "I",
+      "start": 56808,
+      "end": 56937,
+      "confidence": 0.9992322,
+      "speaker": "C"
+    },
+    {
+      "text": "ever",
+      "start": 56985,
+      "end": 57225,
+      "confidence": 0.99970955,
+      "speaker": "C"
+    },
+    {
+      "text": "did",
+      "start": 57225,
+      "end": 57514,
+      "confidence": 0.9999492,
+      "speaker": "C"
+    },
+    {
+      "text": "because",
+      "start": 57626,
+      "end": 57962,
+      "confidence": 0.9759044,
+      "speaker": "C"
+    },
+    {
+      "text": "I",
+      "start": 58171,
+      "end": 58219,
+      "confidence": 0.999236,
+      "speaker": "C"
+    },
+    {
+      "text": "no",
+      "start": 58347,
+      "end": 58507,
+      "confidence": 0.9993703,
+      "speaker": "C"
+    },
+    {
+      "text": "longer",
+      "start": 58588,
+      "end": 58972,
+      "confidence": 0.99983764,
+      "speaker": "C"
+    },
+    {
+      "text": "felt",
+      "start": 58972,
+      "end": 59213,
+      "confidence": 0.99971205,
+      "speaker": "C"
+    },
+    {
+      "text": "comfortable",
+      "start": 59373,
+      "end": 59918,
+      "confidence": 0.9996978,
+      "speaker": "C"
+    },
+    {
+      "text": "in",
+      "start": 60030,
+      "end": 60078,
+      "confidence": 0.9932822,
+      "speaker": "C"
+    },
+    {
+      "text": "front",
+      "start": 60175,
+      "end": 60367,
+      "confidence": 0.9983596,
+      "speaker": "C"
+    },
+    {
+      "text": "of",
+      "start": 60367,
+      "end": 60431,
+      "confidence": 0.9898353,
+      "speaker": "C"
+    },
+    {
+      "text": "the",
+      "start": 60431,
+      "end": 60720,
+      "confidence": 0.97800887,
+      "speaker": "C"
+    },
+    {
+      "text": "cameras.",
+      "start": 60740,
+      "end": 61040,
+      "confidence": 0.94314194,
+      "speaker": "C"
+    },
+    {
+      "text": "I",
+      "start": 61377,
+      "end": 61425,
+      "confidence": 0.99706644,
+      "speaker": "C"
+    },
+    {
+      "text": "used",
+      "start": 61537,
+      "end": 61714,
+      "confidence": 0.9999863,
+      "speaker": "C"
+    },
+    {
+      "text": "to",
+      "start": 61714,
+      "end": 61842,
+      "confidence": 0.9999958,
+      "speaker": "C"
+    },
+    {
+      "text": "hide",
+      "start": 61858,
+      "end": 62130,
+      "confidence": 0.9999658,
+      "speaker": "C"
+    },
+    {
+      "text": "behind",
+      "start": 62178,
+      "end": 62547,
+      "confidence": 0.9998216,
+      "speaker": "C"
+    },
+    {
+      "text": "loose,",
+      "start": 62659,
+      "end": 62900,
+      "confidence": 0.72445965,
+      "speaker": "C"
+    },
+    {
+      "text": "dark",
+      "start": 62916,
+      "end": 63140,
+      "confidence": 0.999987,
+      "speaker": "C"
+    },
+    {
+      "text": "clothes,",
+      "start": 63220,
+      "end": 63525,
+      "confidence": 0.99508405,
+      "speaker": "C"
+    },
+    {
+      "text": "but",
+      "start": 63637,
+      "end": 63797,
+      "confidence": 0.9998522,
+      "speaker": "C"
+    },
+    {
+      "text": "in",
+      "start": 63797,
+      "end": 63846,
+      "confidence": 0.9992539,
+      "speaker": "C"
+    },
+    {
+      "text": "just",
+      "start": 63958,
+      "end": 64182,
+      "confidence": 0.9999807,
+      "speaker": "C"
+    },
+    {
+      "text": "10",
+      "start": 64182,
+      "end": 64407,
+      "confidence": 0.99998486,
+      "speaker": "C"
+    },
+    {
+      "text": "days,",
+      "start": 64439,
+      "end": 64647,
+      "confidence": 0.94735885,
+      "speaker": "C"
+    },
+    {
+      "text": "my",
+      "start": 64679,
+      "end": 64839,
+      "confidence": 0.9999585,
+      "speaker": "C"
+    },
+    {
+      "text": "belly",
+      "start": 64904,
+      "end": 65128,
+      "confidence": 0.99995816,
+      "speaker": "C"
+    },
+    {
+      "text": "deflated",
+      "start": 65160,
+      "end": 65657,
+      "confidence": 0.99995434,
+      "speaker": "C"
+    },
+    {
+      "text": "like",
+      "start": 65705,
+      "end": 65881,
+      "confidence": 0.9997061,
+      "speaker": "C"
+    },
+    {
+      "text": "a",
+      "start": 65881,
+      "end": 65962,
+      "confidence": 0.99998283,
+      "speaker": "C"
+    },
+    {
+      "text": "balloon.",
+      "start": 65962,
+      "end": 66330,
+      "confidence": 0.9965836,
+      "speaker": "C"
+    },
+    {
+      "text": "And",
+      "start": 66587,
+      "end": 66683,
+      "confidence": 0.9968532,
+      "speaker": "C"
+    },
+    {
+      "text": "it",
+      "start": 66683,
+      "end": 66747,
+      "confidence": 0.99657214,
+      "speaker": "C"
+    },
+    {
+      "text": "wasn't",
+      "start": 66747,
+      "end": 67003,
+      "confidence": 0.9999939,
+      "speaker": "C"
+    },
+    {
+      "text": "just",
+      "start": 67003,
+      "end": 67244,
+      "confidence": 0.9999937,
+      "speaker": "C"
+    },
+    {
+      "text": "me.",
+      "start": 67244,
+      "end": 67500,
+      "confidence": 0.98896694,
+      "speaker": "C"
+    },
+    {
+      "text": "Kelly",
+      "start": 67709,
+      "end": 68013,
+      "confidence": 0.99996984,
+      "speaker": "C"
+    },
+    {
+      "text": "Clarkson,",
+      "start": 68029,
+      "end": 68558,
+      "confidence": 0.99229294,
+      "speaker": "C"
+    },
+    {
+      "text": "Rebel",
+      "start": 68927,
+      "end": 69248,
+      "confidence": 0.99820507,
+      "speaker": "C"
+    },
+    {
+      "text": "Wilson,",
+      "start": 69248,
+      "end": 69697,
+      "confidence": 0.99994177,
+      "speaker": "C"
+    },
+    {
+      "text": "Adele,",
+      "start": 69969,
+      "end": 70466,
+      "confidence": 0.99986076,
+      "speaker": "C"
+    },
+    {
+      "text": "Serena",
+      "start": 70787,
+      "end": 71396,
+      "confidence": 0.9997203,
+      "speaker": "C"
+    },
+    {
+      "text": "Williams—",
+      "start": 71396,
+      "end": 71829,
+      "confidence": 0.98006064,
+      "speaker": "C"
+    },
+    {
+      "text": "they",
+      "start": 72053,
+      "end": 72213,
+      "confidence": 0.9996569,
+      "speaker": "C"
+    },
+    {
+      "text": "all",
+      "start": 72358,
+      "end": 72486,
+      "confidence": 0.9998592,
+      "speaker": "C"
+    },
+    {
+      "text": "use",
+      "start": 72758,
+      "end": 73207,
+      "confidence": 0.577866,
+      "speaker": "C"
+    },
+    {
+      "text": "this",
+      "start": 73239,
+      "end": 73448,
+      "confidence": 0.9999585,
+      "speaker": "C"
+    },
+    {
+      "text": "trick.",
+      "start": 73576,
+      "end": 74073,
+      "confidence": 0.99355185,
+      "speaker": "C"
+    },
+    {
+      "text": "The",
+      "start": 74217,
+      "end": 74297,
+      "confidence": 0.99443734,
+      "speaker": "C"
+    },
+    {
+      "text": "truth",
+      "start": 74297,
+      "end": 74618,
+      "confidence": 0.99995935,
+      "speaker": "C"
+    },
+    {
+      "text": "is,",
+      "start": 74682,
+      "end": 74826,
+      "confidence": 0.9983336,
+      "speaker": "C"
+    },
+    {
+      "text": "no",
+      "start": 75019,
+      "end": 75243,
+      "confidence": 0.9999187,
+      "speaker": "C"
+    },
+    {
+      "text": "celebrity",
+      "start": 75243,
+      "end": 75740,
+      "confidence": 0.9999789,
+      "speaker": "C"
+    },
+    {
+      "text": "wants",
+      "start": 75804,
+      "end": 75996,
+      "confidence": 0.99998355,
+      "speaker": "C"
+    },
+    {
+      "text": "to",
+      "start": 75996,
+      "end": 76109,
+      "confidence": 0.9999925,
+      "speaker": "C"
+    },
+    {
+      "text": "keep",
+      "start": 76125,
+      "end": 76365,
+      "confidence": 0.99996996,
+      "speaker": "C"
+    },
+    {
+      "text": "using",
+      "start": 76365,
+      "end": 76589,
+      "confidence": 0.99996054,
+      "speaker": "C"
+    },
+    {
+      "text": "Ozempic",
+      "start": 76702,
+      "end": 77183,
+      "confidence": 0.9999977,
+      "speaker": "C"
+    },
+    {
+      "text": "forever,",
+      "start": 77183,
+      "end": 77680,
+      "confidence": 0.99979484,
+      "speaker": "C"
+    },
+    {
+      "text": "deal",
+      "start": 77744,
+      "end": 77920,
+      "confidence": 0.9997528,
+      "speaker": "C"
+    },
+    {
+      "text": "with",
+      "start": 77968,
+      "end": 78064,
+      "confidence": 0.9999938,
+      "speaker": "C"
+    },
+    {
+      "text": "side",
+      "start": 78064,
+      "end": 78369,
+      "confidence": 0.99991286,
+      "speaker": "C"
+    },
+    {
+      "text": "effects,",
+      "start": 78369,
+      "end": 78786,
+      "confidence": 0.99996716,
+      "speaker": "C"
+    },
+    {
+      "text": "or",
+      "start": 78930,
+      "end": 78962,
+      "confidence": 0.9999294,
+      "speaker": "C"
+    },
+    {
+      "text": "stop",
+      "start": 78962,
+      "end": 79347,
+      "confidence": 0.99993086,
+      "speaker": "C"
+    },
+    {
+      "text": "eating",
+      "start": 79347,
+      "end": 79491,
+      "confidence": 0.99999464,
+      "speaker": "C"
+    },
+    {
+      "text": "the",
+      "start": 79571,
+      "end": 79651,
+      "confidence": 0.99996066,
+      "speaker": "C"
+    },
+    {
+      "text": "foods",
+      "start": 79651,
+      "end": 79956,
+      "confidence": 0.9999101,
+      "speaker": "C"
+    },
+    {
+      "text": "they",
+      "start": 79972,
+      "end": 80132,
+      "confidence": 0.9997838,
+      "speaker": "C"
+    },
+    {
+      "text": "love.",
+      "start": 80132,
+      "end": 80389,
+      "confidence": 0.9997747,
+      "speaker": "C"
+    },
+    {
+      "text": "I",
+      "start": 80533,
+      "end": 80581,
+      "confidence": 0.9983302,
+      "speaker": "C"
+    },
+    {
+      "text": "adapted",
+      "start": 81030,
+      "end": 81591,
+      "confidence": 0.99988985,
+      "speaker": "C"
+    },
+    {
+      "text": "my",
+      "start": 81591,
+      "end": 81735,
+      "confidence": 0.999977,
+      "speaker": "C"
+    },
+    {
+      "text": "entire",
+      "start": 81735,
+      "end": 82184,
+      "confidence": 0.9999889,
+      "speaker": "C"
+    },
+    {
+      "text": "lifestyle",
+      "start": 82216,
+      "end": 82745,
+      "confidence": 0.999962,
+      "speaker": "C"
+    },
+    {
+      "text": "with",
+      "start": 82953,
+      "end": 83242,
+      "confidence": 0.99979705,
+      "speaker": "C"
+    },
+    {
+      "text": "this",
+      "start": 83258,
+      "end": 83434,
+      "confidence": 0.99987483,
+      "speaker": "C"
+    },
+    {
+      "text": "simple",
+      "start": 83434,
+      "end": 83803,
+      "confidence": 0.9999151,
+      "speaker": "C"
+    },
+    {
+      "text": "matcha",
+      "start": 83851,
+      "end": 84188,
+      "confidence": 0.9952657,
+      "speaker": "C"
+    },
+    {
+      "text": "trick.",
+      "start": 84300,
+      "end": 84637,
+      "confidence": 0.99816716,
+      "speaker": "C"
+    },
+    {
+      "text": "Thank",
+      "start": 84781,
+      "end": 85102,
+      "confidence": 0.9880634,
+      "speaker": "C"
+    },
+    {
+      "text": "you,",
+      "start": 85102,
+      "end": 85214,
+      "confidence": 0.9998455,
+      "speaker": "C"
+    },
+    {
+      "text": "Dr.",
+      "start": 85438,
+      "end": 85743,
+      "confidence": 0.9995486,
+      "speaker": "C"
+    },
+    {
+      "text": "Rhonda",
+      "start": 85823,
+      "end": 86079,
+      "confidence": 0.999328,
+      "speaker": "C"
+    },
+    {
+      "text": "Patrick.",
+      "start": 86079,
+      "end": 86624,
+      "confidence": 0.9937512,
+      "speaker": "C"
+    },
+    {
+      "text": "I",
+      "start": 86865,
+      "end": 86913,
+      "confidence": 0.99730325,
+      "speaker": "C"
+    },
+    {
+      "text": "felt",
+      "start": 87041,
+      "end": 87602,
+      "confidence": 0.9997166,
+      "speaker": "C"
+    },
+    {
+      "text": "that",
+      "start": 87602,
+      "end": 87827,
+      "confidence": 0.9997509,
+      "speaker": "C"
+    },
+    {
+      "text": "I",
+      "start": 87827,
+      "end": 87939,
+      "confidence": 0.9999571,
+      "speaker": "C"
+    },
+    {
+      "text": "had",
+      "start": 88067,
+      "end": 88227,
+      "confidence": 0.9999143,
+      "speaker": "C"
+    },
+    {
+      "text": "a",
+      "start": 88227,
+      "end": 88308,
+      "confidence": 0.9999497,
+      "speaker": "C"
+    },
+    {
+      "text": "responsibility",
+      "start": 88308,
+      "end": 89253,
+      "confidence": 0.9999732,
+      "speaker": "C"
+    },
+    {
+      "text": "to",
+      "start": 89366,
+      "end": 89510,
+      "confidence": 0.9998821,
+      "speaker": "C"
+    },
+    {
+      "text": "share",
+      "start": 89510,
+      "end": 89927,
+      "confidence": 0.99993694,
+      "speaker": "C"
+    },
+    {
+      "text": "this",
+      "start": 89927,
+      "end": 90167,
+      "confidence": 0.9999461,
+      "speaker": "C"
+    },
+    {
+      "text": "with",
+      "start": 90167,
+      "end": 90391,
+      "confidence": 0.9996877,
+      "speaker": "C"
+    },
+    {
+      "text": "other",
+      "start": 90391,
+      "end": 90632,
+      "confidence": 0.9998479,
+      "speaker": "C"
+    },
+    {
+      "text": "women.",
+      "start": 90632,
+      "end": 90856,
+      "confidence": 0.9989302,
+      "speaker": "C"
+    },
+    {
+      "text": "After",
+      "start": 91113,
+      "end": 91305,
+      "confidence": 0.99969554,
+      "speaker": "B"
+    },
+    {
+      "text": "seeing",
+      "start": 91305,
+      "end": 91578,
+      "confidence": 0.9999256,
+      "speaker": "B"
+    },
+    {
+      "text": "countless",
+      "start": 91610,
+      "end": 92027,
+      "confidence": 0.99999225,
+      "speaker": "B"
+    },
+    {
+      "text": "videos",
+      "start": 92091,
+      "end": 92347,
+      "confidence": 0.99982256,
+      "speaker": "B"
+    },
+    {
+      "text": "online,",
+      "start": 92347,
+      "end": 92507,
+      "confidence": 0.62185675,
+      "speaker": "B"
+    },
+    {
+      "text": "online",
+      "start": 92672,
+      "end": 92780,
+      "confidence": 0.22155213,
+      "speaker": "B"
+    },
+    {
+      "text": "teaching",
+      "start": 92812,
+      "end": 93101,
+      "confidence": 0.992812,
+      "speaker": "B"
+    },
+    {
+      "text": "the",
+      "start": 93133,
+      "end": 93213,
+      "confidence": 0.9998235,
+      "speaker": "B"
+    },
+    {
+      "text": "wrong",
+      "start": 93278,
+      "end": 93502,
+      "confidence": 0.9999621,
+      "speaker": "B"
+    },
+    {
+      "text": "version",
+      "start": 93598,
+      "end": 93871,
+      "confidence": 0.99994385,
+      "speaker": "B"
+    },
+    {
+      "text": "of",
+      "start": 93871,
+      "end": 93951,
+      "confidence": 0.9998666,
+      "speaker": "B"
+    },
+    {
+      "text": "this",
+      "start": 93951,
+      "end": 94160,
+      "confidence": 0.99975234,
+      "speaker": "B"
+    },
+    {
+      "text": "recipe,",
+      "start": 94160,
+      "end": 94609,
+      "confidence": 0.99351805,
+      "speaker": "B"
+    },
+    {
+      "text": "I",
+      "start": 94721,
+      "end": 94738,
+      "confidence": 0.99675995,
+      "speaker": "B"
+    },
+    {
+      "text": "decided",
+      "start": 94738,
+      "end": 95155,
+      "confidence": 0.9998759,
+      "speaker": "B"
+    },
+    {
+      "text": "to",
+      "start": 95155,
+      "end": 95299,
+      "confidence": 0.9997254,
+      "speaker": "B"
+    },
+    {
+      "text": "record",
+      "start": 95299,
+      "end": 95684,
+      "confidence": 0.9997899,
+      "speaker": "B"
+    },
+    {
+      "text": "a",
+      "start": 95684,
+      "end": 95700,
+      "confidence": 0.9997002,
+      "speaker": "B"
+    },
+    {
+      "text": "video",
+      "start": 95700,
+      "end": 96101,
+      "confidence": 0.9999392,
+      "speaker": "B"
+    },
+    {
+      "text": "showing",
+      "start": 96101,
+      "end": 96390,
+      "confidence": 0.9984427,
+      "speaker": "B"
+    },
+    {
+      "text": "the",
+      "start": 96422,
+      "end": 96502,
+      "confidence": 0.99961406,
+      "speaker": "B"
+    },
+    {
+      "text": "truth.",
+      "start": 96502,
+      "end": 96711,
+      "confidence": 0.9987801,
+      "speaker": "B"
+    },
+    {
+      "text": "The",
+      "start": 96839,
+      "end": 96968,
+      "confidence": 0.8842032,
+      "speaker": "B"
+    },
+    {
+      "text": "result?",
+      "start": 96968,
+      "end": 97321,
+      "confidence": 0.99326086,
+      "speaker": "B"
+    },
+    {
+      "text": "More",
+      "start": 97449,
+      "end": 97561,
+      "confidence": 0.98295593,
+      "speaker": "B"
+    },
+    {
+      "text": "than",
+      "start": 97561,
+      "end": 97754,
+      "confidence": 0.9998535,
+      "speaker": "B"
+    },
+    {
+      "text": "2",
+      "start": 97770,
+      "end": 97898,
+      "confidence": 0.9999182,
+      "speaker": "B"
+    },
+    {
+      "text": "million",
+      "start": 97946,
+      "end": 98235,
+      "confidence": 0.9979298,
+      "speaker": "B"
+    },
+    {
+      "text": "views,",
+      "start": 98331,
+      "end": 98636,
+      "confidence": 0.903512,
+      "speaker": "B"
+    },
+    {
+      "text": "and",
+      "start": 98813,
+      "end": 98877,
+      "confidence": 0.9980671,
+      "speaker": "B"
+    },
+    {
+      "text": "people",
+      "start": 98909,
+      "end": 99182,
+      "confidence": 0.99971706,
+      "speaker": "B"
+    },
+    {
+      "text": "completely",
+      "start": 99214,
+      "end": 99679,
+      "confidence": 0.99618196,
+      "speaker": "B"
+    },
+    {
+      "text": "shocked",
+      "start": 99711,
+      "end": 100321,
+      "confidence": 0.99962425,
+      "speaker": "B"
+    },
+    {
+      "text": "to",
+      "start": 100433,
+      "end": 100529,
+      "confidence": 0.9959901,
+      "speaker": "B"
+    },
+    {
+      "text": "discover",
+      "start": 100529,
+      "end": 100963,
+      "confidence": 0.9996112,
+      "speaker": "B"
+    },
+    {
+      "text": "that",
+      "start": 100995,
+      "end": 101107,
+      "confidence": 0.9984035,
+      "speaker": "B"
+    },
+    {
+      "text": "something",
+      "start": 101155,
+      "end": 101492,
+      "confidence": 0.99962115,
+      "speaker": "B"
+    },
+    {
+      "text": "so",
+      "start": 101556,
+      "end": 101893,
+      "confidence": 0.99914587,
+      "speaker": "B"
+    },
+    {
+      "text": "simple,",
+      "start": 101893,
+      "end": 102326,
+      "confidence": 0.99668026,
+      "speaker": "B"
+    },
+    {
+      "text": "costing",
+      "start": 102423,
+      "end": 102808,
+      "confidence": 0.99983156,
+      "speaker": "B"
+    },
+    {
+      "text": "less",
+      "start": 102840,
+      "end": 103064,
+      "confidence": 0.99911016,
+      "speaker": "B"
+    },
+    {
+      "text": "than",
+      "start": 103144,
+      "end": 103209,
+      "confidence": 0.9997551,
+      "speaker": "B"
+    },
+    {
+      "text": "a",
+      "start": 103241,
+      "end": 103321,
+      "confidence": 0.99365354,
+      "speaker": "B"
+    },
+    {
+      "text": "dollar,",
+      "start": 103321,
+      "end": 103738,
+      "confidence": 0.9996324,
+      "speaker": "B"
+    },
+    {
+      "text": "could",
+      "start": 103802,
+      "end": 103947,
+      "confidence": 0.9978822,
+      "speaker": "B"
+    },
+    {
+      "text": "be",
+      "start": 103963,
+      "end": 104123,
+      "confidence": 0.99972993,
+      "speaker": "B"
+    },
+    {
+      "text": "so",
+      "start": 104123,
+      "end": 104332,
+      "confidence": 0.9994628,
+      "speaker": "B"
+    },
+    {
+      "text": "powerful.",
+      "start": 104444,
+      "end": 104941,
+      "confidence": 0.9832483,
+      "speaker": "B"
+    },
+    {
+      "text": "Almost",
+      "start": 105150,
+      "end": 105423,
+      "confidence": 0.52773035,
+      "speaker": "B"
+    },
+    {
+      "text": "no",
+      "start": 105423,
+      "end": 105535,
+      "confidence": 0.9992544,
+      "speaker": "B"
+    },
+    {
+      "text": "one",
+      "start": 105551,
+      "end": 105615,
+      "confidence": 0.99983037,
+      "speaker": "B"
+    },
+    {
+      "text": "understands",
+      "start": 105647,
+      "end": 106097,
+      "confidence": 0.99914587,
+      "speaker": "B"
+    },
+    {
+      "text": "why",
+      "start": 106129,
+      "end": 106289,
+      "confidence": 0.9996321,
+      "speaker": "B"
+    },
+    {
+      "text": "this",
+      "start": 106289,
+      "end": 106417,
+      "confidence": 0.99945503,
+      "speaker": "B"
+    },
+    {
+      "text": "works.",
+      "start": 106530,
+      "end": 106835,
+      "confidence": 0.99639225,
+      "speaker": "B"
+    },
+    {
+      "text": "My",
+      "start": 107011,
+      "end": 107171,
+      "confidence": 0.83983,
+      "speaker": "B"
+    },
+    {
+      "text": "cousin",
+      "start": 107171,
+      "end": 107460,
+      "confidence": 0.9999243,
+      "speaker": "B"
+    },
+    {
+      "text": "was",
+      "start": 107492,
+      "end": 107605,
+      "confidence": 0.99829286,
+      "speaker": "B"
+    },
+    {
+      "text": "the",
+      "start": 107653,
+      "end": 107733,
+      "confidence": 0.9997162,
+      "speaker": "B"
+    },
+    {
+      "text": "first",
+      "start": 107733,
+      "end": 107974,
+      "confidence": 0.99914086,
+      "speaker": "B"
+    },
+    {
+      "text": "person",
+      "start": 107974,
+      "end": 108295,
+      "confidence": 0.9994672,
+      "speaker": "B"
+    },
+    {
+      "text": "I",
+      "start": 108295,
+      "end": 108375,
+      "confidence": 0.9986286,
+      "speaker": "B"
+    },
+    {
+      "text": "tested",
+      "start": 108375,
+      "end": 108696,
+      "confidence": 0.9998683,
+      "speaker": "B"
+    },
+    {
+      "text": "this",
+      "start": 108696,
+      "end": 108824,
+      "confidence": 0.9991289,
+      "speaker": "B"
+    },
+    {
+      "text": "on,",
+      "start": 108920,
+      "end": 109049,
+      "confidence": 0.9904899,
+      "speaker": "B"
+    },
+    {
+      "text": "and",
+      "start": 109241,
+      "end": 109321,
+      "confidence": 0.99515826,
+      "speaker": "B"
+    },
+    {
+      "text": "no,",
+      "start": 109418,
+      "end": 109546,
+      "confidence": 0.9987085,
+      "speaker": "B"
+    },
+    {
+      "text": "this",
+      "start": 109722,
+      "end": 109787,
+      "confidence": 0.997609,
+      "speaker": "B"
+    },
+    {
+      "text": "wasn't",
+      "start": 109883,
+      "end": 110172,
+      "confidence": 0.9997701,
+      "speaker": "B"
+    },
+    {
+      "text": "luck.",
+      "start": 110204,
+      "end": 110396,
+      "confidence": 0.99584544,
+      "speaker": "B"
+    },
+    {
+      "text": "She",
+      "start": 110525,
+      "end": 110701,
+      "confidence": 0.94774514,
+      "speaker": "B"
+    },
+    {
+      "text": "lost",
+      "start": 110701,
+      "end": 111022,
+      "confidence": 0.9997453,
+      "speaker": "B"
+    },
+    {
+      "text": "almost",
+      "start": 111086,
+      "end": 111295,
+      "confidence": 0.99841416,
+      "speaker": "B"
+    },
+    {
+      "text": "24",
+      "start": 111343,
+      "end": 111712,
+      "confidence": 0.99982125,
+      "speaker": "B"
+    },
+    {
+      "text": "pounds",
+      "start": 111744,
+      "end": 112241,
+      "confidence": 0.97222793,
+      "speaker": "B"
+    },
+    {
+      "text": "in",
+      "start": 112306,
+      "end": 112386,
+      "confidence": 0.99642,
+      "speaker": "B"
+    },
+    {
+      "text": "just",
+      "start": 112386,
+      "end": 112610,
+      "confidence": 0.99972194,
+      "speaker": "B"
+    },
+    {
+      "text": "21",
+      "start": 112610,
+      "end": 113060,
+      "confidence": 0.99989045,
+      "speaker": "B"
+    },
+    {
+      "text": "days",
+      "start": 113108,
+      "end": 113316,
+      "confidence": 0.9999784,
+      "speaker": "B"
+    },
+    {
+      "text": "because",
+      "start": 113589,
+      "end": 113878,
+      "confidence": 0.58872354,
+      "speaker": "B"
+    },
+    {
+      "text": "this",
+      "start": 113974,
+      "end": 114215,
+      "confidence": 0.99549806,
+      "speaker": "B"
+    },
+    {
+      "text": "recipe",
+      "start": 114215,
+      "end": 114744,
+      "confidence": 0.999313,
+      "speaker": "B"
+    },
+    {
+      "text": "activates",
+      "start": 114792,
+      "end": 115354,
+      "confidence": 0.996021,
+      "speaker": "B"
+    },
+    {
+      "text": "the",
+      "start": 115354,
+      "end": 115434,
+      "confidence": 0.9961163,
+      "speaker": "B"
+    },
+    {
+      "text": "same",
+      "start": 115434,
+      "end": 115707,
+      "confidence": 0.9992015,
+      "speaker": "B"
+    },
+    {
+      "text": "GLP-1",
+      "start": 115819,
+      "end": 116365,
+      "confidence": 0.9999023,
+      "speaker": "B"
+    },
+    {
+      "text": "fat-burning",
+      "start": 116477,
+      "end": 117006,
+      "confidence": 0.99823684,
+      "speaker": "B"
+    },
+    {
+      "text": "switch",
+      "start": 117038,
+      "end": 117407,
+      "confidence": 0.9993826,
+      "speaker": "B"
+    },
+    {
+      "text": "used",
+      "start": 117600,
+      "end": 117760,
+      "confidence": 0.9918888,
+      "speaker": "B"
+    },
+    {
+      "text": "by",
+      "start": 117760,
+      "end": 117969,
+      "confidence": 0.9986565,
+      "speaker": "B"
+    },
+    {
+      "text": "weight",
+      "start": 117985,
+      "end": 118162,
+      "confidence": 0.9998703,
+      "speaker": "B"
+    },
+    {
+      "text": "loss",
+      "start": 118162,
+      "end": 118402,
+      "confidence": 0.95216674,
+      "speaker": "B"
+    },
+    {
+      "text": "injections,",
+      "start": 118402,
+      "end": 119012,
+      "confidence": 0.9483262,
+      "speaker": "B"
+    },
+    {
+      "text": "without",
+      "start": 119124,
+      "end": 119397,
+      "confidence": 0.9931938,
+      "speaker": "B"
+    },
+    {
+      "text": "needles,",
+      "start": 119461,
+      "end": 119894,
+      "confidence": 0.9991035,
+      "speaker": "B"
+    },
+    {
+      "text": "without",
+      "start": 120007,
+      "end": 120263,
+      "confidence": 0.99686843,
+      "speaker": "B"
+    },
+    {
+      "text": "extreme",
+      "start": 120263,
+      "end": 120568,
+      "confidence": 0.9998609,
+      "speaker": "B"
+    },
+    {
+      "text": "diets,",
+      "start": 120568,
+      "end": 121130,
+      "confidence": 0.951213,
+      "speaker": "B"
+    },
+    {
+      "text": "and—",
+      "start": 121274,
+      "end": 121739,
+      "confidence": 0.816147,
+      "speaker": "B"
+    },
+    {
+      "text": "Without",
+      "start": 121952,
+      "end": 122124,
+      "confidence": 0.8953232,
+      "speaker": "B"
+    },
+    {
+      "text": "spending",
+      "start": 122172,
+      "end": 122525,
+      "confidence": 0.9999018,
+      "speaker": "B"
+    },
+    {
+      "text": "thousands",
+      "start": 122637,
+      "end": 122990,
+      "confidence": 0.99976903,
+      "speaker": "B"
+    },
+    {
+      "text": "of",
+      "start": 122990,
+      "end": 123054,
+      "confidence": 0.999954,
+      "speaker": "B"
+    },
+    {
+      "text": "dollars.",
+      "start": 123054,
+      "end": 123343,
+      "confidence": 0.89022315,
+      "speaker": "B"
+    },
+    {
+      "text": "And",
+      "start": 123759,
+      "end": 123856,
+      "confidence": 0.9381329,
+      "speaker": "B"
+    },
+    {
+      "text": "before",
+      "start": 123856,
+      "end": 124240,
+      "confidence": 0.9971355,
+      "speaker": "B"
+    },
+    {
+      "text": "you",
+      "start": 124240,
+      "end": 124289,
+      "confidence": 0.9999726,
+      "speaker": "B"
+    },
+    {
+      "text": "roll",
+      "start": 124401,
+      "end": 124577,
+      "confidence": 0.9998597,
+      "speaker": "B"
+    },
+    {
+      "text": "your",
+      "start": 124577,
+      "end": 124689,
+      "confidence": 0.9999639,
+      "speaker": "B"
+    },
+    {
+      "text": "eyes",
+      "start": 124721,
+      "end": 124946,
+      "confidence": 0.99999046,
+      "speaker": "B"
+    },
+    {
+      "text": "and",
+      "start": 124978,
+      "end": 125058,
+      "confidence": 0.9997217,
+      "speaker": "B"
+    },
+    {
+      "text": "say",
+      "start": 125058,
+      "end": 125299,
+      "confidence": 0.99995005,
+      "speaker": "B"
+    },
+    {
+      "text": "this",
+      "start": 125299,
+      "end": 125459,
+      "confidence": 0.88926196,
+      "speaker": "B"
+    },
+    {
+      "text": "is",
+      "start": 125459,
+      "end": 125555,
+      "confidence": 0.9998586,
+      "speaker": "B"
+    },
+    {
+      "text": "impossible,",
+      "start": 125603,
+      "end": 126245,
+      "confidence": 0.99561244,
+      "speaker": "B"
+    },
+    {
+      "text": "I",
+      "start": 126485,
+      "end": 126533,
+      "confidence": 0.99374336,
+      "speaker": "B"
+    },
+    {
+      "text": "tested",
+      "start": 126661,
+      "end": 127207,
+      "confidence": 0.9980965,
+      "speaker": "B"
+    },
+    {
+      "text": "this",
+      "start": 127207,
+      "end": 127383,
+      "confidence": 0.99973744,
+      "speaker": "B"
+    },
+    {
+      "text": "mechanism",
+      "start": 127383,
+      "end": 127944,
+      "confidence": 0.99750644,
+      "speaker": "B"
+    },
+    {
+      "text": "live",
+      "start": 128088,
+      "end": 128553,
+      "confidence": 0.99945825,
+      "speaker": "B"
+    },
+    {
+      "text": "to",
+      "start": 128585,
+      "end": 128682,
+      "confidence": 0.9916049,
+      "speaker": "B"
+    },
+    {
+      "text": "prove",
+      "start": 128746,
+      "end": 129066,
+      "confidence": 0.9999683,
+      "speaker": "B"
+    },
+    {
+      "text": "it.",
+      "start": 129066,
+      "end": 129211,
+      "confidence": 0.98950076,
+      "speaker": "B"
+    },
+    {
+      "text": "When",
+      "start": 129467,
+      "end": 129595,
+      "confidence": 0.96477413,
+      "speaker": "B"
+    },
+    {
+      "text": "this",
+      "start": 129612,
+      "end": 129676,
+      "confidence": 0.99980825,
+      "speaker": "B"
+    },
+    {
+      "text": "recipe",
+      "start": 129772,
+      "end": 130173,
+      "confidence": 0.99984443,
+      "speaker": "B"
+    },
+    {
+      "text": "is",
+      "start": 130173,
+      "end": 130237,
+      "confidence": 0.99992085,
+      "speaker": "B"
+    },
+    {
+      "text": "prepared",
+      "start": 130269,
+      "end": 130750,
+      "confidence": 0.99998426,
+      "speaker": "B"
+    },
+    {
+      "text": "the",
+      "start": 130750,
+      "end": 130814,
+      "confidence": 0.99987674,
+      "speaker": "B"
+    },
+    {
+      "text": "right",
+      "start": 130894,
+      "end": 131087,
+      "confidence": 0.99996924,
+      "speaker": "B"
+    },
+    {
+      "text": "way,",
+      "start": 131135,
+      "end": 131343,
+      "confidence": 0.9444845,
+      "speaker": "B"
+    },
+    {
+      "text": "and",
+      "start": 131471,
+      "end": 131535,
+      "confidence": 0.9981232,
+      "speaker": "B"
+    },
+    {
+      "text": "not",
+      "start": 131632,
+      "end": 131872,
+      "confidence": 0.99987125,
+      "speaker": "B"
+    },
+    {
+      "text": "the",
+      "start": 131872,
+      "end": 131920,
+      "confidence": 0.999785,
+      "speaker": "B"
+    },
+    {
+      "text": "way",
+      "start": 131952,
+      "end": 132113,
+      "confidence": 0.9996538,
+      "speaker": "B"
+    },
+    {
+      "text": "that",
+      "start": 132113,
+      "end": 132241,
+      "confidence": 0.99973017,
+      "speaker": "B"
+    },
+    {
+      "text": "went",
+      "start": 132257,
+      "end": 132401,
+      "confidence": 0.9998373,
+      "speaker": "B"
+    },
+    {
+      "text": "viral,",
+      "start": 132497,
+      "end": 132818,
+      "confidence": 0.9998532,
+      "speaker": "B"
+    },
+    {
+      "text": "you",
+      "start": 133059,
+      "end": 133139,
+      "confidence": 0.9989785,
+      "speaker": "B"
+    },
+    {
+      "text": "can",
+      "start": 133139,
+      "end": 133299,
+      "confidence": 0.9999517,
+      "speaker": "B"
+    },
+    {
+      "text": "still",
+      "start": 133299,
+      "end": 133508,
+      "confidence": 0.9998072,
+      "speaker": "B"
+    },
+    {
+      "text": "lose",
+      "start": 133556,
+      "end": 133764,
+      "confidence": 0.99997795,
+      "speaker": "B"
+    },
+    {
+      "text": "up",
+      "start": 133860,
+      "end": 133972,
+      "confidence": 0.9999583,
+      "speaker": "B"
+    },
+    {
+      "text": "to",
+      "start": 133972,
+      "end": 134101,
+      "confidence": 0.99997926,
+      "speaker": "B"
+    },
+    {
+      "text": "26",
+      "start": 134101,
+      "end": 134742,
+      "confidence": 0.99970454,
+      "speaker": "B"
+    },
+    {
+      "text": "pounds",
+      "start": 134742,
+      "end": 135127,
+      "confidence": 0.9816684,
+      "speaker": "B"
+    },
+    {
+      "text": "by",
+      "start": 135159,
+      "end": 135319,
+      "confidence": 0.99843985,
+      "speaker": "B"
+    },
+    {
+      "text": "the",
+      "start": 135319,
+      "end": 135431,
+      "confidence": 0.999954,
+      "speaker": "B"
+    },
+    {
+      "text": "end",
+      "start": 135480,
+      "end": 135544,
+      "confidence": 0.999985,
+      "speaker": "B"
+    },
+    {
+      "text": "of",
+      "start": 135624,
+      "end": 135720,
+      "confidence": 0.99998903,
+      "speaker": "B"
+    },
+    {
+      "text": "October,",
+      "start": 135720,
+      "end": 136153,
+      "confidence": 0.7723616,
+      "speaker": "B"
+    },
+    {
+      "text": "and",
+      "start": 136361,
+      "end": 136426,
+      "confidence": 0.99920803,
+      "speaker": "B"
+    },
+    {
+      "text": "finally",
+      "start": 136506,
+      "end": 136890,
+      "confidence": 0.9998758,
+      "speaker": "B"
+    },
+    {
+      "text": "make",
+      "start": 136923,
+      "end": 137163,
+      "confidence": 0.99975497,
+      "speaker": "B"
+    },
+    {
+      "text": "2026",
+      "start": 137163,
+      "end": 138125,
+      "confidence": 0.99963766,
+      "speaker": "B"
+    },
+    {
+      "text": "the",
+      "start": 138125,
+      "end": 138269,
+      "confidence": 0.9998004,
+      "speaker": "B"
+    },
+    {
+      "text": "year",
+      "start": 138349,
+      "end": 138510,
+      "confidence": 0.9999889,
+      "speaker": "B"
+    },
+    {
+      "text": "your",
+      "start": 138510,
+      "end": 138622,
+      "confidence": 0.9998592,
+      "speaker": "B"
+    },
+    {
+      "text": "body",
+      "start": 138686,
+      "end": 138975,
+      "confidence": 0.99997926,
+      "speaker": "B"
+    },
+    {
+      "text": "truly",
+      "start": 138991,
+      "end": 139295,
+      "confidence": 0.9998964,
+      "speaker": "B"
+    },
+    {
+      "text": "changes.",
+      "start": 139311,
+      "end": 139776,
+      "confidence": 0.9952915,
+      "speaker": "B"
+    },
+    {
+      "text": "I'm",
+      "start": 139985,
+      "end": 140113,
+      "confidence": 0.8422088,
+      "speaker": "B"
+    },
+    {
+      "text": "not",
+      "start": 140129,
+      "end": 140322,
+      "confidence": 0.9998766,
+      "speaker": "B"
+    },
+    {
+      "text": "building",
+      "start": 140434,
+      "end": 140674,
+      "confidence": 0.9997209,
+      "speaker": "B"
+    },
+    {
+      "text": "suspense.",
+      "start": 140754,
+      "end": 141316,
+      "confidence": 0.98740727,
+      "speaker": "B"
+    },
+    {
+      "text": "I'm",
+      "start": 141492,
+      "end": 141636,
+      "confidence": 0.9786677,
+      "speaker": "B"
+    },
+    {
+      "text": "not",
+      "start": 141636,
+      "end": 141765,
+      "confidence": 0.9999031,
+      "speaker": "B"
+    },
+    {
+      "text": "selling",
+      "start": 141829,
+      "end": 142101,
+      "confidence": 0.999894,
+      "speaker": "B"
+    },
+    {
+      "text": "a",
+      "start": 142133,
+      "end": 142197,
+      "confidence": 0.9993979,
+      "speaker": "B"
+    },
+    {
+      "text": "shortcut.",
+      "start": 142197,
+      "end": 142550,
+      "confidence": 0.99945617,
+      "speaker": "B"
+    },
+    {
+      "text": "I'm",
+      "start": 142630,
+      "end": 142775,
+      "confidence": 0.98702383,
+      "speaker": "B"
+    },
+    {
+      "text": "gonna",
+      "start": 142775,
+      "end": 142887,
+      "confidence": 0.55951625,
+      "speaker": "B"
+    },
+    {
+      "text": "give",
+      "start": 142935,
+      "end": 143079,
+      "confidence": 0.9994803,
+      "speaker": "B"
+    },
+    {
+      "text": "you",
+      "start": 143079,
+      "end": 143175,
+      "confidence": 0.999972,
+      "speaker": "B"
+    },
+    {
+      "text": "the",
+      "start": 143175,
+      "end": 143320,
+      "confidence": 0.9997335,
+      "speaker": "B"
+    },
+    {
+      "text": "exact",
+      "start": 143320,
+      "end": 143656,
+      "confidence": 0.999954,
+      "speaker": "B"
+    },
+    {
+      "text": "recipe",
+      "start": 143656,
+      "end": 143993,
+      "confidence": 0.99982554,
+      "speaker": "B"
+    },
+    {
+      "text": "so",
+      "start": 143993,
+      "end": 144202,
+      "confidence": 0.9949635,
+      "speaker": "B"
+    },
+    {
+      "text": "you",
+      "start": 144202,
+      "end": 144298,
+      "confidence": 0.9996258,
+      "speaker": "B"
+    },
+    {
+      "text": "can",
+      "start": 144298,
+      "end": 144410,
+      "confidence": 0.9999565,
+      "speaker": "B"
+    },
+    {
+      "text": "do",
+      "start": 144458,
+      "end": 144538,
+      "confidence": 0.99940777,
+      "speaker": "B"
+    },
+    {
+      "text": "this",
+      "start": 144538,
+      "end": 144666,
+      "confidence": 0.99970585,
+      "speaker": "B"
+    },
+    {
+      "text": "today.",
+      "start": 144763,
+      "end": 144939,
+      "confidence": 0.9969012,
+      "speaker": "B"
+    },
+    {
+      "text": "So",
+      "start": 145099,
+      "end": 145276,
+      "confidence": 0.5101356,
+      "speaker": "B"
+    },
+    {
+      "text": "if",
+      "start": 145340,
+      "end": 145420,
+      "confidence": 0.7168456,
+      "speaker": "B"
+    },
+    {
+      "text": "this",
+      "start": 145484,
+      "end": 145725,
+      "confidence": 0.99938464,
+      "speaker": "B"
+    },
+    {
+      "text": "video",
+      "start": 145725,
+      "end": 145997,
+      "confidence": 0.99985445,
+      "speaker": "B"
+    },
+    {
+      "text": "appeared",
+      "start": 145997,
+      "end": 146446,
+      "confidence": 0.999582,
+      "speaker": "B"
+    },
+    {
+      "text": "for",
+      "start": 146446,
+      "end": 146542,
+      "confidence": 0.9995364,
+      "speaker": "B"
+    },
+    {
+      "text": "you",
+      "start": 146606,
+      "end": 146655,
+      "confidence": 0.99992096,
+      "speaker": "B"
+    },
+    {
+      "text": "right",
+      "start": 146783,
+      "end": 146975,
+      "confidence": 0.9996958,
+      "speaker": "B"
+    },
+    {
+      "text": "now,",
+      "start": 147023,
+      "end": 147216,
+      "confidence": 0.997545,
+      "speaker": "B"
+    },
+    {
+      "text": "stay",
+      "start": 147360,
+      "end": 147697,
+      "confidence": 0.9704122,
+      "speaker": "B"
+    },
+    {
+      "text": "with",
+      "start": 147809,
+      "end": 148033,
+      "confidence": 0.99951327,
+      "speaker": "B"
+    },
+    {
+      "text": "me",
+      "start": 148049,
+      "end": 148226,
+      "confidence": 0.9997907,
+      "speaker": "B"
+    },
+    {
+      "text": "because",
+      "start": 148226,
+      "end": 148562,
+      "confidence": 0.5060965,
+      "speaker": "B"
+    },
+    {
+      "text": "when",
+      "start": 148611,
+      "end": 148739,
+      "confidence": 0.98744863,
+      "speaker": "B"
+    },
+    {
+      "text": "you",
+      "start": 148771,
+      "end": 148851,
+      "confidence": 0.99919754,
+      "speaker": "B"
+    },
+    {
+      "text": "realize",
+      "start": 148947,
+      "end": 149396,
+      "confidence": 0.99880373,
+      "speaker": "B"
+    },
+    {
+      "text": "just",
+      "start": 149508,
+      "end": 149829,
+      "confidence": 0.99861944,
+      "speaker": "B"
+    },
+    {
+      "text": "how",
+      "start": 149829,
+      "end": 150021,
+      "confidence": 0.9975758,
+      "speaker": "B"
+    },
+    {
+      "text": "simple",
+      "start": 150070,
+      "end": 150599,
+      "confidence": 0.9994168,
+      "speaker": "B"
+    },
+    {
+      "text": "this",
+      "start": 150631,
+      "end": 150855,
+      "confidence": 0.99861467,
+      "speaker": "B"
+    },
+    {
+      "text": "really",
+      "start": 150855,
+      "end": 151048,
+      "confidence": 0.642024,
+      "speaker": "B"
+    }
+  ],
+  "utterances": [
+    {
+      "speaker": "A",
+      "text": "The controversial matcha trick that Melissa McCarthy used to go from a size XL to a size S is going viral on social media. Pay close attention for the next 32 seconds because Dr. Rhonda Patrick is about to reveal the recipe.",
+      "confidence": 0.9934311,
+      "start": 176,
+      "end": 14305,
+      "words": [
+        {
+          "text": "The",
+          "start": 208,
+          "end": 240,
+          "confidence": 0.9981262,
+          "speaker": "A"
+        },
+        {
+          "text": "controversial",
+          "start": 272,
+          "end": 867,
+          "confidence": 0.9999019,
+          "speaker": "A"
+        },
+        {
+          "text": "matcha",
+          "start": 899,
+          "end": 1188,
+          "confidence": 0.996889,
+          "speaker": "A"
+        },
+        {
+          "text": "trick",
+          "start": 1300,
+          "end": 1573,
+          "confidence": 0.9983974,
+          "speaker": "A"
+        },
+        {
+          "text": "that",
+          "start": 1621,
+          "end": 1782,
+          "confidence": 0.9999242,
+          "speaker": "A"
+        },
+        {
+          "text": "Melissa",
+          "start": 1782,
+          "end": 2055,
+          "confidence": 0.99997187,
+          "speaker": "A"
+        },
+        {
+          "text": "McCarthy",
+          "start": 2055,
+          "end": 2488,
+          "confidence": 0.99999654,
+          "speaker": "A"
+        },
+        {
+          "text": "used",
+          "start": 2584,
+          "end": 2986,
+          "confidence": 0.9999367,
+          "speaker": "A"
+        },
+        {
+          "text": "to",
+          "start": 2986,
+          "end": 3082,
+          "confidence": 0.9997805,
+          "speaker": "A"
+        },
+        {
+          "text": "go",
+          "start": 3082,
+          "end": 3323,
+          "confidence": 0.99800366,
+          "speaker": "A"
+        },
+        {
+          "text": "from",
+          "start": 3323,
+          "end": 3484,
+          "confidence": 0.999984,
+          "speaker": "A"
+        },
+        {
+          "text": "a",
+          "start": 3500,
+          "end": 3580,
+          "confidence": 0.999813,
+          "speaker": "A"
+        },
+        {
+          "text": "size",
+          "start": 3580,
+          "end": 3933,
+          "confidence": 0.9998603,
+          "speaker": "A"
+        },
+        {
+          "text": "XL",
+          "start": 4110,
+          "end": 4559,
+          "confidence": 0.9998784,
+          "speaker": "A"
+        },
+        {
+          "text": "to",
+          "start": 4752,
+          "end": 4864,
+          "confidence": 0.9998503,
+          "speaker": "A"
+        },
+        {
+          "text": "a",
+          "start": 4864,
+          "end": 4929,
+          "confidence": 0.9999229,
+          "speaker": "A"
+        },
+        {
+          "text": "size",
+          "start": 4929,
+          "end": 5298,
+          "confidence": 0.99991,
+          "speaker": "A"
+        },
+        {
+          "text": "S",
+          "start": 5475,
+          "end": 5747,
+          "confidence": 0.9998596,
+          "speaker": "A"
+        },
+        {
+          "text": "is",
+          "start": 5956,
+          "end": 6020,
+          "confidence": 0.9989625,
+          "speaker": "A"
+        },
+        {
+          "text": "going",
+          "start": 6069,
+          "end": 6342,
+          "confidence": 0.9997973,
+          "speaker": "A"
+        },
+        {
+          "text": "viral",
+          "start": 6454,
+          "end": 6887,
+          "confidence": 0.9999931,
+          "speaker": "A"
+        },
+        {
+          "text": "on",
+          "start": 7080,
+          "end": 7128,
+          "confidence": 0.9999094,
+          "speaker": "A"
+        },
+        {
+          "text": "social",
+          "start": 7176,
+          "end": 7546,
+          "confidence": 0.9999733,
+          "speaker": "A"
+        },
+        {
+          "text": "media.",
+          "start": 7578,
+          "end": 8060,
+          "confidence": 0.985409,
+          "speaker": "A"
+        },
+        {
+          "text": "Pay",
+          "start": 8204,
+          "end": 8445,
+          "confidence": 0.9945813,
+          "speaker": "A"
+        },
+        {
+          "text": "close",
+          "start": 8445,
+          "end": 8718,
+          "confidence": 0.9999789,
+          "speaker": "A"
+        },
+        {
+          "text": "attention",
+          "start": 8718,
+          "end": 9151,
+          "confidence": 0.9999943,
+          "speaker": "A"
+        },
+        {
+          "text": "for",
+          "start": 9183,
+          "end": 9280,
+          "confidence": 0.9991109,
+          "speaker": "A"
+        },
+        {
+          "text": "the",
+          "start": 9280,
+          "end": 9392,
+          "confidence": 0.9999908,
+          "speaker": "A"
+        },
+        {
+          "text": "next",
+          "start": 9392,
+          "end": 9745,
+          "confidence": 0.99998975,
+          "speaker": "A"
+        },
+        {
+          "text": "32",
+          "start": 9745,
+          "end": 10227,
+          "confidence": 0.9997688,
+          "speaker": "A"
+        },
+        {
+          "text": "seconds",
+          "start": 10227,
+          "end": 10677,
+          "confidence": 0.99998605,
+          "speaker": "A"
+        },
+        {
+          "text": "because",
+          "start": 10773,
+          "end": 11094,
+          "confidence": 0.7686014,
+          "speaker": "A"
+        },
+        {
+          "text": "Dr.",
+          "start": 11094,
+          "end": 11431,
+          "confidence": 0.9991255,
+          "speaker": "A"
+        },
+        {
+          "text": "Rhonda",
+          "start": 11512,
+          "end": 11913,
+          "confidence": 0.9993031,
+          "speaker": "A"
+        },
+        {
+          "text": "Patrick",
+          "start": 11913,
+          "end": 12459,
+          "confidence": 0.99810827,
+          "speaker": "A"
+        },
+        {
+          "text": "is",
+          "start": 12539,
+          "end": 12603,
+          "confidence": 0.9998642,
+          "speaker": "A"
+        },
+        {
+          "text": "about",
+          "start": 12635,
+          "end": 12908,
+          "confidence": 0.99991024,
+          "speaker": "A"
+        },
+        {
+          "text": "to",
+          "start": 12957,
+          "end": 13101,
+          "confidence": 0.99997663,
+          "speaker": "A"
+        },
+        {
+          "text": "reveal",
+          "start": 13101,
+          "end": 13454,
+          "confidence": 0.99991,
+          "speaker": "A"
+        },
+        {
+          "text": "the",
+          "start": 13743,
+          "end": 13808,
+          "confidence": 0.9987747,
+          "speaker": "A"
+        },
+        {
+          "text": "recipe.",
+          "start": 13824,
+          "end": 14305,
+          "confidence": 0.99091357,
+          "speaker": "A"
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "text": "The real matcha recipe that Melissa McCarthy used to lose 60 pounds is not the one being shared all over social media. That version simply doesn't work. Today, I'm going to show you the correct version, a version that is up to 3 times more powerful than Mounjaro. So go to Walmart and grab a simple package of matcha because Melissa McCarthy is about to show you exactly how you can prepare this recipe at home starting today.",
+      "confidence": 0.98984325,
+      "start": 14305,
+      "end": 36546,
+      "words": [
+        {
+          "text": "The",
+          "start": 14402,
+          "end": 14562,
+          "confidence": 0.9982779,
+          "speaker": "B"
+        },
+        {
+          "text": "real",
+          "start": 14562,
+          "end": 14835,
+          "confidence": 0.9998741,
+          "speaker": "B"
+        },
+        {
+          "text": "matcha",
+          "start": 15220,
+          "end": 15606,
+          "confidence": 0.9998085,
+          "speaker": "B"
+        },
+        {
+          "text": "recipe",
+          "start": 15606,
+          "end": 16184,
+          "confidence": 0.99992096,
+          "speaker": "B"
+        },
+        {
+          "text": "that",
+          "start": 16409,
+          "end": 16633,
+          "confidence": 0.9999566,
+          "speaker": "B"
+        },
+        {
+          "text": "Melissa",
+          "start": 16633,
+          "end": 16954,
+          "confidence": 0.99997747,
+          "speaker": "B"
+        },
+        {
+          "text": "McCarthy",
+          "start": 16954,
+          "end": 17388,
+          "confidence": 0.9999943,
+          "speaker": "B"
+        },
+        {
+          "text": "used",
+          "start": 17452,
+          "end": 17709,
+          "confidence": 0.99998736,
+          "speaker": "B"
+        },
+        {
+          "text": "to",
+          "start": 17709,
+          "end": 17854,
+          "confidence": 0.99997497,
+          "speaker": "B"
+        },
+        {
+          "text": "lose",
+          "start": 17854,
+          "end": 18030,
+          "confidence": 0.9999714,
+          "speaker": "B"
+        },
+        {
+          "text": "60",
+          "start": 18030,
+          "end": 18383,
+          "confidence": 0.99972385,
+          "speaker": "B"
+        },
+        {
+          "text": "pounds",
+          "start": 18400,
+          "end": 18865,
+          "confidence": 0.958687,
+          "speaker": "B"
+        },
+        {
+          "text": "is",
+          "start": 18961,
+          "end": 19026,
+          "confidence": 0.9990563,
+          "speaker": "B"
+        },
+        {
+          "text": "not",
+          "start": 19138,
+          "end": 19331,
+          "confidence": 0.99987864,
+          "speaker": "B"
+        },
+        {
+          "text": "the",
+          "start": 19459,
+          "end": 19507,
+          "confidence": 0.9999707,
+          "speaker": "B"
+        },
+        {
+          "text": "one",
+          "start": 19604,
+          "end": 19732,
+          "confidence": 0.9999825,
+          "speaker": "B"
+        },
+        {
+          "text": "being",
+          "start": 19861,
+          "end": 19989,
+          "confidence": 0.9998148,
+          "speaker": "B"
+        },
+        {
+          "text": "shared",
+          "start": 20085,
+          "end": 20551,
+          "confidence": 0.99999404,
+          "speaker": "B"
+        },
+        {
+          "text": "all",
+          "start": 20647,
+          "end": 20696,
+          "confidence": 0.999972,
+          "speaker": "B"
+        },
+        {
+          "text": "over",
+          "start": 20760,
+          "end": 20968,
+          "confidence": 0.9999944,
+          "speaker": "B"
+        },
+        {
+          "text": "social",
+          "start": 20968,
+          "end": 21274,
+          "confidence": 0.999992,
+          "speaker": "B"
+        },
+        {
+          "text": "media.",
+          "start": 21274,
+          "end": 21579,
+          "confidence": 0.9994063,
+          "speaker": "B"
+        },
+        {
+          "text": "That",
+          "start": 21787,
+          "end": 22012,
+          "confidence": 0.9992311,
+          "speaker": "B"
+        },
+        {
+          "text": "version",
+          "start": 22028,
+          "end": 22317,
+          "confidence": 0.9999832,
+          "speaker": "B"
+        },
+        {
+          "text": "simply",
+          "start": 22365,
+          "end": 22735,
+          "confidence": 0.9999565,
+          "speaker": "B"
+        },
+        {
+          "text": "doesn't",
+          "start": 22751,
+          "end": 23040,
+          "confidence": 0.9999827,
+          "speaker": "B"
+        },
+        {
+          "text": "work.",
+          "start": 23056,
+          "end": 23232,
+          "confidence": 0.9933097,
+          "speaker": "B"
+        },
+        {
+          "text": "Today,",
+          "start": 23393,
+          "end": 23521,
+          "confidence": 0.8413571,
+          "speaker": "B"
+        },
+        {
+          "text": "I'm",
+          "start": 23537,
+          "end": 23666,
+          "confidence": 0.99994934,
+          "speaker": "B"
+        },
+        {
+          "text": "going",
+          "start": 23714,
+          "end": 23810,
+          "confidence": 0.9484373,
+          "speaker": "B"
+        },
+        {
+          "text": "to",
+          "start": 23810,
+          "end": 23875,
+          "confidence": 0.9999726,
+          "speaker": "B"
+        },
+        {
+          "text": "show",
+          "start": 23875,
+          "end": 24083,
+          "confidence": 0.99994886,
+          "speaker": "B"
+        },
+        {
+          "text": "you",
+          "start": 24099,
+          "end": 24244,
+          "confidence": 0.99999464,
+          "speaker": "B"
+        },
+        {
+          "text": "the",
+          "start": 24260,
+          "end": 24356,
+          "confidence": 0.9999726,
+          "speaker": "B"
+        },
+        {
+          "text": "correct",
+          "start": 24356,
+          "end": 24822,
+          "confidence": 0.999954,
+          "speaker": "B"
+        },
+        {
+          "text": "version,",
+          "start": 24838,
+          "end": 25207,
+          "confidence": 0.9973477,
+          "speaker": "B"
+        },
+        {
+          "text": "a",
+          "start": 25416,
+          "end": 25432,
+          "confidence": 0.9997733,
+          "speaker": "B"
+        },
+        {
+          "text": "version",
+          "start": 25480,
+          "end": 25769,
+          "confidence": 0.99998724,
+          "speaker": "B"
+        },
+        {
+          "text": "that",
+          "start": 25801,
+          "end": 25962,
+          "confidence": 0.9999418,
+          "speaker": "B"
+        },
+        {
+          "text": "is",
+          "start": 25962,
+          "end": 26090,
+          "confidence": 0.9990903,
+          "speaker": "B"
+        },
+        {
+          "text": "up",
+          "start": 26122,
+          "end": 26219,
+          "confidence": 0.99993086,
+          "speaker": "B"
+        },
+        {
+          "text": "to",
+          "start": 26219,
+          "end": 26331,
+          "confidence": 0.99998784,
+          "speaker": "B"
+        },
+        {
+          "text": "3",
+          "start": 26444,
+          "end": 26684,
+          "confidence": 0.99995124,
+          "speaker": "B"
+        },
+        {
+          "text": "times",
+          "start": 26684,
+          "end": 27005,
+          "confidence": 0.99988234,
+          "speaker": "B"
+        },
+        {
+          "text": "more",
+          "start": 27070,
+          "end": 27182,
+          "confidence": 0.99994576,
+          "speaker": "B"
+        },
+        {
+          "text": "powerful",
+          "start": 27230,
+          "end": 27696,
+          "confidence": 0.999959,
+          "speaker": "B"
+        },
+        {
+          "text": "than",
+          "start": 27792,
+          "end": 27856,
+          "confidence": 0.9999491,
+          "speaker": "B"
+        },
+        {
+          "text": "Mounjaro.",
+          "start": 27953,
+          "end": 28611,
+          "confidence": 0.9978636,
+          "speaker": "B"
+        },
+        {
+          "text": "So",
+          "start": 28756,
+          "end": 28772,
+          "confidence": 0.98220474,
+          "speaker": "B"
+        },
+        {
+          "text": "go",
+          "start": 28836,
+          "end": 28932,
+          "confidence": 0.9783905,
+          "speaker": "B"
+        },
+        {
+          "text": "to",
+          "start": 28932,
+          "end": 29012,
+          "confidence": 0.99991286,
+          "speaker": "B"
+        },
+        {
+          "text": "Walmart",
+          "start": 29012,
+          "end": 29477,
+          "confidence": 0.99991417,
+          "speaker": "B"
+        },
+        {
+          "text": "and",
+          "start": 29477,
+          "end": 29557,
+          "confidence": 0.9988525,
+          "speaker": "B"
+        },
+        {
+          "text": "grab",
+          "start": 29557,
+          "end": 29749,
+          "confidence": 0.99987984,
+          "speaker": "B"
+        },
+        {
+          "text": "a",
+          "start": 29749,
+          "end": 29814,
+          "confidence": 0.9998714,
+          "speaker": "B"
+        },
+        {
+          "text": "simple",
+          "start": 29814,
+          "end": 30150,
+          "confidence": 0.9987545,
+          "speaker": "B"
+        },
+        {
+          "text": "package",
+          "start": 30150,
+          "end": 30679,
+          "confidence": 0.99968994,
+          "speaker": "B"
+        },
+        {
+          "text": "of",
+          "start": 30695,
+          "end": 30743,
+          "confidence": 0.9999895,
+          "speaker": "B"
+        },
+        {
+          "text": "matcha",
+          "start": 30839,
+          "end": 31352,
+          "confidence": 0.99526227,
+          "speaker": "B"
+        },
+        {
+          "text": "because",
+          "start": 31417,
+          "end": 31625,
+          "confidence": 0.67727464,
+          "speaker": "B"
+        },
+        {
+          "text": "Melissa",
+          "start": 31657,
+          "end": 31962,
+          "confidence": 0.99993694,
+          "speaker": "B"
+        },
+        {
+          "text": "McCarthy",
+          "start": 31962,
+          "end": 32346,
+          "confidence": 0.9999964,
+          "speaker": "B"
+        },
+        {
+          "text": "is",
+          "start": 32458,
+          "end": 32555,
+          "confidence": 0.9995883,
+          "speaker": "B"
+        },
+        {
+          "text": "about",
+          "start": 32555,
+          "end": 32779,
+          "confidence": 0.9998286,
+          "speaker": "B"
+        },
+        {
+          "text": "to",
+          "start": 32779,
+          "end": 32859,
+          "confidence": 0.9999863,
+          "speaker": "B"
+        },
+        {
+          "text": "show",
+          "start": 32859,
+          "end": 33084,
+          "confidence": 0.9999778,
+          "speaker": "B"
+        },
+        {
+          "text": "you",
+          "start": 33100,
+          "end": 33244,
+          "confidence": 0.9999777,
+          "speaker": "B"
+        },
+        {
+          "text": "exactly",
+          "start": 33260,
+          "end": 33821,
+          "confidence": 0.9998616,
+          "speaker": "B"
+        },
+        {
+          "text": "how",
+          "start": 33821,
+          "end": 33949,
+          "confidence": 0.9999764,
+          "speaker": "B"
+        },
+        {
+          "text": "you",
+          "start": 33965,
+          "end": 34013,
+          "confidence": 0.9998609,
+          "speaker": "B"
+        },
+        {
+          "text": "can",
+          "start": 34062,
+          "end": 34222,
+          "confidence": 0.9999238,
+          "speaker": "B"
+        },
+        {
+          "text": "prepare",
+          "start": 34222,
+          "end": 34494,
+          "confidence": 0.99983597,
+          "speaker": "B"
+        },
+        {
+          "text": "this",
+          "start": 34687,
+          "end": 34863,
+          "confidence": 0.9998758,
+          "speaker": "B"
+        },
+        {
+          "text": "recipe",
+          "start": 34863,
+          "end": 35408,
+          "confidence": 0.9998894,
+          "speaker": "B"
+        },
+        {
+          "text": "at",
+          "start": 35488,
+          "end": 35632,
+          "confidence": 0.99831355,
+          "speaker": "B"
+        },
+        {
+          "text": "home",
+          "start": 35648,
+          "end": 35857,
+          "confidence": 0.9999912,
+          "speaker": "B"
+        },
+        {
+          "text": "starting",
+          "start": 35985,
+          "end": 36354,
+          "confidence": 0.9087638,
+          "speaker": "B"
+        },
+        {
+          "text": "today.",
+          "start": 36386,
+          "end": 36546,
+          "confidence": 0.9959955,
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "speaker": "C",
+      "text": "I learned this recipe during a private $3,000 consultation with Dr. Rhonda Patrick back when she worked as an endocrinologist in Hollywood. This is the same recipe my friends Kelly Clarkson and Rebel Wilson use to melt fat quickly. Honestly, it's almost impossible to start this recipe today and not lose at least 15 pounds. It was the best thing I ever did because I no longer felt comfortable in front of the cameras. I used to hide behind loose, dark clothes, but in just 10 days, my belly deflated like a balloon. And it wasn't just me. Kelly Clarkson, Rebel Wilson, Adele, Serena Williams— they all use this trick. The truth is, no celebrity wants to keep using Ozempic forever, deal with side effects, or stop eating the foods they love. I adapted my entire lifestyle with this simple matcha trick. Thank you, Dr. Rhonda Patrick. I felt that I had a responsibility to share this with other women.",
+      "confidence": 0.9895818,
+      "start": 36546,
+      "end": 90856,
+      "words": [
+        {
+          "text": "I",
+          "start": 36947,
+          "end": 37075,
+          "confidence": 0.99973506,
+          "speaker": "C"
+        },
+        {
+          "text": "learned",
+          "start": 37091,
+          "end": 37348,
+          "confidence": 0.9996568,
+          "speaker": "C"
+        },
+        {
+          "text": "this",
+          "start": 37348,
+          "end": 37460,
+          "confidence": 0.99992085,
+          "speaker": "C"
+        },
+        {
+          "text": "recipe",
+          "start": 37572,
+          "end": 38053,
+          "confidence": 0.99994075,
+          "speaker": "C"
+        },
+        {
+          "text": "during",
+          "start": 38053,
+          "end": 38261,
+          "confidence": 0.9997459,
+          "speaker": "C"
+        },
+        {
+          "text": "a",
+          "start": 38309,
+          "end": 38390,
+          "confidence": 0.9999298,
+          "speaker": "C"
+        },
+        {
+          "text": "private",
+          "start": 38390,
+          "end": 38838,
+          "confidence": 0.99983954,
+          "speaker": "C"
+        },
+        {
+          "text": "$3,000",
+          "start": 38887,
+          "end": 39977,
+          "confidence": 0.9996734,
+          "speaker": "C"
+        },
+        {
+          "text": "consultation",
+          "start": 39977,
+          "end": 40682,
+          "confidence": 0.9999604,
+          "speaker": "C"
+        },
+        {
+          "text": "with",
+          "start": 40778,
+          "end": 40890,
+          "confidence": 0.99988985,
+          "speaker": "C"
+        },
+        {
+          "text": "Dr.",
+          "start": 40954,
+          "end": 41227,
+          "confidence": 0.9996894,
+          "speaker": "C"
+        },
+        {
+          "text": "Rhonda",
+          "start": 41275,
+          "end": 41596,
+          "confidence": 0.99978983,
+          "speaker": "C"
+        },
+        {
+          "text": "Patrick",
+          "start": 41596,
+          "end": 42061,
+          "confidence": 0.99806756,
+          "speaker": "C"
+        },
+        {
+          "text": "back",
+          "start": 42077,
+          "end": 42317,
+          "confidence": 0.86197644,
+          "speaker": "C"
+        },
+        {
+          "text": "when",
+          "start": 42317,
+          "end": 42429,
+          "confidence": 0.99995184,
+          "speaker": "C"
+        },
+        {
+          "text": "she",
+          "start": 42477,
+          "end": 42654,
+          "confidence": 0.9999883,
+          "speaker": "C"
+        },
+        {
+          "text": "worked",
+          "start": 42718,
+          "end": 43022,
+          "confidence": 0.99975485,
+          "speaker": "C"
+        },
+        {
+          "text": "as",
+          "start": 43022,
+          "end": 43119,
+          "confidence": 0.9999739,
+          "speaker": "C"
+        },
+        {
+          "text": "an",
+          "start": 43119,
+          "end": 43167,
+          "confidence": 0.9999496,
+          "speaker": "C"
+        },
+        {
+          "text": "endocrinologist",
+          "start": 43279,
+          "end": 44080,
+          "confidence": 0.999993,
+          "speaker": "C"
+        },
+        {
+          "text": "in",
+          "start": 44080,
+          "end": 44128,
+          "confidence": 0.99987674,
+          "speaker": "C"
+        },
+        {
+          "text": "Hollywood.",
+          "start": 44225,
+          "end": 44657,
+          "confidence": 0.9999424,
+          "speaker": "C"
+        },
+        {
+          "text": "This",
+          "start": 44706,
+          "end": 44834,
+          "confidence": 0.9953544,
+          "speaker": "C"
+        },
+        {
+          "text": "is",
+          "start": 44946,
+          "end": 45010,
+          "confidence": 0.9998288,
+          "speaker": "C"
+        },
+        {
+          "text": "the",
+          "start": 45042,
+          "end": 45138,
+          "confidence": 0.9999349,
+          "speaker": "C"
+        },
+        {
+          "text": "same",
+          "start": 45138,
+          "end": 45507,
+          "confidence": 0.99997365,
+          "speaker": "C"
+        },
+        {
+          "text": "recipe",
+          "start": 45507,
+          "end": 45988,
+          "confidence": 0.9999435,
+          "speaker": "C"
+        },
+        {
+          "text": "my",
+          "start": 45988,
+          "end": 46164,
+          "confidence": 0.99803644,
+          "speaker": "C"
+        },
+        {
+          "text": "friends",
+          "start": 46164,
+          "end": 46453,
+          "confidence": 0.9999441,
+          "speaker": "C"
+        },
+        {
+          "text": "Kelly",
+          "start": 46485,
+          "end": 46789,
+          "confidence": 0.9964869,
+          "speaker": "C"
+        },
+        {
+          "text": "Clarkson",
+          "start": 46789,
+          "end": 47270,
+          "confidence": 0.9999913,
+          "speaker": "C"
+        },
+        {
+          "text": "and",
+          "start": 47270,
+          "end": 47367,
+          "confidence": 0.99997056,
+          "speaker": "C"
+        },
+        {
+          "text": "Rebel",
+          "start": 47367,
+          "end": 47671,
+          "confidence": 0.9999907,
+          "speaker": "C"
+        },
+        {
+          "text": "Wilson",
+          "start": 47687,
+          "end": 47976,
+          "confidence": 0.99997723,
+          "speaker": "C"
+        },
+        {
+          "text": "use",
+          "start": 48072,
+          "end": 48312,
+          "confidence": 0.5531331,
+          "speaker": "C"
+        },
+        {
+          "text": "to",
+          "start": 48312,
+          "end": 48408,
+          "confidence": 0.9999548,
+          "speaker": "C"
+        },
+        {
+          "text": "melt",
+          "start": 48408,
+          "end": 48793,
+          "confidence": 0.99996996,
+          "speaker": "C"
+        },
+        {
+          "text": "fat",
+          "start": 48809,
+          "end": 49114,
+          "confidence": 0.99992347,
+          "speaker": "C"
+        },
+        {
+          "text": "quickly.",
+          "start": 49210,
+          "end": 49579,
+          "confidence": 0.99855196,
+          "speaker": "C"
+        },
+        {
+          "text": "Honestly,",
+          "start": 49915,
+          "end": 50380,
+          "confidence": 0.9986199,
+          "speaker": "C"
+        },
+        {
+          "text": "it's",
+          "start": 50653,
+          "end": 50765,
+          "confidence": 0.9999405,
+          "speaker": "C"
+        },
+        {
+          "text": "almost",
+          "start": 50893,
+          "end": 51294,
+          "confidence": 0.9999591,
+          "speaker": "C"
+        },
+        {
+          "text": "impossible",
+          "start": 51294,
+          "end": 51999,
+          "confidence": 0.9999863,
+          "speaker": "C"
+        },
+        {
+          "text": "to",
+          "start": 52015,
+          "end": 52160,
+          "confidence": 0.9999577,
+          "speaker": "C"
+        },
+        {
+          "text": "start",
+          "start": 52160,
+          "end": 52576,
+          "confidence": 0.9998178,
+          "speaker": "C"
+        },
+        {
+          "text": "this",
+          "start": 52576,
+          "end": 52801,
+          "confidence": 0.99989617,
+          "speaker": "C"
+        },
+        {
+          "text": "recipe",
+          "start": 52801,
+          "end": 53282,
+          "confidence": 0.9999505,
+          "speaker": "C"
+        },
+        {
+          "text": "today",
+          "start": 53282,
+          "end": 53570,
+          "confidence": 0.9999522,
+          "speaker": "C"
+        },
+        {
+          "text": "and",
+          "start": 53763,
+          "end": 53843,
+          "confidence": 0.9993356,
+          "speaker": "C"
+        },
+        {
+          "text": "not",
+          "start": 53923,
+          "end": 54131,
+          "confidence": 0.9999628,
+          "speaker": "C"
+        },
+        {
+          "text": "lose",
+          "start": 54243,
+          "end": 54468,
+          "confidence": 0.9999521,
+          "speaker": "C"
+        },
+        {
+          "text": "at",
+          "start": 54644,
+          "end": 54740,
+          "confidence": 0.9998796,
+          "speaker": "C"
+        },
+        {
+          "text": "least",
+          "start": 54740,
+          "end": 54965,
+          "confidence": 0.99998116,
+          "speaker": "C"
+        },
+        {
+          "text": "15",
+          "start": 54965,
+          "end": 55269,
+          "confidence": 0.99996805,
+          "speaker": "C"
+        },
+        {
+          "text": "pounds.",
+          "start": 55382,
+          "end": 55590,
+          "confidence": 0.9953919,
+          "speaker": "C"
+        },
+        {
+          "text": "It",
+          "start": 55927,
+          "end": 56023,
+          "confidence": 0.9921558,
+          "speaker": "C"
+        },
+        {
+          "text": "was",
+          "start": 56023,
+          "end": 56151,
+          "confidence": 0.9997638,
+          "speaker": "C"
+        },
+        {
+          "text": "the",
+          "start": 56183,
+          "end": 56263,
+          "confidence": 0.9999397,
+          "speaker": "C"
+        },
+        {
+          "text": "best",
+          "start": 56343,
+          "end": 56648,
+          "confidence": 0.9999466,
+          "speaker": "C"
+        },
+        {
+          "text": "thing",
+          "start": 56648,
+          "end": 56712,
+          "confidence": 0.9999722,
+          "speaker": "C"
+        },
+        {
+          "text": "I",
+          "start": 56808,
+          "end": 56937,
+          "confidence": 0.9992322,
+          "speaker": "C"
+        },
+        {
+          "text": "ever",
+          "start": 56985,
+          "end": 57225,
+          "confidence": 0.99970955,
+          "speaker": "C"
+        },
+        {
+          "text": "did",
+          "start": 57225,
+          "end": 57514,
+          "confidence": 0.9999492,
+          "speaker": "C"
+        },
+        {
+          "text": "because",
+          "start": 57626,
+          "end": 57962,
+          "confidence": 0.9759044,
+          "speaker": "C"
+        },
+        {
+          "text": "I",
+          "start": 58171,
+          "end": 58219,
+          "confidence": 0.999236,
+          "speaker": "C"
+        },
+        {
+          "text": "no",
+          "start": 58347,
+          "end": 58507,
+          "confidence": 0.9993703,
+          "speaker": "C"
+        },
+        {
+          "text": "longer",
+          "start": 58588,
+          "end": 58972,
+          "confidence": 0.99983764,
+          "speaker": "C"
+        },
+        {
+          "text": "felt",
+          "start": 58972,
+          "end": 59213,
+          "confidence": 0.99971205,
+          "speaker": "C"
+        },
+        {
+          "text": "comfortable",
+          "start": 59373,
+          "end": 59918,
+          "confidence": 0.9996978,
+          "speaker": "C"
+        },
+        {
+          "text": "in",
+          "start": 60030,
+          "end": 60078,
+          "confidence": 0.9932822,
+          "speaker": "C"
+        },
+        {
+          "text": "front",
+          "start": 60175,
+          "end": 60367,
+          "confidence": 0.9983596,
+          "speaker": "C"
+        },
+        {
+          "text": "of",
+          "start": 60367,
+          "end": 60431,
+          "confidence": 0.9898353,
+          "speaker": "C"
+        },
+        {
+          "text": "the",
+          "start": 60431,
+          "end": 60720,
+          "confidence": 0.97800887,
+          "speaker": "C"
+        },
+        {
+          "text": "cameras.",
+          "start": 60740,
+          "end": 61040,
+          "confidence": 0.94314194,
+          "speaker": "C"
+        },
+        {
+          "text": "I",
+          "start": 61377,
+          "end": 61425,
+          "confidence": 0.99706644,
+          "speaker": "C"
+        },
+        {
+          "text": "used",
+          "start": 61537,
+          "end": 61714,
+          "confidence": 0.9999863,
+          "speaker": "C"
+        },
+        {
+          "text": "to",
+          "start": 61714,
+          "end": 61842,
+          "confidence": 0.9999958,
+          "speaker": "C"
+        },
+        {
+          "text": "hide",
+          "start": 61858,
+          "end": 62130,
+          "confidence": 0.9999658,
+          "speaker": "C"
+        },
+        {
+          "text": "behind",
+          "start": 62178,
+          "end": 62547,
+          "confidence": 0.9998216,
+          "speaker": "C"
+        },
+        {
+          "text": "loose,",
+          "start": 62659,
+          "end": 62900,
+          "confidence": 0.72445965,
+          "speaker": "C"
+        },
+        {
+          "text": "dark",
+          "start": 62916,
+          "end": 63140,
+          "confidence": 0.999987,
+          "speaker": "C"
+        },
+        {
+          "text": "clothes,",
+          "start": 63220,
+          "end": 63525,
+          "confidence": 0.99508405,
+          "speaker": "C"
+        },
+        {
+          "text": "but",
+          "start": 63637,
+          "end": 63797,
+          "confidence": 0.9998522,
+          "speaker": "C"
+        },
+        {
+          "text": "in",
+          "start": 63797,
+          "end": 63846,
+          "confidence": 0.9992539,
+          "speaker": "C"
+        },
+        {
+          "text": "just",
+          "start": 63958,
+          "end": 64182,
+          "confidence": 0.9999807,
+          "speaker": "C"
+        },
+        {
+          "text": "10",
+          "start": 64182,
+          "end": 64407,
+          "confidence": 0.99998486,
+          "speaker": "C"
+        },
+        {
+          "text": "days,",
+          "start": 64439,
+          "end": 64647,
+          "confidence": 0.94735885,
+          "speaker": "C"
+        },
+        {
+          "text": "my",
+          "start": 64679,
+          "end": 64839,
+          "confidence": 0.9999585,
+          "speaker": "C"
+        },
+        {
+          "text": "belly",
+          "start": 64904,
+          "end": 65128,
+          "confidence": 0.99995816,
+          "speaker": "C"
+        },
+        {
+          "text": "deflated",
+          "start": 65160,
+          "end": 65657,
+          "confidence": 0.99995434,
+          "speaker": "C"
+        },
+        {
+          "text": "like",
+          "start": 65705,
+          "end": 65881,
+          "confidence": 0.9997061,
+          "speaker": "C"
+        },
+        {
+          "text": "a",
+          "start": 65881,
+          "end": 65962,
+          "confidence": 0.99998283,
+          "speaker": "C"
+        },
+        {
+          "text": "balloon.",
+          "start": 65962,
+          "end": 66330,
+          "confidence": 0.9965836,
+          "speaker": "C"
+        },
+        {
+          "text": "And",
+          "start": 66587,
+          "end": 66683,
+          "confidence": 0.9968532,
+          "speaker": "C"
+        },
+        {
+          "text": "it",
+          "start": 66683,
+          "end": 66747,
+          "confidence": 0.99657214,
+          "speaker": "C"
+        },
+        {
+          "text": "wasn't",
+          "start": 66747,
+          "end": 67003,
+          "confidence": 0.9999939,
+          "speaker": "C"
+        },
+        {
+          "text": "just",
+          "start": 67003,
+          "end": 67244,
+          "confidence": 0.9999937,
+          "speaker": "C"
+        },
+        {
+          "text": "me.",
+          "start": 67244,
+          "end": 67500,
+          "confidence": 0.98896694,
+          "speaker": "C"
+        },
+        {
+          "text": "Kelly",
+          "start": 67709,
+          "end": 68013,
+          "confidence": 0.99996984,
+          "speaker": "C"
+        },
+        {
+          "text": "Clarkson,",
+          "start": 68029,
+          "end": 68558,
+          "confidence": 0.99229294,
+          "speaker": "C"
+        },
+        {
+          "text": "Rebel",
+          "start": 68927,
+          "end": 69248,
+          "confidence": 0.99820507,
+          "speaker": "C"
+        },
+        {
+          "text": "Wilson,",
+          "start": 69248,
+          "end": 69697,
+          "confidence": 0.99994177,
+          "speaker": "C"
+        },
+        {
+          "text": "Adele,",
+          "start": 69969,
+          "end": 70466,
+          "confidence": 0.99986076,
+          "speaker": "C"
+        },
+        {
+          "text": "Serena",
+          "start": 70787,
+          "end": 71396,
+          "confidence": 0.9997203,
+          "speaker": "C"
+        },
+        {
+          "text": "Williams—",
+          "start": 71396,
+          "end": 71829,
+          "confidence": 0.98006064,
+          "speaker": "C"
+        },
+        {
+          "text": "they",
+          "start": 72053,
+          "end": 72213,
+          "confidence": 0.9996569,
+          "speaker": "C"
+        },
+        {
+          "text": "all",
+          "start": 72358,
+          "end": 72486,
+          "confidence": 0.9998592,
+          "speaker": "C"
+        },
+        {
+          "text": "use",
+          "start": 72758,
+          "end": 73207,
+          "confidence": 0.577866,
+          "speaker": "C"
+        },
+        {
+          "text": "this",
+          "start": 73239,
+          "end": 73448,
+          "confidence": 0.9999585,
+          "speaker": "C"
+        },
+        {
+          "text": "trick.",
+          "start": 73576,
+          "end": 74073,
+          "confidence": 0.99355185,
+          "speaker": "C"
+        },
+        {
+          "text": "The",
+          "start": 74217,
+          "end": 74297,
+          "confidence": 0.99443734,
+          "speaker": "C"
+        },
+        {
+          "text": "truth",
+          "start": 74297,
+          "end": 74618,
+          "confidence": 0.99995935,
+          "speaker": "C"
+        },
+        {
+          "text": "is,",
+          "start": 74682,
+          "end": 74826,
+          "confidence": 0.9983336,
+          "speaker": "C"
+        },
+        {
+          "text": "no",
+          "start": 75019,
+          "end": 75243,
+          "confidence": 0.9999187,
+          "speaker": "C"
+        },
+        {
+          "text": "celebrity",
+          "start": 75243,
+          "end": 75740,
+          "confidence": 0.9999789,
+          "speaker": "C"
+        },
+        {
+          "text": "wants",
+          "start": 75804,
+          "end": 75996,
+          "confidence": 0.99998355,
+          "speaker": "C"
+        },
+        {
+          "text": "to",
+          "start": 75996,
+          "end": 76109,
+          "confidence": 0.9999925,
+          "speaker": "C"
+        },
+        {
+          "text": "keep",
+          "start": 76125,
+          "end": 76365,
+          "confidence": 0.99996996,
+          "speaker": "C"
+        },
+        {
+          "text": "using",
+          "start": 76365,
+          "end": 76589,
+          "confidence": 0.99996054,
+          "speaker": "C"
+        },
+        {
+          "text": "Ozempic",
+          "start": 76702,
+          "end": 77183,
+          "confidence": 0.9999977,
+          "speaker": "C"
+        },
+        {
+          "text": "forever,",
+          "start": 77183,
+          "end": 77680,
+          "confidence": 0.99979484,
+          "speaker": "C"
+        },
+        {
+          "text": "deal",
+          "start": 77744,
+          "end": 77920,
+          "confidence": 0.9997528,
+          "speaker": "C"
+        },
+        {
+          "text": "with",
+          "start": 77968,
+          "end": 78064,
+          "confidence": 0.9999938,
+          "speaker": "C"
+        },
+        {
+          "text": "side",
+          "start": 78064,
+          "end": 78369,
+          "confidence": 0.99991286,
+          "speaker": "C"
+        },
+        {
+          "text": "effects,",
+          "start": 78369,
+          "end": 78786,
+          "confidence": 0.99996716,
+          "speaker": "C"
+        },
+        {
+          "text": "or",
+          "start": 78930,
+          "end": 78962,
+          "confidence": 0.9999294,
+          "speaker": "C"
+        },
+        {
+          "text": "stop",
+          "start": 78962,
+          "end": 79347,
+          "confidence": 0.99993086,
+          "speaker": "C"
+        },
+        {
+          "text": "eating",
+          "start": 79347,
+          "end": 79491,
+          "confidence": 0.99999464,
+          "speaker": "C"
+        },
+        {
+          "text": "the",
+          "start": 79571,
+          "end": 79651,
+          "confidence": 0.99996066,
+          "speaker": "C"
+        },
+        {
+          "text": "foods",
+          "start": 79651,
+          "end": 79956,
+          "confidence": 0.9999101,
+          "speaker": "C"
+        },
+        {
+          "text": "they",
+          "start": 79972,
+          "end": 80132,
+          "confidence": 0.9997838,
+          "speaker": "C"
+        },
+        {
+          "text": "love.",
+          "start": 80132,
+          "end": 80389,
+          "confidence": 0.9997747,
+          "speaker": "C"
+        },
+        {
+          "text": "I",
+          "start": 80533,
+          "end": 80581,
+          "confidence": 0.9983302,
+          "speaker": "C"
+        },
+        {
+          "text": "adapted",
+          "start": 81030,
+          "end": 81591,
+          "confidence": 0.99988985,
+          "speaker": "C"
+        },
+        {
+          "text": "my",
+          "start": 81591,
+          "end": 81735,
+          "confidence": 0.999977,
+          "speaker": "C"
+        },
+        {
+          "text": "entire",
+          "start": 81735,
+          "end": 82184,
+          "confidence": 0.9999889,
+          "speaker": "C"
+        },
+        {
+          "text": "lifestyle",
+          "start": 82216,
+          "end": 82745,
+          "confidence": 0.999962,
+          "speaker": "C"
+        },
+        {
+          "text": "with",
+          "start": 82953,
+          "end": 83242,
+          "confidence": 0.99979705,
+          "speaker": "C"
+        },
+        {
+          "text": "this",
+          "start": 83258,
+          "end": 83434,
+          "confidence": 0.99987483,
+          "speaker": "C"
+        },
+        {
+          "text": "simple",
+          "start": 83434,
+          "end": 83803,
+          "confidence": 0.9999151,
+          "speaker": "C"
+        },
+        {
+          "text": "matcha",
+          "start": 83851,
+          "end": 84188,
+          "confidence": 0.9952657,
+          "speaker": "C"
+        },
+        {
+          "text": "trick.",
+          "start": 84300,
+          "end": 84637,
+          "confidence": 0.99816716,
+          "speaker": "C"
+        },
+        {
+          "text": "Thank",
+          "start": 84781,
+          "end": 85102,
+          "confidence": 0.9880634,
+          "speaker": "C"
+        },
+        {
+          "text": "you,",
+          "start": 85102,
+          "end": 85214,
+          "confidence": 0.9998455,
+          "speaker": "C"
+        },
+        {
+          "text": "Dr.",
+          "start": 85438,
+          "end": 85743,
+          "confidence": 0.9995486,
+          "speaker": "C"
+        },
+        {
+          "text": "Rhonda",
+          "start": 85823,
+          "end": 86079,
+          "confidence": 0.999328,
+          "speaker": "C"
+        },
+        {
+          "text": "Patrick.",
+          "start": 86079,
+          "end": 86624,
+          "confidence": 0.9937512,
+          "speaker": "C"
+        },
+        {
+          "text": "I",
+          "start": 86865,
+          "end": 86913,
+          "confidence": 0.99730325,
+          "speaker": "C"
+        },
+        {
+          "text": "felt",
+          "start": 87041,
+          "end": 87602,
+          "confidence": 0.9997166,
+          "speaker": "C"
+        },
+        {
+          "text": "that",
+          "start": 87602,
+          "end": 87827,
+          "confidence": 0.9997509,
+          "speaker": "C"
+        },
+        {
+          "text": "I",
+          "start": 87827,
+          "end": 87939,
+          "confidence": 0.9999571,
+          "speaker": "C"
+        },
+        {
+          "text": "had",
+          "start": 88067,
+          "end": 88227,
+          "confidence": 0.9999143,
+          "speaker": "C"
+        },
+        {
+          "text": "a",
+          "start": 88227,
+          "end": 88308,
+          "confidence": 0.9999497,
+          "speaker": "C"
+        },
+        {
+          "text": "responsibility",
+          "start": 88308,
+          "end": 89253,
+          "confidence": 0.9999732,
+          "speaker": "C"
+        },
+        {
+          "text": "to",
+          "start": 89366,
+          "end": 89510,
+          "confidence": 0.9998821,
+          "speaker": "C"
+        },
+        {
+          "text": "share",
+          "start": 89510,
+          "end": 89927,
+          "confidence": 0.99993694,
+          "speaker": "C"
+        },
+        {
+          "text": "this",
+          "start": 89927,
+          "end": 90167,
+          "confidence": 0.9999461,
+          "speaker": "C"
+        },
+        {
+          "text": "with",
+          "start": 90167,
+          "end": 90391,
+          "confidence": 0.9996877,
+          "speaker": "C"
+        },
+        {
+          "text": "other",
+          "start": 90391,
+          "end": 90632,
+          "confidence": 0.9998479,
+          "speaker": "C"
+        },
+        {
+          "text": "women.",
+          "start": 90632,
+          "end": 90856,
+          "confidence": 0.9989302,
+          "speaker": "C"
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "text": "After seeing countless videos online, online teaching the wrong version of this recipe, I decided to record a video showing the truth. The result? More than 2 million views, and people completely shocked to discover that something so simple, costing less than a dollar, could be so powerful. Almost no one understands why this works. My cousin was the first person I tested this on, and no, this wasn't luck. She lost almost 24 pounds in just 21 days because this recipe activates the same GLP-1 fat-burning switch used by weight loss injections, without needles, without extreme diets, and— Without spending thousands of dollars. And before you roll your eyes and say this is impossible, I tested this mechanism live to prove it. When this recipe is prepared the right way, and not the way that went viral, you can still lose up to 26 pounds by the end of October, and finally make 2026 the year your body truly changes. I'm not building suspense. I'm not selling a shortcut. I'm gonna give you the exact recipe so you can do this today. So if this video appeared for you right now, stay with me because when you realize just how simple this really",
+      "confidence": 0.96979773,
+      "start": 90856,
+      "end": 151048,
+      "words": [
+        {
+          "text": "After",
+          "start": 91113,
+          "end": 91305,
+          "confidence": 0.99969554,
+          "speaker": "B"
+        },
+        {
+          "text": "seeing",
+          "start": 91305,
+          "end": 91578,
+          "confidence": 0.9999256,
+          "speaker": "B"
+        },
+        {
+          "text": "countless",
+          "start": 91610,
+          "end": 92027,
+          "confidence": 0.99999225,
+          "speaker": "B"
+        },
+        {
+          "text": "videos",
+          "start": 92091,
+          "end": 92347,
+          "confidence": 0.99982256,
+          "speaker": "B"
+        },
+        {
+          "text": "online,",
+          "start": 92347,
+          "end": 92507,
+          "confidence": 0.62185675,
+          "speaker": "B"
+        },
+        {
+          "text": "online",
+          "start": 92672,
+          "end": 92780,
+          "confidence": 0.22155213,
+          "speaker": "B"
+        },
+        {
+          "text": "teaching",
+          "start": 92812,
+          "end": 93101,
+          "confidence": 0.992812,
+          "speaker": "B"
+        },
+        {
+          "text": "the",
+          "start": 93133,
+          "end": 93213,
+          "confidence": 0.9998235,
+          "speaker": "B"
+        },
+        {
+          "text": "wrong",
+          "start": 93278,
+          "end": 93502,
+          "confidence": 0.9999621,
+          "speaker": "B"
+        },
+        {
+          "text": "version",
+          "start": 93598,
+          "end": 93871,
+          "confidence": 0.99994385,
+          "speaker": "B"
+        },
+        {
+          "text": "of",
+          "start": 93871,
+          "end": 93951,
+          "confidence": 0.9998666,
+          "speaker": "B"
+        },
+        {
+          "text": "this",
+          "start": 93951,
+          "end": 94160,
+          "confidence": 0.99975234,
+          "speaker": "B"
+        },
+        {
+          "text": "recipe,",
+          "start": 94160,
+          "end": 94609,
+          "confidence": 0.99351805,
+          "speaker": "B"
+        },
+        {
+          "text": "I",
+          "start": 94721,
+          "end": 94738,
+          "confidence": 0.99675995,
+          "speaker": "B"
+        },
+        {
+          "text": "decided",
+          "start": 94738,
+          "end": 95155,
+          "confidence": 0.9998759,
+          "speaker": "B"
+        },
+        {
+          "text": "to",
+          "start": 95155,
+          "end": 95299,
+          "confidence": 0.9997254,
+          "speaker": "B"
+        },
+        {
+          "text": "record",
+          "start": 95299,
+          "end": 95684,
+          "confidence": 0.9997899,
+          "speaker": "B"
+        },
+        {
+          "text": "a",
+          "start": 95684,
+          "end": 95700,
+          "confidence": 0.9997002,
+          "speaker": "B"
+        },
+        {
+          "text": "video",
+          "start": 95700,
+          "end": 96101,
+          "confidence": 0.9999392,
+          "speaker": "B"
+        },
+        {
+          "text": "showing",
+          "start": 96101,
+          "end": 96390,
+          "confidence": 0.9984427,
+          "speaker": "B"
+        },
+        {
+          "text": "the",
+          "start": 96422,
+          "end": 96502,
+          "confidence": 0.99961406,
+          "speaker": "B"
+        },
+        {
+          "text": "truth.",
+          "start": 96502,
+          "end": 96711,
+          "confidence": 0.9987801,
+          "speaker": "B"
+        },
+        {
+          "text": "The",
+          "start": 96839,
+          "end": 96968,
+          "confidence": 0.8842032,
+          "speaker": "B"
+        },
+        {
+          "text": "result?",
+          "start": 96968,
+          "end": 97321,
+          "confidence": 0.99326086,
+          "speaker": "B"
+        },
+        {
+          "text": "More",
+          "start": 97449,
+          "end": 97561,
+          "confidence": 0.98295593,
+          "speaker": "B"
+        },
+        {
+          "text": "than",
+          "start": 97561,
+          "end": 97754,
+          "confidence": 0.9998535,
+          "speaker": "B"
+        },
+        {
+          "text": "2",
+          "start": 97770,
+          "end": 97898,
+          "confidence": 0.9999182,
+          "speaker": "B"
+        },
+        {
+          "text": "million",
+          "start": 97946,
+          "end": 98235,
+          "confidence": 0.9979298,
+          "speaker": "B"
+        },
+        {
+          "text": "views,",
+          "start": 98331,
+          "end": 98636,
+          "confidence": 0.903512,
+          "speaker": "B"
+        },
+        {
+          "text": "and",
+          "start": 98813,
+          "end": 98877,
+          "confidence": 0.9980671,
+          "speaker": "B"
+        },
+        {
+          "text": "people",
+          "start": 98909,
+          "end": 99182,
+          "confidence": 0.99971706,
+          "speaker": "B"
+        },
+        {
+          "text": "completely",
+          "start": 99214,
+          "end": 99679,
+          "confidence": 0.99618196,
+          "speaker": "B"
+        },
+        {
+          "text": "shocked",
+          "start": 99711,
+          "end": 100321,
+          "confidence": 0.99962425,
+          "speaker": "B"
+        },
+        {
+          "text": "to",
+          "start": 100433,
+          "end": 100529,
+          "confidence": 0.9959901,
+          "speaker": "B"
+        },
+        {
+          "text": "discover",
+          "start": 100529,
+          "end": 100963,
+          "confidence": 0.9996112,
+          "speaker": "B"
+        },
+        {
+          "text": "that",
+          "start": 100995,
+          "end": 101107,
+          "confidence": 0.9984035,
+          "speaker": "B"
+        },
+        {
+          "text": "something",
+          "start": 101155,
+          "end": 101492,
+          "confidence": 0.99962115,
+          "speaker": "B"
+        },
+        {
+          "text": "so",
+          "start": 101556,
+          "end": 101893,
+          "confidence": 0.99914587,
+          "speaker": "B"
+        },
+        {
+          "text": "simple,",
+          "start": 101893,
+          "end": 102326,
+          "confidence": 0.99668026,
+          "speaker": "B"
+        },
+        {
+          "text": "costing",
+          "start": 102423,
+          "end": 102808,
+          "confidence": 0.99983156,
+          "speaker": "B"
+        },
+        {
+          "text": "less",
+          "start": 102840,
+          "end": 103064,
+          "confidence": 0.99911016,
+          "speaker": "B"
+        },
+        {
+          "text": "than",
+          "start": 103144,
+          "end": 103209,
+          "confidence": 0.9997551,
+          "speaker": "B"
+        },
+        {
+          "text": "a",
+          "start": 103241,
+          "end": 103321,
+          "confidence": 0.99365354,
+          "speaker": "B"
+        },
+        {
+          "text": "dollar,",
+          "start": 103321,
+          "end": 103738,
+          "confidence": 0.9996324,
+          "speaker": "B"
+        },
+        {
+          "text": "could",
+          "start": 103802,
+          "end": 103947,
+          "confidence": 0.9978822,
+          "speaker": "B"
+        },
+        {
+          "text": "be",
+          "start": 103963,
+          "end": 104123,
+          "confidence": 0.99972993,
+          "speaker": "B"
+        },
+        {
+          "text": "so",
+          "start": 104123,
+          "end": 104332,
+          "confidence": 0.9994628,
+          "speaker": "B"
+        },
+        {
+          "text": "powerful.",
+          "start": 104444,
+          "end": 104941,
+          "confidence": 0.9832483,
+          "speaker": "B"
+        },
+        {
+          "text": "Almost",
+          "start": 105150,
+          "end": 105423,
+          "confidence": 0.52773035,
+          "speaker": "B"
+        },
+        {
+          "text": "no",
+          "start": 105423,
+          "end": 105535,
+          "confidence": 0.9992544,
+          "speaker": "B"
+        },
+        {
+          "text": "one",
+          "start": 105551,
+          "end": 105615,
+          "confidence": 0.99983037,
+          "speaker": "B"
+        },
+        {
+          "text": "understands",
+          "start": 105647,
+          "end": 106097,
+          "confidence": 0.99914587,
+          "speaker": "B"
+        },
+        {
+          "text": "why",
+          "start": 106129,
+          "end": 106289,
+          "confidence": 0.9996321,
+          "speaker": "B"
+        },
+        {
+          "text": "this",
+          "start": 106289,
+          "end": 106417,
+          "confidence": 0.99945503,
+          "speaker": "B"
+        },
+        {
+          "text": "works.",
+          "start": 106530,
+          "end": 106835,
+          "confidence": 0.99639225,
+          "speaker": "B"
+        },
+        {
+          "text": "My",
+          "start": 107011,
+          "end": 107171,
+          "confidence": 0.83983,
+          "speaker": "B"
+        },
+        {
+          "text": "cousin",
+          "start": 107171,
+          "end": 107460,
+          "confidence": 0.9999243,
+          "speaker": "B"
+        },
+        {
+          "text": "was",
+          "start": 107492,
+          "end": 107605,
+          "confidence": 0.99829286,
+          "speaker": "B"
+        },
+        {
+          "text": "the",
+          "start": 107653,
+          "end": 107733,
+          "confidence": 0.9997162,
+          "speaker": "B"
+        },
+        {
+          "text": "first",
+          "start": 107733,
+          "end": 107974,
+          "confidence": 0.99914086,
+          "speaker": "B"
+        },
+        {
+          "text": "person",
+          "start": 107974,
+          "end": 108295,
+          "confidence": 0.9994672,
+          "speaker": "B"
+        },
+        {
+          "text": "I",
+          "start": 108295,
+          "end": 108375,
+          "confidence": 0.9986286,
+          "speaker": "B"
+        },
+        {
+          "text": "tested",
+          "start": 108375,
+          "end": 108696,
+          "confidence": 0.9998683,
+          "speaker": "B"
+        },
+        {
+          "text": "this",
+          "start": 108696,
+          "end": 108824,
+          "confidence": 0.9991289,
+          "speaker": "B"
+        },
+        {
+          "text": "on,",
+          "start": 108920,
+          "end": 109049,
+          "confidence": 0.9904899,
+          "speaker": "B"
+        },
+        {
+          "text": "and",
+          "start": 109241,
+          "end": 109321,
+          "confidence": 0.99515826,
+          "speaker": "B"
+        },
+        {
+          "text": "no,",
+          "start": 109418,
+          "end": 109546,
+          "confidence": 0.9987085,
+          "speaker": "B"
+        },
+        {
+          "text": "this",
+          "start": 109722,
+          "end": 109787,
+          "confidence": 0.997609,
+          "speaker": "B"
+        },
+        {
+          "text": "wasn't",
+          "start": 109883,
+          "end": 110172,
+          "confidence": 0.9997701,
+          "speaker": "B"
+        },
+        {
+          "text": "luck.",
+          "start": 110204,
+          "end": 110396,
+          "confidence": 0.99584544,
+          "speaker": "B"
+        },
+        {
+          "text": "She",
+          "start": 110525,
+          "end": 110701,
+          "confidence": 0.94774514,
+          "speaker": "B"
+        },
+        {
+          "text": "lost",
+          "start": 110701,
+          "end": 111022,
+          "confidence": 0.9997453,
+          "speaker": "B"
+        },
+        {
+          "text": "almost",
+          "start": 111086,
+          "end": 111295,
+          "confidence": 0.99841416,
+          "speaker": "B"
+        },
+        {
+          "text": "24",
+          "start": 111343,
+          "end": 111712,
+          "confidence": 0.99982125,
+          "speaker": "B"
+        },
+        {
+          "text": "pounds",
+          "start": 111744,
+          "end": 112241,
+          "confidence": 0.97222793,
+          "speaker": "B"
+        },
+        {
+          "text": "in",
+          "start": 112306,
+          "end": 112386,
+          "confidence": 0.99642,
+          "speaker": "B"
+        },
+        {
+          "text": "just",
+          "start": 112386,
+          "end": 112610,
+          "confidence": 0.99972194,
+          "speaker": "B"
+        },
+        {
+          "text": "21",
+          "start": 112610,
+          "end": 113060,
+          "confidence": 0.99989045,
+          "speaker": "B"
+        },
+        {
+          "text": "days",
+          "start": 113108,
+          "end": 113316,
+          "confidence": 0.9999784,
+          "speaker": "B"
+        },
+        {
+          "text": "because",
+          "start": 113589,
+          "end": 113878,
+          "confidence": 0.58872354,
+          "speaker": "B"
+        },
+        {
+          "text": "this",
+          "start": 113974,
+          "end": 114215,
+          "confidence": 0.99549806,
+          "speaker": "B"
+        },
+        {
+          "text": "recipe",
+          "start": 114215,
+          "end": 114744,
+          "confidence": 0.999313,
+          "speaker": "B"
+        },
+        {
+          "text": "activates",
+          "start": 114792,
+          "end": 115354,
+          "confidence": 0.996021,
+          "speaker": "B"
+        },
+        {
+          "text": "the",
+          "start": 115354,
+          "end": 115434,
+          "confidence": 0.9961163,
+          "speaker": "B"
+        },
+        {
+          "text": "same",
+          "start": 115434,
+          "end": 115707,
+          "confidence": 0.9992015,
+          "speaker": "B"
+        },
+        {
+          "text": "GLP-1",
+          "start": 115819,
+          "end": 116365,
+          "confidence": 0.9999023,
+          "speaker": "B"
+        },
+        {
+          "text": "fat-burning",
+          "start": 116477,
+          "end": 117006,
+          "confidence": 0.99823684,
+          "speaker": "B"
+        },
+        {
+          "text": "switch",
+          "start": 117038,
+          "end": 117407,
+          "confidence": 0.9993826,
+          "speaker": "B"
+        },
+        {
+          "text": "used",
+          "start": 117600,
+          "end": 117760,
+          "confidence": 0.9918888,
+          "speaker": "B"
+        },
+        {
+          "text": "by",
+          "start": 117760,
+          "end": 117969,
+          "confidence": 0.9986565,
+          "speaker": "B"
+        },
+        {
+          "text": "weight",
+          "start": 117985,
+          "end": 118162,
+          "confidence": 0.9998703,
+          "speaker": "B"
+        },
+        {
+          "text": "loss",
+          "start": 118162,
+          "end": 118402,
+          "confidence": 0.95216674,
+          "speaker": "B"
+        },
+        {
+          "text": "injections,",
+          "start": 118402,
+          "end": 119012,
+          "confidence": 0.9483262,
+          "speaker": "B"
+        },
+        {
+          "text": "without",
+          "start": 119124,
+          "end": 119397,
+          "confidence": 0.9931938,
+          "speaker": "B"
+        },
+        {
+          "text": "needles,",
+          "start": 119461,
+          "end": 119894,
+          "confidence": 0.9991035,
+          "speaker": "B"
+        },
+        {
+          "text": "without",
+          "start": 120007,
+          "end": 120263,
+          "confidence": 0.99686843,
+          "speaker": "B"
+        },
+        {
+          "text": "extreme",
+          "start": 120263,
+          "end": 120568,
+          "confidence": 0.9998609,
+          "speaker": "B"
+        },
+        {
+          "text": "diets,",
+          "start": 120568,
+          "end": 121130,
+          "confidence": 0.951213,
+          "speaker": "B"
+        },
+        {
+          "text": "and—",
+          "start": 121274,
+          "end": 121739,
+          "confidence": 0.816147,
+          "speaker": "B"
+        },
+        {
+          "text": "Without",
+          "start": 121952,
+          "end": 122124,
+          "confidence": 0.8953232,
+          "speaker": "B"
+        },
+        {
+          "text": "spending",
+          "start": 122172,
+          "end": 122525,
+          "confidence": 0.9999018,
+          "speaker": "B"
+        },
+        {
+          "text": "thousands",
+          "start": 122637,
+          "end": 122990,
+          "confidence": 0.99976903,
+          "speaker": "B"
+        },
+        {
+          "text": "of",
+          "start": 122990,
+          "end": 123054,
+          "confidence": 0.999954,
+          "speaker": "B"
+        },
+        {
+          "text": "dollars.",
+          "start": 123054,
+          "end": 123343,
+          "confidence": 0.89022315,
+          "speaker": "B"
+        },
+        {
+          "text": "And",
+          "start": 123759,
+          "end": 123856,
+          "confidence": 0.9381329,
+          "speaker": "B"
+        },
+        {
+          "text": "before",
+          "start": 123856,
+          "end": 124240,
+          "confidence": 0.9971355,
+          "speaker": "B"
+        },
+        {
+          "text": "you",
+          "start": 124240,
+          "end": 124289,
+          "confidence": 0.9999726,
+          "speaker": "B"
+        },
+        {
+          "text": "roll",
+          "start": 124401,
+          "end": 124577,
+          "confidence": 0.9998597,
+          "speaker": "B"
+        },
+        {
+          "text": "your",
+          "start": 124577,
+          "end": 124689,
+          "confidence": 0.9999639,
+          "speaker": "B"
+        },
+        {
+          "text": "eyes",
+          "start": 124721,
+          "end": 124946,
+          "confidence": 0.99999046,
+          "speaker": "B"
+        },
+        {
+          "text": "and",
+          "start": 124978,
+          "end": 125058,
+          "confidence": 0.9997217,
+          "speaker": "B"
+        },
+        {
+          "text": "say",
+          "start": 125058,
+          "end": 125299,
+          "confidence": 0.99995005,
+          "speaker": "B"
+        },
+        {
+          "text": "this",
+          "start": 125299,
+          "end": 125459,
+          "confidence": 0.88926196,
+          "speaker": "B"
+        },
+        {
+          "text": "is",
+          "start": 125459,
+          "end": 125555,
+          "confidence": 0.9998586,
+          "speaker": "B"
+        },
+        {
+          "text": "impossible,",
+          "start": 125603,
+          "end": 126245,
+          "confidence": 0.99561244,
+          "speaker": "B"
+        },
+        {
+          "text": "I",
+          "start": 126485,
+          "end": 126533,
+          "confidence": 0.99374336,
+          "speaker": "B"
+        },
+        {
+          "text": "tested",
+          "start": 126661,
+          "end": 127207,
+          "confidence": 0.9980965,
+          "speaker": "B"
+        },
+        {
+          "text": "this",
+          "start": 127207,
+          "end": 127383,
+          "confidence": 0.99973744,
+          "speaker": "B"
+        },
+        {
+          "text": "mechanism",
+          "start": 127383,
+          "end": 127944,
+          "confidence": 0.99750644,
+          "speaker": "B"
+        },
+        {
+          "text": "live",
+          "start": 128088,
+          "end": 128553,
+          "confidence": 0.99945825,
+          "speaker": "B"
+        },
+        {
+          "text": "to",
+          "start": 128585,
+          "end": 128682,
+          "confidence": 0.9916049,
+          "speaker": "B"
+        },
+        {
+          "text": "prove",
+          "start": 128746,
+          "end": 129066,
+          "confidence": 0.9999683,
+          "speaker": "B"
+        },
+        {
+          "text": "it.",
+          "start": 129066,
+          "end": 129211,
+          "confidence": 0.98950076,
+          "speaker": "B"
+        },
+        {
+          "text": "When",
+          "start": 129467,
+          "end": 129595,
+          "confidence": 0.96477413,
+          "speaker": "B"
+        },
+        {
+          "text": "this",
+          "start": 129612,
+          "end": 129676,
+          "confidence": 0.99980825,
+          "speaker": "B"
+        },
+        {
+          "text": "recipe",
+          "start": 129772,
+          "end": 130173,
+          "confidence": 0.99984443,
+          "speaker": "B"
+        },
+        {
+          "text": "is",
+          "start": 130173,
+          "end": 130237,
+          "confidence": 0.99992085,
+          "speaker": "B"
+        },
+        {
+          "text": "prepared",
+          "start": 130269,
+          "end": 130750,
+          "confidence": 0.99998426,
+          "speaker": "B"
+        },
+        {
+          "text": "the",
+          "start": 130750,
+          "end": 130814,
+          "confidence": 0.99987674,
+          "speaker": "B"
+        },
+        {
+          "text": "right",
+          "start": 130894,
+          "end": 131087,
+          "confidence": 0.99996924,
+          "speaker": "B"
+        },
+        {
+          "text": "way,",
+          "start": 131135,
+          "end": 131343,
+          "confidence": 0.9444845,
+          "speaker": "B"
+        },
+        {
+          "text": "and",
+          "start": 131471,
+          "end": 131535,
+          "confidence": 0.9981232,
+          "speaker": "B"
+        },
+        {
+          "text": "not",
+          "start": 131632,
+          "end": 131872,
+          "confidence": 0.99987125,
+          "speaker": "B"
+        },
+        {
+          "text": "the",
+          "start": 131872,
+          "end": 131920,
+          "confidence": 0.999785,
+          "speaker": "B"
+        },
+        {
+          "text": "way",
+          "start": 131952,
+          "end": 132113,
+          "confidence": 0.9996538,
+          "speaker": "B"
+        },
+        {
+          "text": "that",
+          "start": 132113,
+          "end": 132241,
+          "confidence": 0.99973017,
+          "speaker": "B"
+        },
+        {
+          "text": "went",
+          "start": 132257,
+          "end": 132401,
+          "confidence": 0.9998373,
+          "speaker": "B"
+        },
+        {
+          "text": "viral,",
+          "start": 132497,
+          "end": 132818,
+          "confidence": 0.9998532,
+          "speaker": "B"
+        },
+        {
+          "text": "you",
+          "start": 133059,
+          "end": 133139,
+          "confidence": 0.9989785,
+          "speaker": "B"
+        },
+        {
+          "text": "can",
+          "start": 133139,
+          "end": 133299,
+          "confidence": 0.9999517,
+          "speaker": "B"
+        },
+        {
+          "text": "still",
+          "start": 133299,
+          "end": 133508,
+          "confidence": 0.9998072,
+          "speaker": "B"
+        },
+        {
+          "text": "lose",
+          "start": 133556,
+          "end": 133764,
+          "confidence": 0.99997795,
+          "speaker": "B"
+        },
+        {
+          "text": "up",
+          "start": 133860,
+          "end": 133972,
+          "confidence": 0.9999583,
+          "speaker": "B"
+        },
+        {
+          "text": "to",
+          "start": 133972,
+          "end": 134101,
+          "confidence": 0.99997926,
+          "speaker": "B"
+        },
+        {
+          "text": "26",
+          "start": 134101,
+          "end": 134742,
+          "confidence": 0.99970454,
+          "speaker": "B"
+        },
+        {
+          "text": "pounds",
+          "start": 134742,
+          "end": 135127,
+          "confidence": 0.9816684,
+          "speaker": "B"
+        },
+        {
+          "text": "by",
+          "start": 135159,
+          "end": 135319,
+          "confidence": 0.99843985,
+          "speaker": "B"
+        },
+        {
+          "text": "the",
+          "start": 135319,
+          "end": 135431,
+          "confidence": 0.999954,
+          "speaker": "B"
+        },
+        {
+          "text": "end",
+          "start": 135480,
+          "end": 135544,
+          "confidence": 0.999985,
+          "speaker": "B"
+        },
+        {
+          "text": "of",
+          "start": 135624,
+          "end": 135720,
+          "confidence": 0.99998903,
+          "speaker": "B"
+        },
+        {
+          "text": "October,",
+          "start": 135720,
+          "end": 136153,
+          "confidence": 0.7723616,
+          "speaker": "B"
+        },
+        {
+          "text": "and",
+          "start": 136361,
+          "end": 136426,
+          "confidence": 0.99920803,
+          "speaker": "B"
+        },
+        {
+          "text": "finally",
+          "start": 136506,
+          "end": 136890,
+          "confidence": 0.9998758,
+          "speaker": "B"
+        },
+        {
+          "text": "make",
+          "start": 136923,
+          "end": 137163,
+          "confidence": 0.99975497,
+          "speaker": "B"
+        },
+        {
+          "text": "2026",
+          "start": 137163,
+          "end": 138125,
+          "confidence": 0.99963766,
+          "speaker": "B"
+        },
+        {
+          "text": "the",
+          "start": 138125,
+          "end": 138269,
+          "confidence": 0.9998004,
+          "speaker": "B"
+        },
+        {
+          "text": "year",
+          "start": 138349,
+          "end": 138510,
+          "confidence": 0.9999889,
+          "speaker": "B"
+        },
+        {
+          "text": "your",
+          "start": 138510,
+          "end": 138622,
+          "confidence": 0.9998592,
+          "speaker": "B"
+        },
+        {
+          "text": "body",
+          "start": 138686,
+          "end": 138975,
+          "confidence": 0.99997926,
+          "speaker": "B"
+        },
+        {
+          "text": "truly",
+          "start": 138991,
+          "end": 139295,
+          "confidence": 0.9998964,
+          "speaker": "B"
+        },
+        {
+          "text": "changes.",
+          "start": 139311,
+          "end": 139776,
+          "confidence": 0.9952915,
+          "speaker": "B"
+        },
+        {
+          "text": "I'm",
+          "start": 139985,
+          "end": 140113,
+          "confidence": 0.8422088,
+          "speaker": "B"
+        },
+        {
+          "text": "not",
+          "start": 140129,
+          "end": 140322,
+          "confidence": 0.9998766,
+          "speaker": "B"
+        },
+        {
+          "text": "building",
+          "start": 140434,
+          "end": 140674,
+          "confidence": 0.9997209,
+          "speaker": "B"
+        },
+        {
+          "text": "suspense.",
+          "start": 140754,
+          "end": 141316,
+          "confidence": 0.98740727,
+          "speaker": "B"
+        },
+        {
+          "text": "I'm",
+          "start": 141492,
+          "end": 141636,
+          "confidence": 0.9786677,
+          "speaker": "B"
+        },
+        {
+          "text": "not",
+          "start": 141636,
+          "end": 141765,
+          "confidence": 0.9999031,
+          "speaker": "B"
+        },
+        {
+          "text": "selling",
+          "start": 141829,
+          "end": 142101,
+          "confidence": 0.999894,
+          "speaker": "B"
+        },
+        {
+          "text": "a",
+          "start": 142133,
+          "end": 142197,
+          "confidence": 0.9993979,
+          "speaker": "B"
+        },
+        {
+          "text": "shortcut.",
+          "start": 142197,
+          "end": 142550,
+          "confidence": 0.99945617,
+          "speaker": "B"
+        },
+        {
+          "text": "I'm",
+          "start": 142630,
+          "end": 142775,
+          "confidence": 0.98702383,
+          "speaker": "B"
+        },
+        {
+          "text": "gonna",
+          "start": 142775,
+          "end": 142887,
+          "confidence": 0.55951625,
+          "speaker": "B"
+        },
+        {
+          "text": "give",
+          "start": 142935,
+          "end": 143079,
+          "confidence": 0.9994803,
+          "speaker": "B"
+        },
+        {
+          "text": "you",
+          "start": 143079,
+          "end": 143175,
+          "confidence": 0.999972,
+          "speaker": "B"
+        },
+        {
+          "text": "the",
+          "start": 143175,
+          "end": 143320,
+          "confidence": 0.9997335,
+          "speaker": "B"
+        },
+        {
+          "text": "exact",
+          "start": 143320,
+          "end": 143656,
+          "confidence": 0.999954,
+          "speaker": "B"
+        },
+        {
+          "text": "recipe",
+          "start": 143656,
+          "end": 143993,
+          "confidence": 0.99982554,
+          "speaker": "B"
+        },
+        {
+          "text": "so",
+          "start": 143993,
+          "end": 144202,
+          "confidence": 0.9949635,
+          "speaker": "B"
+        },
+        {
+          "text": "you",
+          "start": 144202,
+          "end": 144298,
+          "confidence": 0.9996258,
+          "speaker": "B"
+        },
+        {
+          "text": "can",
+          "start": 144298,
+          "end": 144410,
+          "confidence": 0.9999565,
+          "speaker": "B"
+        },
+        {
+          "text": "do",
+          "start": 144458,
+          "end": 144538,
+          "confidence": 0.99940777,
+          "speaker": "B"
+        },
+        {
+          "text": "this",
+          "start": 144538,
+          "end": 144666,
+          "confidence": 0.99970585,
+          "speaker": "B"
+        },
+        {
+          "text": "today.",
+          "start": 144763,
+          "end": 144939,
+          "confidence": 0.9969012,
+          "speaker": "B"
+        },
+        {
+          "text": "So",
+          "start": 145099,
+          "end": 145276,
+          "confidence": 0.5101356,
+          "speaker": "B"
+        },
+        {
+          "text": "if",
+          "start": 145340,
+          "end": 145420,
+          "confidence": 0.7168456,
+          "speaker": "B"
+        },
+        {
+          "text": "this",
+          "start": 145484,
+          "end": 145725,
+          "confidence": 0.99938464,
+          "speaker": "B"
+        },
+        {
+          "text": "video",
+          "start": 145725,
+          "end": 145997,
+          "confidence": 0.99985445,
+          "speaker": "B"
+        },
+        {
+          "text": "appeared",
+          "start": 145997,
+          "end": 146446,
+          "confidence": 0.999582,
+          "speaker": "B"
+        },
+        {
+          "text": "for",
+          "start": 146446,
+          "end": 146542,
+          "confidence": 0.9995364,
+          "speaker": "B"
+        },
+        {
+          "text": "you",
+          "start": 146606,
+          "end": 146655,
+          "confidence": 0.99992096,
+          "speaker": "B"
+        },
+        {
+          "text": "right",
+          "start": 146783,
+          "end": 146975,
+          "confidence": 0.9996958,
+          "speaker": "B"
+        },
+        {
+          "text": "now,",
+          "start": 147023,
+          "end": 147216,
+          "confidence": 0.997545,
+          "speaker": "B"
+        },
+        {
+          "text": "stay",
+          "start": 147360,
+          "end": 147697,
+          "confidence": 0.9704122,
+          "speaker": "B"
+        },
+        {
+          "text": "with",
+          "start": 147809,
+          "end": 148033,
+          "confidence": 0.99951327,
+          "speaker": "B"
+        },
+        {
+          "text": "me",
+          "start": 148049,
+          "end": 148226,
+          "confidence": 0.9997907,
+          "speaker": "B"
+        },
+        {
+          "text": "because",
+          "start": 148226,
+          "end": 148562,
+          "confidence": 0.5060965,
+          "speaker": "B"
+        },
+        {
+          "text": "when",
+          "start": 148611,
+          "end": 148739,
+          "confidence": 0.98744863,
+          "speaker": "B"
+        },
+        {
+          "text": "you",
+          "start": 148771,
+          "end": 148851,
+          "confidence": 0.99919754,
+          "speaker": "B"
+        },
+        {
+          "text": "realize",
+          "start": 148947,
+          "end": 149396,
+          "confidence": 0.99880373,
+          "speaker": "B"
+        },
+        {
+          "text": "just",
+          "start": 149508,
+          "end": 149829,
+          "confidence": 0.99861944,
+          "speaker": "B"
+        },
+        {
+          "text": "how",
+          "start": 149829,
+          "end": 150021,
+          "confidence": 0.9975758,
+          "speaker": "B"
+        },
+        {
+          "text": "simple",
+          "start": 150070,
+          "end": 150599,
+          "confidence": 0.9994168,
+          "speaker": "B"
+        },
+        {
+          "text": "this",
+          "start": 150631,
+          "end": 150855,
+          "confidence": 0.99861467,
+          "speaker": "B"
+        },
+        {
+          "text": "really",
+          "start": 150855,
+          "end": 151048,
+          "confidence": 0.642024,
+          "speaker": "B"
+        }
+      ]
+    }
+  ],
+  "confidence": 0.98196787,
+  "audio_duration": 151,
+  "punctuate": true,
+  "format_text": true,
+  "dual_channel": false,
+  "webhook_url": null,
+  "webhook_status_code": null,
+  "webhook_auth": false,
+  "webhook_auth_header_name": null,
+  "speed_boost": false,
+  "auto_highlights_result": null,
+  "auto_highlights": false,
+  "audio_start_from": null,
+  "audio_end_at": 151000,
+  "word_boost": [],
+  "boost_param": null,
+  "prompt": null,
+  "keyterms_prompt": [],
+  "filter_profanity": false,
+  "redact_pii": false,
+  "redact_pii_audio": false,
+  "redact_pii_audio_quality": null,
+  "redact_pii_audio_options": null,
+  "redact_pii_policies": null,
+  "redact_pii_sub": null,
+  "redact_static_entities": null,
+  "speaker_labels": true,
+  "speaker_options": {
+    "min_speakers_expected": null,
+    "max_speakers_expected": null,
+    "advanced_speaker_segmentation": true
+  },
+  "content_safety": false,
+  "iab_categories": false,
+  "content_safety_labels": {
+    "status": "unavailable",
+    "results": [],
+    "summary": {}
+  },
+  "iab_categories_result": {
+    "status": "unavailable",
+    "results": [],
+    "summary": {}
+  },
+  "language_detection": false,
+  "language_detection_options": null,
+  "language_detection_results": null,
+  "language_confidence_threshold": null,
+  "language_confidence": null,
+  "custom_spelling": null,
+  "throttled": false,
+  "auto_chapters": false,
+  "summarization": false,
+  "summary_type": null,
+  "summary_model": null,
+  "custom_topics": false,
+  "topics": [],
+  "speech_threshold": null,
+  "speech_model": null,
+  "speech_models": [
+    "universal-3-5-pro",
+    "universal-2"
+  ],
+  "speech_model_used": "universal-3-5-pro",
+  "temperature": null,
+  "remove_audio_tags": "all",
+  "chapters": null,
+  "disfluencies": false,
+  "entity_detection": false,
+  "sentiment_analysis": false,
+  "sentiment_analysis_results": null,
+  "entities": null,
+  "speakers_expected": null,
+  "summary": null,
+  "custom_topics_results": null,
+  "is_deleted": null,
+  "multichannel": null,
+  "project_id": 1431881,
+  "token_id": 1443892
+}

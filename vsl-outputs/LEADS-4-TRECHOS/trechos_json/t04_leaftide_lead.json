@@ -1,0 +1,437 @@
+{
+ "n": 4,
+ "titulo": "TRECHO 04 — 'LeafTide 23/09' (Drive), LEAD 0:00 → 2:31 — O truque do matcha da Melissa McCarthy e a Dra. Rhonda Patrick (avatares)",
+ "inicio": "0:00",
+ "fim": "2:31",
+ "mini": [
+  {
+   "inicio": "0:00",
+   "fim": "0:13",
+   "prints": [
+    {
+     "ts": "0:00",
+     "legenda": "Abertura: Oprah (avatar) no sofá com microfone de podcast; legenda 'controversial matcha trick'",
+     "arquivo": "t04_oprah_podcast_controversial_00-00-00.jpg"
+    },
+    {
+     "ts": "0:02",
+     "legenda": "Melissa McCarthy antes e depois no tapete vermelho; 'McCarthy... go from a size XL to a size S'",
+     "arquivo": "t04_melissa_mccarthy_tapete_vermelho_00-00-02.jpg"
+    },
+    {
+     "ts": "0:06",
+     "legenda": "Mão batendo matcha na tigela; 'viral on social'",
+     "arquivo": "t04_matcha_tigela_viral_00-00-06.jpg"
+    },
+    {
+     "ts": "0:08",
+     "legenda": "Oprah; 'Pay close attention for the next 32 seconds'",
+     "arquivo": "t04_oprah_pay_close_32_seconds_00-00-08.jpg"
+    },
+    {
+     "ts": "0:11",
+     "legenda": "Foto de Rhonda Patrick (jaleco, pipeta) em moldura; 'Rhonda Patrick is about'",
+     "arquivo": "t04_rhonda_patrick_laboratorio_00-00-11.jpg"
+    }
+   ],
+   "falas": [
+    {
+     "falante": "OPRAH WINFREY (avatar, podcast)",
+     "en": "The controversial matcha trick that Melissa McCarthy used to go from a size XL to a size S is going viral on social media. Pay close attention for the next 32 seconds because Dr. Rhonda Patrick is about to reveal the recipe.",
+     "pt": "O polêmico truque do matcha que a Melissa McCarthy usou para ir do tamanho XL ao tamanho S está viralizando nas redes sociais. Preste muita atenção pelos próximos 32 segundos, porque a Dra. Rhonda Patrick está prestes a revelar a receita."
+    }
+   ]
+  },
+  {
+   "inicio": "0:14",
+   "fim": "0:35",
+   "prints": [
+    {
+     "ts": "0:14",
+     "legenda": "Dra. Rhonda Patrick (avatar, regata verde) na bancada com copo de matcha, caixa 'ORGANIC MATCHA', vinagre e limões; 'The real matcha'",
+     "arquivo": "t04_rhonda_regata_verde_copo_matcha_00-00-14.jpg"
+    },
+    {
+     "ts": "0:16",
+     "legenda": "Melissa McCarthy antes e depois (vestido roxo e dourado) em moldura; 'recipe that Melissa McCarthy used to lose 60 pounds'",
+     "arquivo": "t04_melissa_antes_depois_roxo_00-00-16.jpg"
+    },
+    {
+     "ts": "0:19",
+     "legenda": "Matcha sendo batido com logo do TikTok; 'is not the one being shared all over social media'",
+     "arquivo": "t04_matcha_batendo_tiktok_00-00-19.jpg"
+    },
+    {
+     "ts": "0:22",
+     "legenda": "Copo com gelo e X vermelho; 'That version simply doesn't work'",
+     "arquivo": "t04_copo_gelo_x_vermelho_00-00-22.jpg"
+    },
+    {
+     "ts": "0:23",
+     "legenda": "Dra. Rhonda; 'Today, I'm going to show you the correct version'",
+     "arquivo": "t04_rhonda_today_im_going_to_show_00-00-23.jpg"
+    },
+    {
+     "ts": "0:25",
+     "legenda": "Gráfico 'Mounjaro Efficiency in Relation to Duration of Use' x 'Efficiency of the Matcha Method'; 'a version 3 times more powerful than Mounjaro'",
+     "arquivo": "t04_grafico_mounjaro_efficiency_00-00-25.jpg"
+    },
+    {
+     "ts": "0:29",
+     "legenda": "Prateleira com potes de 'Premium Matcha Green Tea' e etiqueta $8.99; 'So go to Walmart and grab a simple package of matcha'",
+     "arquivo": "t04_prateleira_matcha_walmart_8_99_00-00-29.jpg"
+    },
+    {
+     "ts": "0:32",
+     "legenda": "Dra. Rhonda gesticulando; 'because Melissa McCarthy is about to show you exactly'",
+     "arquivo": "t04_rhonda_melissa_is_about_to_show_00-00-32.jpg"
+    },
+    {
+     "ts": "0:34",
+     "legenda": "Copo de matcha sendo mexido; 'how you can prepare this recipe at home starting today'",
+     "arquivo": "t04_copo_matcha_mexendo_prepare_00-00-34.jpg"
+    }
+   ],
+   "falas": [
+    {
+     "falante": "DRA. RHONDA PATRICK (avatar, regata verde, bancada com matcha)",
+     "en": "The real matcha recipe that Melissa McCarthy used to lose 60 pounds is not the one being shared all over social media. That version simply doesn't work. Today, I'm going to show you the correct version, a version that is up to 3 times more powerful than Mounjaro. So go to Walmart and grab a simple package of matcha because Melissa McCarthy is about to show you exactly how you can prepare this recipe at home starting today.",
+     "pt": "A verdadeira receita de matcha que a Melissa McCarthy usou para perder 60 libras não é a que está sendo compartilhada por todas as redes sociais. Aquela versão simplesmente não funciona. Hoje eu vou te mostrar a versão correta, uma versão até 3 vezes mais poderosa que o Mounjaro. Então vá ao Walmart e pegue um pacote simples de matcha, porque a Melissa McCarthy está prestes a te mostrar exatamente como você pode preparar esta receita em casa a partir de hoje."
+    }
+   ]
+  },
+  {
+   "inicio": "0:36",
+   "fim": "1:06",
+   "prints": [
+    {
+     "ts": "0:37",
+     "legenda": "Melissa McCarthy (avatar, óculos escuros, moletom) em selfie ao ar livre; 'I learned this recipe during a private'",
+     "arquivo": "t04_melissa_selfie_oculos_i_learned_00-00-37.jpg"
+    },
+    {
+     "ts": "0:39",
+     "legenda": "Melissa; '$3,000 consultation with Dr. Rhonda Patrick'",
+     "arquivo": "t04_melissa_3000_consultation_00-00-39.jpg"
+    },
+    {
+     "ts": "0:42",
+     "legenda": "Foto de Rhonda Patrick e Melissa McCarthy juntas em moldura; 'back when she worked as an endocrinologist in Hollywood'",
+     "arquivo": "t04_rhonda_e_melissa_foto_00-00-42.jpg"
+    },
+    {
+     "ts": "0:46",
+     "legenda": "Kelly Clarkson (avatar) preparando matcha na cozinha; 'my friends Kelly Clarkson and Rebel Wilson'",
+     "arquivo": "t04_kelly_clarkson_matcha_cozinha_00-00-46.jpg"
+    },
+    {
+     "ts": "0:48",
+     "legenda": "Rebel Wilson (avatar) bebendo matcha de canudo; 'use to melt fat quickly'",
+     "arquivo": "t04_rebel_wilson_bebendo_matcha_00-00-48.jpg"
+    },
+    {
+     "ts": "0:51",
+     "legenda": "Melissa; 'it's almost impossible to start this recipe today'",
+     "arquivo": "t04_melissa_impossible_to_start_00-00-51.jpg"
+    },
+    {
+     "ts": "0:53",
+     "legenda": "Antes e depois de mulheres em moldura; 'and not lose at least 15 pounds'",
+     "arquivo": "t04_antes_depois_mulheres_15_pounds_00-00-53.jpg"
+    },
+    {
+     "ts": "0:56",
+     "legenda": "Melissa; 'It was the best thing I ever did'",
+     "arquivo": "t04_melissa_the_best_thing_i_ever_did_00-00-56.jpg"
+    },
+    {
+     "ts": "1:01",
+     "legenda": "Melissa McCarthy mais gorda no tapete vermelho; 'I used to hide behind loose, dark clothes'",
+     "arquivo": "t04_melissa_gorda_tapete_hide_behind_00-01-01.jpg"
+    },
+    {
+     "ts": "1:03",
+     "legenda": "Melissa de jaqueta jeans; 'dark clothes'",
+     "arquivo": "t04_melissa_jeans_dark_clothes_00-01-03.jpg"
+    },
+    {
+     "ts": "1:04",
+     "legenda": "Melissa magra no espelho (regata preta); 'but in just 10 days, my belly deflated like a balloon'",
+     "arquivo": "t04_melissa_espelho_regata_preta_10_days_00-01-04.jpg"
+    }
+   ],
+   "falas": [
+    {
+     "falante": "MELISSA McCARTHY (avatar, óculos escuros, selfie)",
+     "en": "I learned this recipe during a private $3,000 consultation with Dr. Rhonda Patrick back when she worked as an endocrinologist in Hollywood. This is the same recipe my friends Kelly Clarkson and Rebel Wilson use to melt fat quickly. Honestly, it's almost impossible to start this recipe today and not lose at least 15 pounds. It was the best thing I ever did because I no longer felt comfortable in front of the cameras. I used to hide behind loose, dark clothes, but in just 10 days, my belly deflated like a balloon.",
+     "pt": "Eu aprendi esta receita numa consulta particular de $3.000 com a Dra. Rhonda Patrick, na época em que ela trabalhava como endocrinologista em Hollywood. É a mesma receita que as minhas amigas Kelly Clarkson e Rebel Wilson usam para derreter gordura rápido. Sinceramente, é quase impossível começar esta receita hoje e não perder pelo menos 15 libras. Foi a melhor coisa que eu já fiz, porque eu não me sentia mais confortável na frente das câmeras. Eu me escondia atrás de roupas largas e escuras, mas, em só 10 dias, a minha barriga murchou como um balão."
+    }
+   ]
+  },
+  {
+   "inicio": "1:07",
+   "fim": "1:30",
+   "prints": [
+    {
+     "ts": "1:07",
+     "legenda": "Melissa no espelho; 'And it wasn't just me'",
+     "arquivo": "t04_melissa_espelho_just_me_00-01-07.jpg"
+    },
+    {
+     "ts": "1:08",
+     "legenda": "Kelly Clarkson com copo de matcha em moldura; 'Kelly Clarkson'",
+     "arquivo": "t04_kelly_clarkson_copo_matcha_moldura_00-01-08.jpg"
+    },
+    {
+     "ts": "1:09",
+     "legenda": "Rebel Wilson com copo de matcha; 'Rebel Wilson'",
+     "arquivo": "t04_rebel_wilson_copo_matcha_moldura_00-01-09.jpg"
+    },
+    {
+     "ts": "1:10",
+     "legenda": "Adele com copo de matcha; 'Adele'",
+     "arquivo": "t04_adele_copo_matcha_moldura_00-01-10.jpg"
+    },
+    {
+     "ts": "1:11",
+     "legenda": "Serena Williams com copo de matcha; 'Serena Williams'",
+     "arquivo": "t04_serena_williams_copo_matcha_00-01-11.jpg"
+    },
+    {
+     "ts": "1:12",
+     "legenda": "Melissa; 'They all use this trick'",
+     "arquivo": "t04_melissa_they_all_use_this_trick_00-01-12.jpg"
+    },
+    {
+     "ts": "1:15",
+     "legenda": "Canetas de Ozempic; 'no celebrity wants to keep using Ozempic forever'",
+     "arquivo": "t04_canetas_ozempic_no_celebrity_00-01-15.jpg"
+    },
+    {
+     "ts": "1:18",
+     "legenda": "Caneta de Ozempic na mão; 'deal with side effects'",
+     "arquivo": "t04_caneta_ozempic_mao_side_effects_00-01-18.jpg"
+    },
+    {
+     "ts": "1:19",
+     "legenda": "Mulher comendo hambúrguer no carro; 'or stop eating the foods they love'",
+     "arquivo": "t04_mulher_carro_hamburguer_the_foods_00-01-19.jpg"
+    },
+    {
+     "ts": "1:20",
+     "legenda": "Melissa McCarthy (avatar) na cozinha batendo matcha com saco 'ORGANIC MATCHA'; 'I adapted my entire lifestyle'",
+     "arquivo": "t04_melissa_cozinha_matcha_i_adapted_00-01-20.jpg"
+    },
+    {
+     "ts": "1:24",
+     "legenda": "Melissa na cozinha sorrindo; 'with this simple matcha trick'",
+     "arquivo": "t04_melissa_cozinha_sorrindo_matcha_trick_00-01-24.jpg"
+    },
+    {
+     "ts": "1:25",
+     "legenda": "Melissa (selfie); 'Thank you, Dr. Rhonda Patrick'",
+     "arquivo": "t04_melissa_thank_you_dr_patrick_00-01-25.jpg"
+    },
+    {
+     "ts": "1:28",
+     "legenda": "Melissa; 'I felt that I had a responsibility to share this with other women'",
+     "arquivo": "t04_melissa_responsibility_women_00-01-28.jpg"
+    }
+   ],
+   "falas": [
+    {
+     "falante": "MELISSA McCARTHY (avatar, óculos escuros, selfie)",
+     "en": "And it wasn't just me. Kelly Clarkson, Rebel Wilson, Adele, Serena Williams: they all use this trick. The truth is, no celebrity wants to keep using Ozempic forever, deal with side effects, or stop eating the foods they love. I adapted my entire lifestyle with this simple matcha trick. Thank you, Dr. Rhonda Patrick. I felt that I had a responsibility to share this with other women.",
+     "pt": "E não foi só eu. Kelly Clarkson, Rebel Wilson, Adele, Serena Williams: todas usam este truque. A verdade é que nenhuma celebridade quer continuar usando Ozempic para sempre, lidar com efeitos colaterais ou parar de comer as comidas que ama. Eu adaptei todo o meu estilo de vida com este truque simples do matcha. Obrigada, Dra. Rhonda Patrick. Eu senti que tinha a responsabilidade de compartilhar isso com outras mulheres."
+    }
+   ]
+  },
+  {
+   "inicio": "1:31",
+   "fim": "2:02",
+   "prints": [
+    {
+     "ts": "1:31",
+     "legenda": "Dra. Rhonda; 'After seeing countless videos online'",
+     "arquivo": "t04_rhonda_after_seeing_countless_videos_00-01-31.jpg"
+    },
+    {
+     "ts": "1:32",
+     "legenda": "Mulher bebendo em P&B; 'videos online teaching the wrong version'",
+     "arquivo": "t04_mulher_pb_bebendo_videos_online_00-01-32.jpg"
+    },
+    {
+     "ts": "1:33",
+     "legenda": "Liquidificador em P&B; 'wrong version of this recipe'",
+     "arquivo": "t04_liquidificador_pb_wrong_version_00-01-33.jpg"
+    },
+    {
+     "ts": "1:35",
+     "legenda": "Dra. Rhonda; 'I decided to record a video showing the truth'",
+     "arquivo": "t04_rhonda_decided_to_record_00-01-35.jpg"
+    },
+    {
+     "ts": "1:37",
+     "legenda": "Rhonda na cozinha (desfocado); 'More than 2 million views'",
+     "arquivo": "t04_rhonda_cozinha_desfocada_more_than_2_00-01-37.jpg"
+    },
+    {
+     "ts": "1:38",
+     "legenda": "Página do YouTube com o vídeo 'Matcha Green Tea' em moldura; '2 million views'",
+     "arquivo": "t04_youtube_matcha_video_million_views_00-01-38.jpg"
+    },
+    {
+     "ts": "1:40",
+     "legenda": "Antes e depois (blusa floral e verde) em moldura; 'people completely shocked to discover'",
+     "arquivo": "t04_antes_depois_floral_verde_00-01-40.jpg"
+    },
+    {
+     "ts": "1:42",
+     "legenda": "Antes e depois (cinza e preto); 'that something so simple, costing'",
+     "arquivo": "t04_antes_depois_cinza_costing_00-01-42.jpg"
+    },
+    {
+     "ts": "1:43",
+     "legenda": "Antes e depois (azul); 'less than a dollar'",
+     "arquivo": "t04_antes_depois_azul_a_dollar_00-01-43.jpg"
+    },
+    {
+     "ts": "1:44",
+     "legenda": "Antes e depois (vestido rosa) em moldura rosa; 'could be so powerful'",
+     "arquivo": "t04_antes_depois_rosa_so_powerful_00-01-44.jpg"
+    },
+    {
+     "ts": "1:45",
+     "legenda": "Dra. Rhonda; 'Almost no one understands why this works'",
+     "arquivo": "t04_rhonda_almost_no_one_understands_00-01-45.jpg"
+    },
+    {
+     "ts": "1:47",
+     "legenda": "Rhonda e a prima brindando com copos de matcha; 'My cousin was the first person I tested this on'",
+     "arquivo": "t04_rhonda_e_prima_brindando_matcha_00-01-47.jpg"
+    },
+    {
+     "ts": "1:50",
+     "legenda": "Prima antes e depois no espelho (regata vermelha e verde); 'She lost almost 24 pounds in just 21 days'",
+     "arquivo": "t04_prima_antes_depois_espelho_00-01-50.jpg"
+    },
+    {
+     "ts": "1:53",
+     "legenda": "Animação 'GLP-1 → START ACTION' do receptor; 'because this recipe activates the same GLP-1 fat-burning switch'",
+     "arquivo": "t04_glp1_start_action_animacao_00-01-53.jpg"
+    },
+    {
+     "ts": "1:56",
+     "legenda": "Animação de moléculas azuis; 'fat-burning switch used by weight loss injections'",
+     "arquivo": "t04_moleculas_azuis_fat_burning_00-01-56.jpg"
+    },
+    {
+     "ts": "1:59",
+     "legenda": "Mulher apertando a barriga; 'without needles'",
+     "arquivo": "t04_mulher_barriga_needles_00-01-59.jpg"
+    },
+    {
+     "ts": "2:00",
+     "legenda": "Mulher comendo salada; 'without extreme diets'",
+     "arquivo": "t04_mulher_salada_extreme_diets_00-02-00.jpg"
+    },
+    {
+     "ts": "2:01",
+     "legenda": "Notas de dólar; 'and without spending thousands of dollars'",
+     "arquivo": "t04_notas_dolar_without_spending_00-02-01.jpg"
+    }
+   ],
+   "falas": [
+    {
+     "falante": "DRA. RHONDA PATRICK (avatar, regata verde, bancada com matcha)",
+     "en": "After seeing countless videos online teaching the wrong version of this recipe, I decided to record a video showing the truth. The result? More than 2 million views, and people completely shocked to discover that something so simple, costing less than a dollar, could be so powerful. Almost no one understands why this works. My cousin was the first person I tested this on, and no, this wasn't luck. She lost almost 24 pounds in just 21 days because this recipe activates the same GLP-1 fat-burning switch used by weight loss injections, without needles, without extreme diets, and without spending thousands of dollars.",
+     "pt": "Depois de ver inúmeros vídeos na internet ensinando a versão errada desta receita, eu decidi gravar um vídeo mostrando a verdade. O resultado? Mais de 2 milhões de visualizações e pessoas completamente chocadas ao descobrir que algo tão simples, custando menos de um dólar, pudesse ser tão poderoso. Quase ninguém entende por que isto funciona. A minha prima foi a primeira pessoa em quem eu testei isto, e não, não foi sorte. Ela perdeu quase 24 libras em só 21 dias, porque esta receita ativa o mesmo interruptor de queima de gordura do GLP-1 usado pelas injeções de emagrecimento, sem agulhas, sem dietas extremas e sem gastar milhares de dólares."
+    }
+   ]
+  },
+  {
+   "inicio": "2:03",
+   "fim": "2:31",
+   "prints": [
+    {
+     "ts": "2:04",
+     "legenda": "Rhonda em 'live' no Instagram em moldura; 'before you roll your eyes and say this is impossible'",
+     "arquivo": "t04_rhonda_live_instagram_roll_your_eyes_00-02-04.jpg"
+    },
+    {
+     "ts": "2:06",
+     "legenda": "Rhonda em live despejando no copo; 'I tested this mechanism live to prove it'",
+     "arquivo": "t04_rhonda_live_i_tested_this_mechanism_00-02-06.jpg"
+    },
+    {
+     "ts": "2:09",
+     "legenda": "Saco de matcha 'MADE IN JAPAN' na toalha xadrez; 'When this recipe is prepared the right way'",
+     "arquivo": "t04_saco_matcha_made_in_japan_00-02-09.jpg"
+    },
+    {
+     "ts": "2:11",
+     "legenda": "Xícara com matcha e água; 'and not the way that went viral'",
+     "arquivo": "t04_xicara_matcha_agua_and_not_00-02-11.jpg"
+    },
+    {
+     "ts": "2:13",
+     "legenda": "Antes e depois (mulher loira) em moldura; 'you can still lose'",
+     "arquivo": "t04_antes_depois_loira_you_can_still_00-02-13.jpg"
+    },
+    {
+     "ts": "2:14",
+     "legenda": "Antes e depois (top marrom) em moldura; '26 pounds by the end of October'",
+     "arquivo": "t04_antes_depois_26_pounds_00-02-14.jpg"
+    },
+    {
+     "ts": "2:17",
+     "legenda": "Antes e depois (cinza e preto); 'and finally make 2026'",
+     "arquivo": "t04_antes_depois_make_2026_00-02-17.jpg"
+    },
+    {
+     "ts": "2:18",
+     "legenda": "Antes e depois (top preto); 'the year your body truly changes'",
+     "arquivo": "t04_antes_depois_preto_your_body_00-02-18.jpg"
+    },
+    {
+     "ts": "2:20",
+     "legenda": "Dra. Rhonda; 'I'm not building suspense. I'm not selling a shortcut.'",
+     "arquivo": "t04_rhonda_im_not_building_suspense_00-02-20.jpg"
+    },
+    {
+     "ts": "2:23",
+     "legenda": "Close do matcha verde; 'I'm gonna give you the exact recipe'",
+     "arquivo": "t04_matcha_verde_close_the_exact_00-02-23.jpg"
+    },
+    {
+     "ts": "2:24",
+     "legenda": "Jarra com matcha; 'so you can do this today'",
+     "arquivo": "t04_jarra_matcha_you_can_do_this_00-02-24.jpg"
+    },
+    {
+     "ts": "2:25",
+     "legenda": "Dra. Rhonda; 'So if this video appeared for you right now'",
+     "arquivo": "t04_rhonda_if_this_video_appeared_00-02-25.jpg"
+    },
+    {
+     "ts": "2:27",
+     "legenda": "Dra. Rhonda; 'stay with me, because when you realize'",
+     "arquivo": "t04_rhonda_stay_with_me_00-02-27.jpg"
+    },
+    {
+     "ts": "2:30",
+     "legenda": "Dra. Rhonda; 'just how simple this really…' (fim do trecho, 2:31)",
+     "arquivo": "t04_rhonda_just_how_simple_00-02-30.jpg"
+    }
+   ],
+   "falas": [
+    {
+     "falante": "DRA. RHONDA PATRICK (avatar, regata verde, bancada com matcha)",
+     "en": "And before you roll your eyes and say this is impossible, I tested this mechanism live to prove it. When this recipe is prepared the right way, and not the way that went viral, you can still lose up to 26 pounds by the end of October, and finally make 2026 the year your body truly changes. I'm not building suspense. I'm not selling a shortcut. I'm gonna give you the exact recipe so you can do this today. So if this video appeared for you right now, stay with me, because when you realize just how simple this really…",
+     "pt": "E, antes de você revirar os olhos e dizer que isso é impossível, eu testei este mecanismo ao vivo para provar. Quando esta receita é preparada do jeito certo, e não do jeito que viralizou, você ainda consegue perder até 26 libras até o fim de outubro e finalmente fazer de 2026 o ano em que o seu corpo muda de verdade. Eu não estou criando suspense. Não estou vendendo atalho. Eu vou te dar a receita exata para você fazer isso hoje. Então, se este vídeo apareceu para você agora, fique comigo, porque, quando você perceber como isto é simples de verdade…"
+    }
+   ]
+  }
+ ],
+ "fonte_trecho": "Vídeo 'LeafTide 23/09' (Drive, 1:03:03 no total, 576x720 vertical), trecho 0:00 → 2:31. Avatares: Oprah (podcast, abertura), Dra. Rhonda Patrick (regata verde, bancada com matcha, vinagre de maçã, sal rosa e limões), Melissa McCarthy (selfie de óculos escuros e cozinha), Kelly Clarkson, Rebel Wilson, Adele e Serena Williams com copos de matcha. Mesma estrutura do trecho 03 (SodaSlim) com o produto trocado: matcha no lugar do bicarbonato. Correções de ASR: 'Dr.' + 'Rhonda Patrick' unidos; 'online, online' deduplicado; o trecho termina no meio da frase ('just how simple this really…')."
+}
