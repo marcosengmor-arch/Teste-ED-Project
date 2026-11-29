@@ -1,0 +1,492 @@
+{
+ "titulo": "ALKASLIN — LEAD (0:00 → 2:56) — Transcrição EN + Tradução PT-BR + Prints",
+ "fonte": "Fonte: 'AlkaSlin 17/10' (Drive, 51:07 no total, 576x720 vertical), extraído só o trecho 0:00 → 2:56 a pedido. Transcrição: AssemblyAI. Tradução fiel: nomes, marcas, valores em dólares, libras e tamanhos dos EUA mantidos como falados. Formato: monólogo da Oprah (avatar, blusa branca, óculos, cozinha com caixa de bicarbonato Arm & Hammer e copo d'água) sobre b-roll de fotos reais dela em eventos, antes e depois de outras mulheres, ilustrações do intestino com GLP-1/GIP, a Dra. Ania Jastreboff (avatar, jaleco) e o estúdio do Today ('Jenna & Sheinelle'). Única falante no trecho.",
+ "nota_prints": "Timing: cada mini-bloco traz o intervalo x → y em que a fala acontece no vídeo. Prints: frames dos momentos mais importantes (legendas-chave, provas, antes e depois, mecanismo, CTA), nomeados bNN_descricao_HH-MM-SS.jpg na pasta frames/.",
+ "correcoes_asr": "'Dr.' + 'Ania Jastreboff' unidos; 'Anya' → Ania; 'every I went' completado com a legenda ('every morning,'); 'They're on this For over a year' separado em duas frases. Observação: mesma promessa e mesma médica do pré-lead da VSL ALKAMELT (Oprah, 56 libras em 45 dias, Dra. Ania Jastreboff, ida ao Today), aqui com a Oprah como narradora em primeira pessoa e o vídeo termina na entrada do clipe do Today (2:56).",
+ "falantes": [
+  "OPRAH WINFREY (avatar, blusa branca, cozinha com bicarbonato Arm & Hammer)"
+ ],
+ "frames_dir": "VSL-Pipeline-T05/frames",
+ "img_width_in": 2.35,
+ "blocos": [
+  {
+   "n": 1,
+   "titulo": "ABERTURA E PROMESSA: a caixinha de bicarbonato que fez o que $1.500 por mês de Ozempic não fez (56 libras em 45 dias)",
+   "inicio": "0:00",
+   "fim": "0:25",
+   "mini": [
+    {
+     "inicio": "0:00",
+     "fim": "0:25",
+     "prints": [
+      {
+       "ts": "0:00",
+       "legenda": "Abertura: Oprah (avatar, óculos, blusa branca) segurando a caixa de bicarbonato Arm & Hammer; legenda 'This little box of baking soda'",
+       "arquivo": "b01_oprah_caixa_bicarbonato_abertura_00-00-00.jpg"
+      },
+      {
+       "ts": "0:03",
+       "legenda": "Oprah com a caixa; 'fifteen hundred dollars a month'",
+       "arquivo": "b01_oprah_1500_dolares_00-00-03.jpg"
+      },
+      {
+       "ts": "0:05",
+       "legenda": "Oprah; 'in Ozempic couldn't'",
+       "arquivo": "b01_oprah_ozempic_couldnt_00-00-05.jpg"
+      },
+      {
+       "ts": "0:06",
+       "legenda": "Oprah antes (blusa magenta, microfone) e depois (vestido verde); '56 pounds in 45 days'",
+       "arquivo": "b01_oprah_antes_depois_56_pounds_00-00-06.jpg"
+      },
+      {
+       "ts": "0:11",
+       "legenda": "Oprah com a caixa; 'And this time, actually keep them off'",
+       "arquivo": "b01_oprah_keep_them_off_00-00-11.jpg"
+      },
+      {
+       "ts": "0:13",
+       "legenda": "Oprah; 'So grab a pen'",
+       "arquivo": "b01_oprah_grab_a_pen_00-00-13.jpg"
+      },
+      {
+       "ts": "0:17",
+       "legenda": "Oprah; 'make this baking soda shot at home'",
+       "arquivo": "b01_oprah_baking_soda_shot_at_home_00-00-17.jpg"
+      },
+      {
+       "ts": "0:19",
+       "legenda": "Mulher antes e depois (saia preta e casaco vinho); 'up to one pound a day'",
+       "arquivo": "b01_antes_depois_mulher_one_pound_a_day_00-00-19.jpg"
+      },
+      {
+       "ts": "0:21",
+       "legenda": "Mulher loira de preto preparando o copo na cozinha; 'without dieting'",
+       "arquivo": "b01_mulher_copo_without_dieting_00-00-21.jpg"
+      },
+      {
+       "ts": "0:23",
+       "legenda": "Mulher com o copo; 'without exercise'",
+       "arquivo": "b01_mulher_copo_without_exercise_00-00-23.jpg"
+      },
+      {
+       "ts": "0:24",
+       "legenda": "Mulher bebendo o shot; 'and without expensive injections'",
+       "arquivo": "b01_mulher_bebendo_expensive_injections_00-00-24.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "OPRAH WINFREY (avatar, blusa branca, cozinha com bicarbonato Arm & Hammer)",
+       "en": "This little box of baking soda did what $1,500 a month in Ozempic couldn't. It helped me lose 56 pounds in 45 days. And this time, actually keep them off. So grab a pen, 'cause today I'm gonna teach you exactly how to make this baking soda shot at home, so you can lose up to 1 pound a day, without dieting, without exercise, and without expensive injections.",
+       "pt": "Esta caixinha de bicarbonato de sódio fez o que $1.500 por mês de Ozempic não conseguiu. Ela me ajudou a perder 56 libras em 45 dias. E, desta vez, de fato mantê-las longe. Então pegue uma caneta, porque hoje eu vou te ensinar exatamente como fazer este shot de bicarbonato em casa, para você perder até 1 libra por dia, sem dieta, sem exercício e sem injeções caras."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "A HISTÓRIA: 40 anos tentando tudo, as injeções e o rebote",
+   "inicio": "0:26",
+   "fim": "0:44",
+   "mini": [
+    {
+     "inicio": "0:26",
+     "fim": "0:44",
+     "prints": [
+      {
+       "ts": "0:27",
+       "legenda": "Oprah; 'I know this sounds too good to be true'",
+       "arquivo": "b02_oprah_too_good_to_be_true_00-00-27.jpg"
+      },
+      {
+       "ts": "0:29",
+       "legenda": "Oprah de vermelho (mais gorda); 'For 40 years, I tried everything'",
+       "arquivo": "b02_oprah_vermelho_40_years_00-00-29.jpg"
+      },
+      {
+       "ts": "0:32",
+       "legenda": "Oprah de laranja; 'Every diet, every program, every pill'",
+       "arquivo": "b02_oprah_laranja_every_diet_00-00-32.jpg"
+      },
+      {
+       "ts": "0:35",
+       "legenda": "Oprah de roxo no tapete vermelho; 'Then I did the injections: Ozempic, Mounjaro, all of it'",
+       "arquivo": "b02_oprah_roxo_tapete_injections_00-00-35.jpg"
+      },
+      {
+       "ts": "0:40",
+       "legenda": "Oprah; 'And yeah, I lost the weight… I stopped?'",
+       "arquivo": "b02_oprah_i_lost_the_weight_00-00-40.jpg"
+      },
+      {
+       "ts": "0:43",
+       "legenda": "Oprah de bege (mais gorda); 'It all came back. Every pound. Plus more.'",
+       "arquivo": "b02_oprah_bege_it_all_came_back_00-00-43.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "OPRAH WINFREY (avatar, blusa branca, cozinha com bicarbonato Arm & Hammer)",
+       "en": "Now listen, I know this sounds too good to be true. For 40 years, I tried everything. Every diet, every program, every pill. Then I did the injections, Ozempic, Mounjaro, all of it. And yeah, I lost the weight, but the moment I stopped, it all came back. Every pound plus more.",
+       "pt": "Agora escuta, eu sei que isso parece bom demais para ser verdade. Por 40 anos, eu tentei de tudo. Toda dieta, todo programa, toda pílula. Depois eu fiz as injeções, Ozempic, Mounjaro, tudo. E sim, eu perdi o peso, mas no momento em que parei, voltou tudo. Cada libra, e mais um pouco."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "titulo": "O MECANISMO: Dra. Ania Jastreboff, GLP-1 e GIP adormecidos, a receita que limpa o intestino e acorda os hormônios",
+   "inicio": "0:45",
+   "fim": "1:31",
+   "mini": [
+    {
+     "inicio": "0:45",
+     "fim": "1:10",
+     "prints": [
+      {
+       "ts": "0:46",
+       "legenda": "Oprah; 'That's when America's leading authority on weight loss, Dr.'",
+       "arquivo": "b03_oprah_americas_leading_authority_00-00-46.jpg"
+      },
+      {
+       "ts": "0:49",
+       "legenda": "Dra. Ania Jastreboff (jaleco azul claro) e Oprah no jardim; 'Ania Jastreboff sat me down'",
+       "arquivo": "b03_dra_ania_e_oprah_jardim_00-00-49.jpg"
+      },
+      {
+       "ts": "0:52",
+       "legenda": "Ania e Oprah de mãos dadas; 'and explained something no one had ever told me…'",
+       "arquivo": "b03_ania_oprah_no_one_had_told_me_00-00-52.jpg"
+      },
+      {
+       "ts": "0:54",
+       "legenda": "Oprah; 'That my body already makes the hormones those drugs replace'",
+       "arquivo": "b03_oprah_my_body_already_makes_00-00-54.jpg"
+      },
+      {
+       "ts": "0:59",
+       "legenda": "Ilustração do intestino com bolinhas GLP-1 e GIP; 'GLP-1 and GIP'",
+       "arquivo": "b03_intestino_glp1_gip_00-00-59.jpg"
+      },
+      {
+       "ts": "1:01",
+       "legenda": "Oprah; 'You just have to wake them back up'",
+       "arquivo": "b03_oprah_wake_them_back_up_00-01-01.jpg"
+      },
+      {
+       "ts": "1:03",
+       "legenda": "Oprah; 'And that's when she taught me this'",
+       "arquivo": "b03_oprah_when_she_taught_me_00-01-03.jpg"
+      },
+      {
+       "ts": "1:05",
+       "legenda": "Oprah na bancada com a caixa de bicarbonato e o copo; 'A simple baking soda recipe'",
+       "arquivo": "b03_oprah_bancada_simple_baking_soda_00-01-05.jpg"
+      },
+      {
+       "ts": "1:09",
+       "legenda": "Oprah; 'and two ingredients already in your pantry'",
+       "arquivo": "b03_oprah_two_ingredients_pantry_00-01-09.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "OPRAH WINFREY (avatar, blusa branca, cozinha com bicarbonato Arm & Hammer)",
+       "en": "That's when America's leading authority on weight loss, Dr. Ania Jastreboff, sat me down and explained something no one had ever told me. That my body already makes the hormones those drugs replace, GLP-1 and GIP, on its own. You just have to wake them back up. And that's when she taught me this. A simple baking soda recipe mixed with water and 2 ingredients already in your pantry.",
+       "pt": "Foi aí que a maior autoridade dos Estados Unidos em emagrecimento, a Dra. Ania Jastreboff, sentou comigo e me explicou uma coisa que ninguém nunca tinha me dito. Que o meu corpo já produz sozinho os hormônios que esses remédios substituem, o GLP-1 e o GIP. Você só precisa acordá-los de novo. E foi aí que ela me ensinou isto. Uma receita simples de bicarbonato misturado com água e 2 ingredientes que já estão na sua despensa."
+      }
+     ]
+    },
+    {
+     "inicio": "1:11",
+     "fim": "1:31",
+     "prints": [
+      {
+       "ts": "1:11",
+       "legenda": "Mulher bebendo com intestino verde desenhado no suéter; 'It works by cleaning out'",
+       "arquivo": "b03_mulher_bebendo_intestino_verde_00-01-11.jpg"
+      },
+      {
+       "ts": "1:13",
+       "legenda": "Intestino marrom (acúmulo tóxico); 'years of toxic buildup in your gut'",
+       "arquivo": "b03_intestino_toxic_buildup_00-01-13.jpg"
+      },
+      {
+       "ts": "1:15",
+       "legenda": "Intestino rosa (limpo)",
+       "arquivo": "b03_intestino_rosa_limpo_00-01-15.jpg"
+      },
+      {
+       "ts": "1:17",
+       "legenda": "Oprah; 'the same buildup blocking your fat-burning hormones'",
+       "arquivo": "b03_oprah_blocking_fat_burning_00-01-17.jpg"
+      },
+      {
+       "ts": "1:21",
+       "legenda": "Caneta de Ozempic na mão; 'So instead of injecting synthetic hormones from the outside'",
+       "arquivo": "b03_caneta_ozempic_injecting_00-01-21.jpg"
+      },
+      {
+       "ts": "1:25",
+       "legenda": "Intestino com GLP-1 em azul; 'this recipe wakes up the real ones'",
+       "arquivo": "b03_intestino_glp1_wakes_up_00-01-25.jpg"
+      },
+      {
+       "ts": "1:28",
+       "legenda": "Intestino com GLP-1; 'from the inside'",
+       "arquivo": "b03_intestino_from_the_inside_00-01-28.jpg"
+      },
+      {
+       "ts": "1:29",
+       "legenda": "Mão de luva despejando pó no copo; 'No thousand-dollar prescriptions'",
+       "arquivo": "b03_luva_po_no_1000_prescriptions_00-01-29.jpg"
+      },
+      {
+       "ts": "1:31",
+       "legenda": "Copo sendo mexido; 'No side effects'",
+       "arquivo": "b03_copo_mexendo_no_side_effects_00-01-31.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "OPRAH WINFREY (avatar, blusa branca, cozinha com bicarbonato Arm & Hammer)",
+       "en": "It works by cleaning out years of toxic buildup in your gut, the same buildup blocking your fat-burning hormones from working in the first place. So instead of injecting synthetic hormones from the outside, this recipe wakes up the real ones from the inside. No $1,000 prescriptions, no side effects.",
+       "pt": "Ela funciona limpando anos de acúmulo tóxico no seu intestino, o mesmo acúmulo que impede os seus hormônios de queima de gordura de funcionarem, para começo de conversa. Então, em vez de injetar hormônios sintéticos de fora para dentro, esta receita acorda os verdadeiros de dentro para fora. Sem receitas de $1.000, sem efeitos colaterais."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "titulo": "A PROVA: de 237 para 181 libras, do tamanho 18 ao 10, aos 72 anos, sem rebote",
+   "inicio": "1:32",
+   "fim": "1:59",
+   "mini": [
+    {
+     "inicio": "1:32",
+     "fim": "1:59",
+     "prints": [
+      {
+       "ts": "1:33",
+       "legenda": "Oprah; 'After just 45 days every morning'",
+       "arquivo": "b04_oprah_after_45_days_00-01-33.jpg"
+      },
+      {
+       "ts": "1:36",
+       "legenda": "Oprah de magenta (mais gorda); 'I went from two hundred and thirty-seven pounds down'",
+       "arquivo": "b04_oprah_magenta_237_00-01-36.jpg"
+      },
+      {
+       "ts": "1:39",
+       "legenda": "Oprah de verde no tapete vermelho; 'to one eighty-one'",
+       "arquivo": "b04_oprah_verde_181_00-01-39.jpg"
+      },
+      {
+       "ts": "1:41",
+       "legenda": "Oprah de amarelo (Hollywood Reporter); 'My size 18 clothes?'",
+       "arquivo": "b04_oprah_amarelo_size_18_00-01-41.jpg"
+      },
+      {
+       "ts": "1:43",
+       "legenda": "Oprah de suéter listrado em palco; 'I had to give them all away'",
+       "arquivo": "b04_oprah_listrado_give_them_away_00-01-43.jpg"
+      },
+      {
+       "ts": "1:45",
+       "legenda": "Oprah; 'I'm back in a size 10'",
+       "arquivo": "b04_oprah_back_in_size_10_00-01-45.jpg"
+      },
+      {
+       "ts": "1:47",
+       "legenda": "Oprah na bancada; 'But the best part?'",
+       "arquivo": "b04_oprah_but_the_best_part_00-01-47.jpg"
+      },
+      {
+       "ts": "1:49",
+       "legenda": "Oprah; 'not a single pound came back'",
+       "arquivo": "b04_oprah_not_a_single_pound_00-01-49.jpg"
+      },
+      {
+       "ts": "1:52",
+       "legenda": "Oprah em P&B com microfone; 'I spent 40 years fighting my body'",
+       "arquivo": "b04_oprah_pb_40_years_fighting_00-01-52.jpg"
+      },
+      {
+       "ts": "1:55",
+       "legenda": "Oprah de vestido roxo de paetês; 'And here I am at 72, in the best shape of my life'",
+       "arquivo": "b04_oprah_roxo_paetes_at_72_00-01-55.jpg"
+      },
+      {
+       "ts": "1:59",
+       "legenda": "Oprah; 'That's why I'm sharing this'",
+       "arquivo": "b04_oprah_im_sharing_this_00-01-59.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "OPRAH WINFREY (avatar, blusa branca, cozinha com bicarbonato Arm & Hammer)",
+       "en": "After just 45 days drinking it every morning, I went from 237 pounds down to 181. My size 18 clothes? I had to give them all away. I'm back in a size 10. But the best part? Unlike the injection, not a single pound came back. I spent 40 years fighting my body, and here I am at 72, in the best shape of my life. That's why I'm sharing this.",
+       "pt": "Depois de só 45 dias tomando toda manhã, eu fui de 237 libras para 181. As minhas roupas tamanho 18? Tive que dar todas. Eu voltei a vestir tamanho 10. Mas a melhor parte? Diferente da injeção, nem uma única libra voltou. Eu passei 40 anos brigando com o meu corpo, e aqui estou eu, aos 72, na melhor forma da minha vida. É por isso que estou compartilhando isto."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "titulo": "CELEBRIDADES E O TODAY: o segredo da elite de Hollywood e a receita revelada ao vivo",
+   "inicio": "2:00",
+   "fim": "2:31",
+   "mini": [
+    {
+     "inicio": "2:00",
+     "fim": "2:31",
+     "prints": [
+      {
+       "ts": "2:00",
+       "legenda": "Mulher de vestido de couro preto no tapete vermelho; 'The women you see on red carpets'",
+       "arquivo": "b05_tapete_vermelho_the_women_00-02-00.jpg"
+      },
+      {
+       "ts": "2:03",
+       "legenda": "Mulher no tapete vermelho; 'the ones who suddenly look 20 years younger?'",
+       "arquivo": "b05_tapete_20_years_younger_00-02-03.jpg"
+      },
+      {
+       "ts": "2:05",
+       "legenda": "Kelly Clarkson (avatar) no sofá; 'A lot of them aren't on Ozempic anymore. They're on this.'",
+       "arquivo": "b05_kelly_clarkson_not_on_ozempic_00-02-05.jpg"
+      },
+      {
+       "ts": "2:08",
+       "legenda": "Oprah na bancada; 'For over a year, this recipe was a privilege'",
+       "arquivo": "b05_oprah_for_over_a_year_00-02-08.jpg"
+      },
+      {
+       "ts": "2:12",
+       "legenda": "Oprah; 'reserved for Hollywood's elite. Nobody else.'",
+       "arquivo": "b05_oprah_hollywoods_elite_00-02-12.jpg"
+      },
+      {
+       "ts": "2:16",
+       "legenda": "Oprah; 'watching women blame themselves for something that was never their fault'",
+       "arquivo": "b05_oprah_blame_themselves_00-02-16.jpg"
+      },
+      {
+       "ts": "2:20",
+       "legenda": "Estúdio do Today ('Jenna & Sheinelle') com Oprah e a Dra. Ania no sofá; 'So I went on Today with Dr. Ania'",
+       "arquivo": "b05_today_jenna_sheinelle_oprah_ania_00-02-20.jpg"
+      },
+      {
+       "ts": "2:23",
+       "legenda": "Estúdio do Today; 'and we broke down the whole recipe on live TV'",
+       "arquivo": "b05_today_whole_recipe_live_tv_00-02-23.jpg"
+      },
+      {
+       "ts": "2:26",
+       "legenda": "Dra. Ania de jaleco branco preparando o shot com pote 'BAKING SODA'; 'make this baking soda shot at home'",
+       "arquivo": "b05_ania_jaleco_preparando_shot_00-02-26.jpg"
+      },
+      {
+       "ts": "2:29",
+       "legenda": "Caixa Arm & Hammer e tigela verde; 'using ingredients'",
+       "arquivo": "b05_caixa_arm_hammer_tigela_00-02-29.jpg"
+      },
+      {
+       "ts": "2:30",
+       "legenda": "Tigela com bicarbonato; 'that cost you less than a dollar a day'",
+       "arquivo": "b05_tigela_less_than_a_dollar_00-02-30.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "OPRAH WINFREY (avatar, blusa branca, cozinha com bicarbonato Arm & Hammer)",
+       "en": "The women you see on red carpets, the ones who suddenly look 20 years younger? A lot of them aren't on Ozempic anymore. They're on this. For over a year, this recipe was a privilege reserved for Hollywood's elite. Nobody else. But I'm done watching women blame themselves for something that was never their fault. So I went on Today with Dr. Ania, and we broke down the whole recipe on live TV, exactly how to make this baking soda shot at home using ingredients that cost you less than a dollar a day.",
+       "pt": "As mulheres que você vê nos tapetes vermelhos, aquelas que de repente parecem 20 anos mais jovens? Muitas delas não estão mais no Ozempic. Elas estão nisto. Por mais de um ano, esta receita foi um privilégio reservado à elite de Hollywood. Ninguém mais. Mas eu cansei de ver mulheres se culpando por algo que nunca foi culpa delas. Então eu fui ao Today com a Dra. Ania, e nós destrinchamos a receita inteira ao vivo na TV, exatamente como fazer este shot de bicarbonato em casa usando ingredientes que custam menos de um dólar por dia."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "titulo": "URGÊNCIA: 'você teve sorte', Big Pharma e os $50 bilhões, o vídeo derrubado 3 vezes",
+   "inicio": "2:32",
+   "fim": "2:56",
+   "mini": [
+    {
+     "inicio": "2:32",
+     "fim": "2:56",
+     "prints": [
+      {
+       "ts": "2:32",
+       "legenda": "Oprah; 'If this video is showing up for you right now'",
+       "arquivo": "b06_oprah_if_this_video_00-02-32.jpg"
+      },
+      {
+       "ts": "2:35",
+       "legenda": "Oprah; 'you got lucky'",
+       "arquivo": "b06_oprah_you_got_lucky_00-02-35.jpg"
+      },
+      {
+       "ts": "2:36",
+       "legenda": "Telejornal: apresentador com 'GLOBAL MARKET AT $150BN IN 2035'; 'Big Pharma is making fifty billion dollars a year'",
+       "arquivo": "b06_jornal_big_pharma_150bn_00-02-36.jpg"
+      },
+      {
+       "ts": "2:40",
+       "legenda": "Caixa de Mounjaro na mão; 'loss injections'",
+       "arquivo": "b06_caixa_mounjaro_injections_00-02-40.jpg"
+      },
+      {
+       "ts": "2:41",
+       "legenda": "Colher de bicarbonato no copo d'água; 'A natural recipe that costs less than a dollar'",
+       "arquivo": "b06_copo_natural_recipe_00-02-41.jpg"
+      },
+      {
+       "ts": "2:44",
+       "legenda": "Mulher antes e depois (camiseta vinho); 'better than their drugs?'",
+       "arquivo": "b06_antes_depois_better_than_drugs_00-02-44.jpg"
+      },
+      {
+       "ts": "2:46",
+       "legenda": "Oprah; 'That's bad for business'",
+       "arquivo": "b06_oprah_bad_for_business_00-02-46.jpg"
+      },
+      {
+       "ts": "2:49",
+       "legenda": "Oprah; 'They've already tried to take this video down three times this week alone'",
+       "arquivo": "b06_oprah_take_this_video_down_00-02-49.jpg"
+      },
+      {
+       "ts": "2:52",
+       "legenda": "Oprah; 'So watch it now'",
+       "arquivo": "b06_oprah_watch_it_now_00-02-52.jpg"
+      },
+      {
+       "ts": "2:54",
+       "legenda": "Oprah; 'before they shut it down for good'",
+       "arquivo": "b06_oprah_before_they_shut_00-02-54.jpg"
+      },
+      {
+       "ts": "2:56",
+       "legenda": "Estúdio 'OPRAH' / 'Jenna & Sheinelle' (2:56, início do clipe do Today)",
+       "arquivo": "b06_estudio_oprah_jenna_sheinelle_00-02-56.jpg"
+      }
+     ],
+     "falas": [
+      {
+       "falante": "OPRAH WINFREY (avatar, blusa branca, cozinha com bicarbonato Arm & Hammer)",
+       "en": "If this video is showing up for you right now, you got lucky. Big Pharma is making $50 billion a year on weight loss injections. A natural recipe that costs less than a dollar and works better than their drugs? That's bad for business. They've already tried to take this video down 3 times this week alone. So, watch it now, before they shut it down for good.",
+       "pt": "Se este vídeo está aparecendo para você agora, você teve sorte. A Big Pharma está faturando $50 bilhões por ano com injeções para emagrecer. Uma receita natural que custa menos de um dólar e funciona melhor do que os remédios deles? Isso é ruim para os negócios. Eles já tentaram derrubar este vídeo 3 vezes só nesta semana. Então assista agora, antes que eles tirem do ar de vez."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
