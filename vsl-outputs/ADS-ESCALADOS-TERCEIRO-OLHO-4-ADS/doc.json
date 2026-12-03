@@ -1,0 +1,1080 @@
+{
+ "titulo": "ADS ESCALADOS — Terceiro olho (4 anúncios) — Transcrição EN + Tradução PT-BR + Prints",
+ "fonte": "Fonte: 4 vídeos do Drive, verticais 9:16, cerca de 2:03 cada: AD 01 'AD ESCALADO 05', AD 02 'AD ESCALADO NOVO 03', AD 03 'AD ESCALADO NOVO 02', AD 04 'AD ESCALADO NOVO'. Transcrição: AssemblyAI (speaker labels), falantes conferidos pelos frames. Tradução fiel: nomes, valores e referências mantidos como falados. ADs 01, 02 e 03 têm o MESMO corpo a partir de ~0:08 (podcast com apresentador de camisa polo preta e entrevistador de cabelo cacheado: manuscritos de 3.000 anos, a pineal como terceiro olho, a estátua de 4 metros do Vaticano, 1% controla bancos e mídia, o truque com os dedos vazado dos Arquivos Secretos em 2019, 77.000 pessoas, $97 grátis por 2 horas, removido 5 vezes) e só trocam o gancho: AD 01 'o Vaticano está silenciando quem mostra o ritual do Rei Salomão' (tela dividida com homem de óculos reagindo); AD 02 'este truque bíblico vazou dos Arquivos Secretos do Vaticano… em até 2 minutos' (rabino fazendo triângulo com os dedos e olho cósmico); AD 03 'todos precisam descalcificar a pineal' (lettering 'JOE DISPENZA REVEALED THE FASTEST WAY TO OPEN THE THIRD EYE.'). AD 04 tem roteiro próprio, formato 'clipe banido': um âncora apresenta o vídeo em que 'o Gates' invade a entrevista de um neurocientista (avatar, camiseta cinza; aparenta ser o mesmo rosto do Joe Dispenza do AD 03), que conta o ritual de 15 segundos dos manuscritos judaicos, os Rockefeller e Rothschild, o rabino em Israel, 77.000 pessoas, 900.000 alcançados e derrubado 5 vezes.",
+ "nota_prints": "Minutagens: cada trecho traz o [m:ss] em que começa. Prints: frames dos momentos em que muda a cena, o lettering ou aparece o B-roll, com legenda descrevendo a imagem e o texto queimado no vídeo, nomeados adNN_descricao_HH-MM-SS.jpg na pasta frames/. Correções de ASR: AD 01, 'ancient civilizations called The Vatican has hidden' completado com 'the third eye' (legenda em 0:32) e tropeço de edição em 1:35 normalizado ('donated part of the unexpected amounts of money'); AD 04, removidos os 'um/uh' de 1:05; 'he and powerful people in a circle' mantido como falado.",
+ "falantes": [
+  "APRESENTADOR (avatar, camisa polo preta, podcast)",
+  "ENTREVISTADOR (cabelo cacheado, microfone 'F')",
+  "ÂNCORA DE TELEJORNAL (avatar, terno escuro)",
+  "NEUROCIENTISTA (avatar, camiseta cinza, podcast com planta ao fundo)",
+  "ENTREVISTADOR (cabelo escuro, camisa preta)"
+ ],
+ "blocos": [
+  {
+   "n": 1,
+   "titulo": "AD 01 — AD ESCALADO 05 (2:03) — Ritual do Rei Salomão: o Vaticano silencia quem mostra o truque bíblico que abre o terceiro olho",
+   "inicio": "0:00",
+   "fim": "2:02",
+   "falas": [
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "0:00",
+     "en": "The Vatican is silencing anyone who tries to show this King Solomon's ritual that activates the third eye instantly, but today I'm going to show it anyway. It's time for every American to awaken their third eye. While the Vatican tries to silence me, I'm going to show for the last time this biblical trick with the fingers that awakens this brain structure in just a few seconds.",
+     "pt": "O Vaticano está silenciando qualquer um que tente mostrar este ritual do Rei Salomão que ativa o terceiro olho instantaneamente, mas hoje eu vou mostrar mesmo assim. Está na hora de todo americano despertar o seu terceiro olho. Enquanto o Vaticano tenta me silenciar, eu vou mostrar pela última vez este truque bíblico com os dedos que desperta esta estrutura do cérebro em poucos segundos."
+    },
+    {
+     "falante": "ENTREVISTADOR (cabelo cacheado, microfone 'F')",
+     "ts": "0:19",
+     "en": "Why has this never been made public?",
+     "pt": "Por que isso nunca foi divulgado?"
+    },
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "0:21",
+     "en": "This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. The Vatican has hidden this all this time while building a 4-meter statue to symbolize this gland.",
+     "pt": "Este ritual está descrito em manuscritos sagrados com mais de 3.000 anos. Ele desperta esta glândula, que os cientistas chamam de pineal e as civilizações antigas chamavam de terceiro olho. O Vaticano escondeu isso todo esse tempo enquanto construía uma estátua de 4 metros para simbolizar esta glândula."
+    },
+    {
+     "falante": "ENTREVISTADOR (cabelo cacheado, microfone 'F')",
+     "ts": "0:37",
+     "en": "I've never heard about this at school or on television.",
+     "pt": "Eu nunca ouvi falar disso na escola nem na televisão."
+    },
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "0:40",
+     "en": "And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked. When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us.",
+     "pt": "E não é coincidência demais que a glândula responsável pelas habilidades espirituais mais fortes seja justamente aquela que você nunca foi ensinado a despertar? Se você fecha os olhos e vê só escuridão, é porque o seu olho interior está fechado e travado. Quando ele está aberto, coisas impossíveis se tornam possíveis, e uma energia de intuição de cura, manifestação e lei da atração começa a tomar conta de você automaticamente. Só 1% das pessoas tem este olho interior aberto. São elas que controlam os bancos, a mídia, a economia e a maioria de nós."
+    },
+    {
+     "falante": "ENTREVISTADOR (cabelo cacheado, microfone 'F')",
+     "ts": "1:08",
+     "en": "And how do you activate this eye?",
+     "pt": "E como se ativa este olho?"
+    },
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "1:10",
+     "en": "All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick. This short video is available through the Learn More button below. I charge $97 for each viewing, but now, after thousands of people donated part of the unexpected amounts of money they received after activating their third eye with this trick, I'm making this video free for the next 2 hours. Video platforms have deleted this content more than 5 times in the last week under an order linked to the Vatican, claiming unauthorized knowledge.",
+     "pt": "Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu terceiro olho vai se abrir bem no centro do seu crânio. Isso vazou na exposição dos Arquivos Secretos do Vaticano em 2019. Mais de 77.000 pessoas já despertaram com ele depois que eu soltei um vídeo mostrando cada passo deste truque. Este vídeo curto está disponível no botão Saiba Mais abaixo. Eu cobro $97 por cada visualização, mas agora, depois que milhares de pessoas doaram parte das quantias inesperadas de dinheiro que receberam depois de ativar o terceiro olho com este truque, estou liberando este vídeo de graça pelas próximas 2 horas. As plataformas de vídeo apagaram este conteúdo mais de 5 vezes na última semana, sob uma ordem ligada ao Vaticano, alegando conhecimento não autorizado."
+    },
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "1:49",
+     "en": "And the next removal could be permanent. That's why I advise you to stop whatever you're doing and click the Learn More button below now to watch this video before it disappears. They don't want you to discover it, but it only takes 15 seconds for your third eye to awaken.",
+     "pt": "E a próxima remoção pode ser permanente. Por isso eu te aconselho a parar o que estiver fazendo e clicar agora no botão Saiba Mais abaixo para assistir a este vídeo antes que ele desapareça. Eles não querem que você descubra, mas leva só 15 segundos para o seu terceiro olho despertar."
+    }
+   ],
+   "prints": [
+    {
+     "ts": "0:00",
+     "legenda": "Abertura (gancho do AD 01): tela dividida, apresentador (camisa polo preta) em cima e homem de óculos com a mão no queixo embaixo; legenda 'the Vatican is'",
+     "arquivo": "ad01_split_apresentador_homem_oculos_00-00-00.jpg"
+    },
+    {
+     "ts": "0:01",
+     "legenda": "Apresentador com flare de luz; 'silencing anyone who'",
+     "arquivo": "ad01_apresentador_flare_silencing_00-00-01.jpg"
+    },
+    {
+     "ts": "0:02",
+     "legenda": "Relevo assírio com as mãos (sobre o homem de óculos); 'silencing anyone who… this'",
+     "arquivo": "ad01_relevo_assirio_maos_00-00-02.jpg"
+    },
+    {
+     "ts": "0:04",
+     "legenda": "A pinha gigante do Vaticano (Pigna); 'King Solomon's ritual that activates the third eye instantly'",
+     "arquivo": "ad01_pinha_vaticano_king_solomon_00-00-04.jpg"
+    },
+    {
+     "ts": "0:07",
+     "legenda": "Corte do cérebro em escala de cinza; 'gonna show it'",
+     "arquivo": "ad01_corte_cerebro_gonna_show_00-00-07.jpg"
+    },
+    {
+     "ts": "0:08",
+     "legenda": "Apresentador no podcast (fundo laranja, microfone); 'it's time for every American to awaken their third…'",
+     "arquivo": "ad01_apresentador_podcast_its_time_00-00-08.jpg"
+    },
+    {
+     "ts": "0:11",
+     "legenda": "Vista aérea da Praça de São Pedro; 'while the Vatican tries to silence me'",
+     "arquivo": "ad01_vaticano_aereo_00-00-11.jpg"
+    },
+    {
+     "ts": "0:14",
+     "legenda": "Apresentador; 'for the last… this biblical trick'",
+     "arquivo": "ad01_apresentador_biblical_trick_00-00-14.jpg"
+    },
+    {
+     "ts": "0:16",
+     "legenda": "Cérebro em raio X girando; 'with the fingers that awakens this…'",
+     "arquivo": "ad01_cerebro_raio_x_fingers_00-00-16.jpg"
+    },
+    {
+     "ts": "0:19",
+     "legenda": "Entrevistador (cabelo cacheado, microfone com logo 'F'); 'why has this never been made public?'",
+     "arquivo": "ad01_entrevistador_why_has_this_00-00-19.jpg"
+    },
+    {
+     "ts": "0:23",
+     "legenda": "Apresentador com B-roll de livro antigo com estrela; 'described in sacred…'",
+     "arquivo": "ad01_apresentador_livro_sagrado_00-00-23.jpg"
+    },
+    {
+     "ts": "0:24",
+     "legenda": "Apresentador com manuscrito dourado; 'that are more than 3,000 years'",
+     "arquivo": "ad01_apresentador_manuscrito_dourado_00-00-24.jpg"
+    },
+    {
+     "ts": "0:26",
+     "legenda": "Ressonância do cérebro; 'it awakens this'",
+     "arquivo": "ad01_ressonancia_cerebro_awakens_00-00-26.jpg"
+    },
+    {
+     "ts": "0:29",
+     "legenda": "Pineal ilustrada como pinha no cérebro; 'call the pineal'",
+     "arquivo": "ad01_pineal_pinha_scientists_00-00-29.jpg"
+    },
+    {
+     "ts": "0:31",
+     "legenda": "Pineal entre células; 'and ancient civilizations… called the third'",
+     "arquivo": "ad01_pineal_civilizations_00-00-31.jpg"
+    },
+    {
+     "ts": "0:34",
+     "legenda": "Fonte do Pátio da Pinha; 'this time'",
+     "arquivo": "ad01_fonte_vaticano_this_time_00-00-34.jpg"
+    },
+    {
+     "ts": "0:36",
+     "legenda": "Pinha de bronze no Vaticano; 'four meter statue… gland'",
+     "arquivo": "ad01_pinha_four_meter_statue_00-00-36.jpg"
+    },
+    {
+     "ts": "0:38",
+     "legenda": "Entrevistador; 'I've never heard… school or on television'",
+     "arquivo": "ad01_entrevistador_never_heard_00-00-38.jpg"
+    },
+    {
+     "ts": "0:42",
+     "legenda": "Apresentador; 'too much of… a coincidence that the gland'",
+     "arquivo": "ad01_apresentador_coincidence_00-00-42.jpg"
+    },
+    {
+     "ts": "0:46",
+     "legenda": "Apresentador; 'strongest spiritual abilities'",
+     "arquivo": "ad01_apresentador_spiritual_abilities_00-00-46.jpg"
+    },
+    {
+     "ts": "0:51",
+     "legenda": "Rosto azul com o terceiro olho brilhando; 'inner eye is closed and locked'",
+     "arquivo": "ad01_rosto_azul_olho_interior_00-00-51.jpg"
+    },
+    {
+     "ts": "0:53",
+     "legenda": "Terceiro olho em vórtice roxo; 'closed and locked'",
+     "arquivo": "ad01_terceiro_olho_vortex_00-00-53.jpg"
+    },
+    {
+     "ts": "0:55",
+     "legenda": "Apresentador; 'impossible things become possible'",
+     "arquivo": "ad01_apresentador_impossible_things_00-00-55.jpg"
+    },
+    {
+     "ts": "0:57",
+     "legenda": "Mulher meditando diante de cachoeira; 'intuition manifestation and law of…'",
+     "arquivo": "ad01_meditacao_cachoeira_00-00-57.jpg"
+    },
+    {
+     "ts": "1:02",
+     "legenda": "Apresentador; 'Only 1% of people have this inner eye open'",
+     "arquivo": "ad01_apresentador_only_1_percent_00-01-02.jpg"
+    },
+    {
+     "ts": "1:05",
+     "legenda": "Prédios espelhados de bancos; 'ones who control… the banks… economy'",
+     "arquivo": "ad01_predios_bancos_00-01-05.jpg"
+    },
+    {
+     "ts": "1:09",
+     "legenda": "Entrevistador; 'and how… this eye'",
+     "arquivo": "ad01_entrevistador_how_this_eye_00-01-09.jpg"
+    },
+    {
+     "ts": "1:11",
+     "legenda": "Tela dividida: apresentador e mulher com os dedos na testa; 'all you have to do is'",
+     "arquivo": "ad01_split_mulher_dedos_testa_00-01-11.jpg"
+    },
+    {
+     "ts": "1:12",
+     "legenda": "Mulher de olhos fechados com dedos na testa; 'perform this biblical… with your fingers'",
+     "arquivo": "ad01_mulher_olhos_fechados_fingers_00-01-12.jpg"
+    },
+    {
+     "ts": "1:14",
+     "legenda": "Homem careca pressionando o ponto entre as sobrancelhas; 'eye will open… center of your'",
+     "arquivo": "ad01_homem_careca_dedos_nariz_00-01-14.jpg"
+    },
+    {
+     "ts": "1:16",
+     "legenda": "Corredor de estantes de arquivo; 'this was leaked in the Vatican Secret Archives exhibition'",
+     "arquivo": "ad01_arquivo_estantes_leaked_00-01-16.jpg"
+    },
+    {
+     "ts": "1:21",
+     "legenda": "Apresentador; 'in 2019'",
+     "arquivo": "ad01_apresentador_in_2019_00-01-21.jpg"
+    },
+    {
+     "ts": "1:22",
+     "legenda": "Apresentador; 'more than 77,000 people have already awakened with it'",
+     "arquivo": "ad01_apresentador_77000_00-01-22.jpg"
+    },
+    {
+     "ts": "1:25",
+     "legenda": "Homem de camisa azul com frasco âmbar e dedos na testa; 'after I released… showing every step of this trick'",
+     "arquivo": "ad01_homem_azul_frasco_testa_00-01-25.jpg"
+    },
+    {
+     "ts": "1:28",
+     "legenda": "Apresentador; 'this short video… through the learn more button below'",
+     "arquivo": "ad01_apresentador_short_video_00-01-28.jpg"
+    },
+    {
+     "ts": "1:31",
+     "legenda": "Apresentador com seta amarela para baixo; 'I charge $97 for each viewing'",
+     "arquivo": "ad01_apresentador_97_seta_00-01-31.jpg"
+    },
+    {
+     "ts": "1:40",
+     "legenda": "Apresentador com seta; 'video free for the next two'",
+     "arquivo": "ad01_apresentador_free_two_hours_00-01-40.jpg"
+    },
+    {
+     "ts": "1:43",
+     "legenda": "Apresentador; 'video platforms have deleted this content more than five times'",
+     "arquivo": "ad01_apresentador_deleted_content_00-01-43.jpg"
+    },
+    {
+     "ts": "1:46",
+     "legenda": "Pinha do Vaticano; 'under an order… Vatican… claiming unauthorized knowledge'",
+     "arquivo": "ad01_pinha_under_an_order_00-01-46.jpg"
+    },
+    {
+     "ts": "1:50",
+     "legenda": "Apresentador; 'removal could be' (permanent)",
+     "arquivo": "ad01_apresentador_removal_permanent_00-01-50.jpg"
+    },
+    {
+     "ts": "1:54",
+     "legenda": "Apresentador com seta amarela; 'and click the learn more button'",
+     "arquivo": "ad01_apresentador_learn_more_seta_00-01-54.jpg"
+    },
+    {
+     "ts": "1:58",
+     "legenda": "Apresentador; 'disappears'",
+     "arquivo": "ad01_apresentador_disappears_00-01-58.jpg"
+    },
+    {
+     "ts": "2:01",
+     "legenda": "Apresentador; 'takes 15 seconds for your third' (CTA final)",
+     "arquivo": "ad01_apresentador_15_seconds_00-02-01.jpg"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "AD 02 — AD ESCALADO NOVO 03 (2:04) — O truque bíblico vazado dos Arquivos Secretos do Vaticano que abre o terceiro olho em até 2 minutos",
+   "inicio": "0:00",
+   "fim": "2:03",
+   "falas": [
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "0:00",
+     "en": "This biblical trick recently leaked from the Vatican Secret Archives, and it is capable of opening anyone's third eye in up to 2 minutes. It's time for every American to awaken their third eye. While the Vatican tries to silence me, I'm going to show for the last time this biblical trick with the fingers that awakens this brain structure in just a few seconds.",
+     "pt": "Este truque bíblico vazou recentemente dos Arquivos Secretos do Vaticano, e é capaz de abrir o terceiro olho de qualquer pessoa em até 2 minutos. Está na hora de todo americano despertar o seu terceiro olho. Enquanto o Vaticano tenta me silenciar, eu vou mostrar pela última vez este truque bíblico com os dedos que desperta esta estrutura do cérebro em poucos segundos."
+    },
+    {
+     "falante": "ENTREVISTADOR (cabelo cacheado, microfone 'F')",
+     "ts": "0:19",
+     "en": "Why has this never been made public?",
+     "pt": "Por que isso nunca foi divulgado?"
+    },
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "0:22",
+     "en": "This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. The Vatican has hidden this all this time while building a 4-meter statue to symbolize this gland.",
+     "pt": "Este ritual está descrito em manuscritos sagrados com mais de 3.000 anos. Ele desperta esta glândula, que os cientistas chamam de pineal e as civilizações antigas chamavam de terceiro olho. O Vaticano escondeu isso todo esse tempo enquanto construía uma estátua de 4 metros para simbolizar esta glândula."
+    },
+    {
+     "falante": "ENTREVISTADOR (cabelo cacheado, microfone 'F')",
+     "ts": "0:38",
+     "en": "I've never heard about this at school or on television.",
+     "pt": "Eu nunca ouvi falar disso na escola nem na televisão."
+    },
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "0:40",
+     "en": "And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked. When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us.",
+     "pt": "E não é coincidência demais que a glândula responsável pelas habilidades espirituais mais fortes seja justamente aquela que você nunca foi ensinado a despertar? Se você fecha os olhos e vê só escuridão, é porque o seu olho interior está fechado e travado. Quando ele está aberto, coisas impossíveis se tornam possíveis, e uma energia de intuição de cura, manifestação e lei da atração começa a tomar conta de você automaticamente. Só 1% das pessoas tem este olho interior aberto. São elas que controlam os bancos, a mídia, a economia e a maioria de nós."
+    },
+    {
+     "falante": "ENTREVISTADOR (cabelo cacheado, microfone 'F')",
+     "ts": "1:09",
+     "en": "And how do you activate this eye?",
+     "pt": "E como se ativa este olho?"
+    },
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "1:11",
+     "en": "All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick. This short video is available through the Learn More button below. I charge $97 for each viewing, but now, after thousands of people donated part of the unexpected amounts of money they received after activating their third eye with this trick, I'm making this video free for the next 2 hours. Video platforms have deleted this content more than 5 times in the last week under an order linked to the Vatican, claiming unauthorized knowledge.",
+     "pt": "Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu terceiro olho vai se abrir bem no centro do seu crânio. Isso vazou na exposição dos Arquivos Secretos do Vaticano em 2019. Mais de 77.000 pessoas já despertaram com ele depois que eu soltei um vídeo mostrando cada passo deste truque. Este vídeo curto está disponível no botão Saiba Mais abaixo. Eu cobro $97 por cada visualização, mas agora, depois que milhares de pessoas doaram parte das quantias inesperadas de dinheiro que receberam depois de ativar o terceiro olho com este truque, estou liberando este vídeo de graça pelas próximas 2 horas. As plataformas de vídeo apagaram este conteúdo mais de 5 vezes na última semana, sob uma ordem ligada ao Vaticano, alegando conhecimento não autorizado."
+    },
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "1:49",
+     "en": "And the next removal could be permanent. That's why I advise you to stop whatever you're doing and click the Learn More button below now to watch this video before it disappears. They don't want you to discover it, but it only takes 15 seconds for your third eye to awaken.",
+     "pt": "E a próxima remoção pode ser permanente. Por isso eu te aconselho a parar o que estiver fazendo e clicar agora no botão Saiba Mais abaixo para assistir a este vídeo antes que ele desapareça. Eles não querem que você descubra, mas leva só 15 segundos para o seu terceiro olho despertar."
+    }
+   ],
+   "prints": [
+    {
+     "ts": "0:00",
+     "legenda": "Abertura (gancho do AD 02): homem de barba branca e chapéu fazendo um triângulo com os dedos diante de caracteres hebraicos, apresentador no canto; 'this biblical trick'",
+     "arquivo": "ad02_rabino_triangulo_dedos_00-00-00.jpg"
+    },
+    {
+     "ts": "0:02",
+     "legenda": "Mesmo plano, estátuas e ouro ao fundo; 'the Vatican secret… archives'",
+     "arquivo": "ad02_rabino_vatican_secret_00-00-02.jpg"
+    },
+    {
+     "ts": "0:05",
+     "legenda": "Olho cósmico gigante com raio de luz (apresentador no canto); 'capable of opening… anyone's third eye'",
+     "arquivo": "ad02_olho_cosmico_capable_00-00-05.jpg"
+    },
+    {
+     "ts": "0:07",
+     "legenda": "Olho cósmico; 'in up to' (2 minutes)",
+     "arquivo": "ad02_olho_cosmico_in_up_to_00-00-07.jpg"
+    },
+    {
+     "ts": "0:08",
+     "legenda": "Flash branco de transição",
+     "arquivo": "ad02_flash_branco_00-00-08.jpg"
+    },
+    {
+     "ts": "0:09",
+     "legenda": "Apresentador no podcast; 'every American to'",
+     "arquivo": "ad02_apresentador_every_american_00-00-09.jpg"
+    },
+    {
+     "ts": "0:11",
+     "legenda": "Vista aérea da Praça de São Pedro; 'while the Vatican'",
+     "arquivo": "ad02_vaticano_aereo_00-00-11.jpg"
+    },
+    {
+     "ts": "0:13",
+     "legenda": "Zoom borrado no Vaticano; 'tries to silence'",
+     "arquivo": "ad02_vaticano_zoom_silence_00-00-13.jpg"
+    },
+    {
+     "ts": "0:14",
+     "legenda": "Apresentador; 'I'm gonna show… this biblical trick'",
+     "arquivo": "ad02_apresentador_gonna_show_00-00-14.jpg"
+    },
+    {
+     "ts": "0:17",
+     "legenda": "Cérebro em raio X; 'with the fingers that awakens this'",
+     "arquivo": "ad02_cerebro_raio_x_fingers_00-00-17.jpg"
+    },
+    {
+     "ts": "0:20",
+     "legenda": "Entrevistador (cabelo cacheado, microfone 'F'); 'why has this never been made'",
+     "arquivo": "ad02_entrevistador_why_has_this_00-00-20.jpg"
+    },
+    {
+     "ts": "0:23",
+     "legenda": "Apresentador com livro antigo; 'described in sacred'",
+     "arquivo": "ad02_apresentador_livro_sagrado_00-00-23.jpg"
+    },
+    {
+     "ts": "0:24",
+     "legenda": "Apresentador com manuscrito dourado; 'manuscripts… than 3,000 years'",
+     "arquivo": "ad02_apresentador_manuscrito_dourado_00-00-24.jpg"
+    },
+    {
+     "ts": "0:27",
+     "legenda": "Ressonância do cérebro; 'it awakens this'",
+     "arquivo": "ad02_ressonancia_cerebro_00-00-27.jpg"
+    },
+    {
+     "ts": "0:29",
+     "legenda": "Pineal como pinha; 'call the pineal'",
+     "arquivo": "ad02_pineal_pinha_00-00-29.jpg"
+    },
+    {
+     "ts": "0:32",
+     "legenda": "Pineal entre células; 'called the third'",
+     "arquivo": "ad02_pineal_called_the_third_00-00-32.jpg"
+    },
+    {
+     "ts": "0:35",
+     "legenda": "Fonte do Pátio da Pinha; 'while building a… four meter statue'",
+     "arquivo": "ad02_fonte_vaticano_building_00-00-35.jpg"
+    },
+    {
+     "ts": "0:37",
+     "legenda": "Pinha de bronze; 'to symbolize this'",
+     "arquivo": "ad02_pinha_to_symbolize_00-00-37.jpg"
+    },
+    {
+     "ts": "0:38",
+     "legenda": "Entrevistador; 'I've never heard about this at…'",
+     "arquivo": "ad02_entrevistador_never_heard_00-00-38.jpg"
+    },
+    {
+     "ts": "0:40",
+     "legenda": "Entrevistador com transição; 'television'",
+     "arquivo": "ad02_entrevistador_television_glitch_00-00-40.jpg"
+    },
+    {
+     "ts": "0:42",
+     "legenda": "Apresentador; 'a coincidence that… the gland'",
+     "arquivo": "ad02_apresentador_coincidence_00-00-42.jpg"
+    },
+    {
+     "ts": "0:45",
+     "legenda": "Apresentador; 'strongest spiritual abilities'",
+     "arquivo": "ad02_apresentador_spiritual_abilities_00-00-45.jpg"
+    },
+    {
+     "ts": "0:51",
+     "legenda": "Rosto azul com o terceiro olho; 'see only darkness… inner eye is'",
+     "arquivo": "ad02_rosto_azul_darkness_00-00-51.jpg"
+    },
+    {
+     "ts": "0:53",
+     "legenda": "Terceiro olho em vórtice; 'closed and locked'",
+     "arquivo": "ad02_terceiro_olho_vortex_00-00-53.jpg"
+    },
+    {
+     "ts": "0:55",
+     "legenda": "Apresentador; 'impossible things become'",
+     "arquivo": "ad02_apresentador_impossible_things_00-00-55.jpg"
+    },
+    {
+     "ts": "0:57",
+     "legenda": "Mulher meditando diante de cachoeira; 'intuition manifestation and law of'",
+     "arquivo": "ad02_meditacao_cachoeira_00-00-57.jpg"
+    },
+    {
+     "ts": "1:02",
+     "legenda": "Apresentador; 'automatically'",
+     "arquivo": "ad02_apresentador_automatically_00-01-02.jpg"
+    },
+    {
+     "ts": "1:05",
+     "legenda": "Prédios de bancos; 'they are the… the banks… the media'",
+     "arquivo": "ad02_predios_bancos_00-01-05.jpg"
+    },
+    {
+     "ts": "1:09",
+     "legenda": "Entrevistador; 'us and how… this eye'",
+     "arquivo": "ad02_entrevistador_how_this_eye_00-01-09.jpg"
+    },
+    {
+     "ts": "1:11",
+     "legenda": "Tela dividida: apresentador e mulher com a mão na testa; 'all you have… perform this biblical'",
+     "arquivo": "ad02_split_mulher_dedos_testa_00-01-11.jpg"
+    },
+    {
+     "ts": "1:13",
+     "legenda": "Mulher de olhos fechados; 'with your fingers'",
+     "arquivo": "ad02_mulher_olhos_fechados_fingers_00-01-13.jpg"
+    },
+    {
+     "ts": "1:14",
+     "legenda": "Homem careca pressionando o ponto entre as sobrancelhas; 'and your third… right in the'",
+     "arquivo": "ad02_homem_careca_dedos_nariz_00-01-14.jpg"
+    },
+    {
+     "ts": "1:16",
+     "legenda": "Corredor de estantes de arquivo; 'skull… this was leaked in the Vatican Secret Archives exhibition'",
+     "arquivo": "ad02_arquivo_estantes_skull_00-01-16.jpg"
+    },
+    {
+     "ts": "1:21",
+     "legenda": "Estantes; 'in 2019'",
+     "arquivo": "ad02_arquivo_in_2019_00-01-21.jpg"
+    },
+    {
+     "ts": "1:22",
+     "legenda": "Apresentador; 'more than 77,000… awakened with it'",
+     "arquivo": "ad02_apresentador_77000_00-01-22.jpg"
+    },
+    {
+     "ts": "1:25",
+     "legenda": "Homem de camisa azul com frasco âmbar e dedos na testa; 'after I released… showing every step of this trick'",
+     "arquivo": "ad02_homem_azul_frasco_testa_00-01-25.jpg"
+    },
+    {
+     "ts": "1:28",
+     "legenda": "Apresentador; 'this short video is available… more button below'",
+     "arquivo": "ad02_apresentador_short_video_00-01-28.jpg"
+    },
+    {
+     "ts": "1:31",
+     "legenda": "Apresentador com seta amarela; 'I charge $97'",
+     "arquivo": "ad02_apresentador_97_seta_00-01-31.jpg"
+    },
+    {
+     "ts": "1:42",
+     "legenda": "Apresentador; 'video platforms have deleted this content'",
+     "arquivo": "ad02_apresentador_video_platforms_00-01-42.jpg"
+    },
+    {
+     "ts": "1:46",
+     "legenda": "Pinha do Vaticano; 'under an order linked to the… claiming unauthorized knowledge'",
+     "arquivo": "ad02_pinha_under_an_order_00-01-46.jpg"
+    },
+    {
+     "ts": "1:51",
+     "legenda": "Apresentador; 'permanent'",
+     "arquivo": "ad02_apresentador_permanent_00-01-51.jpg"
+    },
+    {
+     "ts": "1:55",
+     "legenda": "Apresentador com seta; 'learn more button below now'",
+     "arquivo": "ad02_apresentador_learn_more_seta_00-01-55.jpg"
+    },
+    {
+     "ts": "1:59",
+     "legenda": "Apresentador; 'they don't want'",
+     "arquivo": "ad02_apresentador_they_dont_want_00-01-59.jpg"
+    },
+    {
+     "ts": "2:03",
+     "legenda": "Tela preta final; 'eye to awaken'",
+     "arquivo": "ad02_tela_preta_eye_to_awaken_00-02-03.jpg"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "titulo": "AD 03 — AD ESCALADO NOVO 02 (2:04) — 'Joe Dispenza revelou o jeito mais rápido de abrir o terceiro olho': descalcificar a pineal + o mesmo corpo do Vaticano",
+   "inicio": "0:00",
+   "fim": "2:03",
+   "falas": [
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "0:00",
+     "en": "Most people still don't know this, but they all need to decalcify their pineal gland quickly. Because if your pineal gland isn't calcified, my friend, you have no idea what you're capable of. It's time for every American to awaken their third eye. While the Vatican tries to silence me, I'm going to show for the last time this biblical trick with the fingers that awakens this brain structure in just a few seconds.",
+     "pt": "A maioria das pessoas ainda não sabe disso, mas todas precisam descalcificar a glândula pineal rápido. Porque, se a sua glândula pineal não estiver calcificada, meu amigo, você não faz ideia do que é capaz. Está na hora de todo americano despertar o seu terceiro olho. Enquanto o Vaticano tenta me silenciar, eu vou mostrar pela última vez este truque bíblico com os dedos que desperta esta estrutura do cérebro em poucos segundos."
+    },
+    {
+     "falante": "ENTREVISTADOR (cabelo cacheado, microfone 'F')",
+     "ts": "0:19",
+     "en": "Why has this never been made public?",
+     "pt": "Por que isso nunca foi divulgado?"
+    },
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "0:22",
+     "en": "This ritual is described in sacred manuscripts that are more than 3,000 years old. It awakens this gland which scientists call the pineal, and ancient civilizations called the third eye. The Vatican has hidden this all this time while building a 4-meter statue to symbolize this gland.",
+     "pt": "Este ritual está descrito em manuscritos sagrados com mais de 3.000 anos. Ele desperta esta glândula, que os cientistas chamam de pineal e as civilizações antigas chamavam de terceiro olho. O Vaticano escondeu isso todo esse tempo enquanto construía uma estátua de 4 metros para simbolizar esta glândula."
+    },
+    {
+     "falante": "ENTREVISTADOR (cabelo cacheado, microfone 'F')",
+     "ts": "0:38",
+     "en": "I've never heard about this at school or on television.",
+     "pt": "Eu nunca ouvi falar disso na escola nem na televisão."
+    },
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "0:40",
+     "en": "And isn't it too much of a coincidence that the gland responsible for the strongest spiritual abilities is the one you were never taught to awaken? If you close your eyes and see only darkness, it's because your inner eye is closed and locked. When it is open, impossible things become possible, and a healing intuition, manifestation, and law of attraction energy begins to take over you automatically. Only 1% of people have this inner eye open. They are the ones who control the banks, the media, the economy, and most of us.",
+     "pt": "E não é coincidência demais que a glândula responsável pelas habilidades espirituais mais fortes seja justamente aquela que você nunca foi ensinado a despertar? Se você fecha os olhos e vê só escuridão, é porque o seu olho interior está fechado e travado. Quando ele está aberto, coisas impossíveis se tornam possíveis, e uma energia de intuição de cura, manifestação e lei da atração começa a tomar conta de você automaticamente. Só 1% das pessoas tem este olho interior aberto. São elas que controlam os bancos, a mídia, a economia e a maioria de nós."
+    },
+    {
+     "falante": "ENTREVISTADOR (cabelo cacheado, microfone 'F')",
+     "ts": "1:09",
+     "en": "And how do you activate this eye?",
+     "pt": "E como se ativa este olho?"
+    },
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "1:11",
+     "en": "All you have to do is perform this biblical trick with your fingers, and your third eye will open right in the center of your skull. This was leaked in the Vatican Secret Archives exhibition in 2019. More than 77,000 people have already awakened with it after I released a video showing every step of this trick. This short video is available through the Learn More button below. I charge $97 for each viewing, but now, after thousands of people donated part of the unexpected amounts of money they received after activating their third eye with this trick, I'm making this video free for the next 2 hours. Video platforms have deleted this content more than 5 times in the last week under an order linked to the Vatican, claiming unauthorized knowledge.",
+     "pt": "Tudo o que você precisa fazer é este truque bíblico com os dedos, e o seu terceiro olho vai se abrir bem no centro do seu crânio. Isso vazou na exposição dos Arquivos Secretos do Vaticano em 2019. Mais de 77.000 pessoas já despertaram com ele depois que eu soltei um vídeo mostrando cada passo deste truque. Este vídeo curto está disponível no botão Saiba Mais abaixo. Eu cobro $97 por cada visualização, mas agora, depois que milhares de pessoas doaram parte das quantias inesperadas de dinheiro que receberam depois de ativar o terceiro olho com este truque, estou liberando este vídeo de graça pelas próximas 2 horas. As plataformas de vídeo apagaram este conteúdo mais de 5 vezes na última semana, sob uma ordem ligada ao Vaticano, alegando conhecimento não autorizado."
+    },
+    {
+     "falante": "APRESENTADOR (avatar, camisa polo preta, podcast)",
+     "ts": "1:50",
+     "en": "And the next removal could be permanent. That's why I advise you to stop whatever you're doing and click the Learn More button below now to watch this video before it disappears. They don't want you to discover it, but it only takes 15 seconds for your third eye to awaken.",
+     "pt": "E a próxima remoção pode ser permanente. Por isso eu te aconselho a parar o que estiver fazendo e clicar agora no botão Saiba Mais abaixo para assistir a este vídeo antes que ele desapareça. Eles não querem que você descubra, mas leva só 15 segundos para o seu terceiro olho despertar."
+    }
+   ],
+   "prints": [
+    {
+     "ts": "0:00",
+     "legenda": "Abertura: tela dividida, em cima um vídeo do Joe Dispenza com modelo de cérebro e o lettering vermelho 'JOE DISPENZA REVEALED THE FASTEST WAY TO OPEN THE THIRD EYE.', embaixo o apresentador; 'most people still'",
+     "arquivo": "ad03_split_dispenza_lettering_00-00-00.jpg"
+    },
+    {
+     "ts": "0:02",
+     "legenda": "Ilustração anatômica antiga do cérebro (em cima); 'need to decalcify'",
+     "arquivo": "ad03_ilustracao_anatomica_decalcify_00-00-02.jpg"
+    },
+    {
+     "ts": "0:04",
+     "legenda": "Animação da pineal brilhando em azul; 'because if your pineal gland isn't calcified'",
+     "arquivo": "ad03_pineal_brilhando_because_00-00-04.jpg"
+    },
+    {
+     "ts": "0:07",
+     "legenda": "Mulher com as mãos na cabeça e cristais na mesa; 'have no idea… what you're capable'",
+     "arquivo": "ad03_mulher_cristais_capable_00-00-07.jpg"
+    },
+    {
+     "ts": "0:09",
+     "legenda": "Apresentador no podcast; 'it's time for every American to awaken their third'",
+     "arquivo": "ad03_apresentador_its_time_00-00-09.jpg"
+    },
+    {
+     "ts": "0:12",
+     "legenda": "Vista aérea da Praça de São Pedro; 'while the Vatican tries to silence'",
+     "arquivo": "ad03_vaticano_aereo_00-00-12.jpg"
+    },
+    {
+     "ts": "0:15",
+     "legenda": "Apresentador; 'I'm gonna show… for the last'",
+     "arquivo": "ad03_apresentador_for_the_last_00-00-15.jpg"
+    },
+    {
+     "ts": "0:17",
+     "legenda": "Cérebro em raio X; 'that awakens this brain structure… few seconds'",
+     "arquivo": "ad03_cerebro_raio_x_00-00-17.jpg"
+    },
+    {
+     "ts": "0:20",
+     "legenda": "Entrevistador (cabelo cacheado, microfone 'F'); 'why has this… public'",
+     "arquivo": "ad03_entrevistador_why_has_this_00-00-20.jpg"
+    },
+    {
+     "ts": "0:24",
+     "legenda": "Apresentador com manuscrito dourado; 'described in sacred… that are more'",
+     "arquivo": "ad03_apresentador_manuscrito_dourado_00-00-24.jpg"
+    },
+    {
+     "ts": "0:27",
+     "legenda": "Ressonância do cérebro; 'it awakens this'",
+     "arquivo": "ad03_ressonancia_cerebro_00-00-27.jpg"
+    },
+    {
+     "ts": "0:30",
+     "legenda": "Pineal como pinha; 'call the pineal… and ancient civilizations'",
+     "arquivo": "ad03_pineal_pinha_00-00-30.jpg"
+    },
+    {
+     "ts": "0:35",
+     "legenda": "Fonte do Pátio da Pinha; 'while building a four meter statue'",
+     "arquivo": "ad03_fonte_vaticano_building_00-00-35.jpg"
+    },
+    {
+     "ts": "0:37",
+     "legenda": "Pinha de bronze; 'to symbolize this'",
+     "arquivo": "ad03_pinha_to_symbolize_00-00-37.jpg"
+    },
+    {
+     "ts": "0:39",
+     "legenda": "Entrevistador; 'gland… about this at school or on'",
+     "arquivo": "ad03_entrevistador_never_heard_00-00-39.jpg"
+    },
+    {
+     "ts": "0:44",
+     "legenda": "Apresentador; 'a coincidence that… the gland responsible for the'",
+     "arquivo": "ad03_apresentador_the_gland_00-00-44.jpg"
+    },
+    {
+     "ts": "0:52",
+     "legenda": "Rosto azul com o terceiro olho; 'it's because your… closed and locked'",
+     "arquivo": "ad03_rosto_azul_terceiro_olho_00-00-52.jpg"
+    },
+    {
+     "ts": "0:55",
+     "legenda": "Apresentador; 'impossible things become possible'",
+     "arquivo": "ad03_apresentador_impossible_00-00-55.jpg"
+    },
+    {
+     "ts": "0:57",
+     "legenda": "Mulher meditando diante de cachoeira; 'healing intuition manifestation'",
+     "arquivo": "ad03_meditacao_cachoeira_00-00-57.jpg"
+    },
+    {
+     "ts": "1:03",
+     "legenda": "Apresentador; 'Only 1% of people have this inner eye open'",
+     "arquivo": "ad03_apresentador_only_1_percent_00-01-03.jpg"
+    },
+    {
+     "ts": "1:06",
+     "legenda": "Prédios de bancos; 'ones who control… the media… economy'",
+     "arquivo": "ad03_predios_bancos_00-01-06.jpg"
+    },
+    {
+     "ts": "1:10",
+     "legenda": "Entrevistador; 'do you activate'",
+     "arquivo": "ad03_entrevistador_how_activate_00-01-10.jpg"
+    },
+    {
+     "ts": "1:12",
+     "legenda": "Tela dividida: apresentador e mulher com a mão na testa; 'perform this biblical'",
+     "arquivo": "ad03_split_mulher_dedos_testa_00-01-12.jpg"
+    },
+    {
+     "ts": "1:13",
+     "legenda": "Mulher de olhos fechados com dedos na testa; 'trick… and your third'",
+     "arquivo": "ad03_mulher_olhos_fechados_00-01-13.jpg"
+    },
+    {
+     "ts": "1:15",
+     "legenda": "Homem careca pressionando o ponto entre as sobrancelhas; 'eye will open… center of your'",
+     "arquivo": "ad03_homem_careca_dedos_00-01-15.jpg"
+    },
+    {
+     "ts": "1:17",
+     "legenda": "Corredor de estantes de arquivo; 'this was leaked in the Vatican… Secret Archives exhibition in 2019'",
+     "arquivo": "ad03_arquivo_estantes_leaked_00-01-17.jpg"
+    },
+    {
+     "ts": "1:22",
+     "legenda": "Apresentador; 'more than 77,000 people have already'",
+     "arquivo": "ad03_apresentador_77000_00-01-22.jpg"
+    },
+    {
+     "ts": "1:26",
+     "legenda": "Homem de camisa azul com frasco âmbar e dedos na testa; 'a video showing every step'",
+     "arquivo": "ad03_homem_azul_frasco_00-01-26.jpg"
+    },
+    {
+     "ts": "1:29",
+     "legenda": "Apresentador; 'this short video is available through the learn more button below'",
+     "arquivo": "ad03_apresentador_short_video_00-01-29.jpg"
+    },
+    {
+     "ts": "1:32",
+     "legenda": "Apresentador com seta amarela; 'I charge $97 for each viewing'",
+     "arquivo": "ad03_apresentador_97_seta_00-01-32.jpg"
+    },
+    {
+     "ts": "1:41",
+     "legenda": "Apresentador; 'video free for… hours'",
+     "arquivo": "ad03_apresentador_free_hours_00-01-41.jpg"
+    },
+    {
+     "ts": "1:44",
+     "legenda": "Apresentador; 'deleted this content… more than five… last week'",
+     "arquivo": "ad03_apresentador_deleted_00-01-44.jpg"
+    },
+    {
+     "ts": "1:47",
+     "legenda": "Pinha do Vaticano; 'under an order… claiming unauthorized knowledge'",
+     "arquivo": "ad03_pinha_under_an_order_00-01-47.jpg"
+    },
+    {
+     "ts": "1:51",
+     "legenda": "Apresentador; 'and the next… permanent'",
+     "arquivo": "ad03_apresentador_permanent_00-01-51.jpg"
+    },
+    {
+     "ts": "1:55",
+     "legenda": "Apresentador com seta; 'and click the… below now'",
+     "arquivo": "ad03_apresentador_click_learn_more_00-01-55.jpg"
+    },
+    {
+     "ts": "2:02",
+     "legenda": "Apresentador; 'takes 15 seconds… eye to awaken' (CTA final)",
+     "arquivo": "ad03_apresentador_15_seconds_00-02-02.jpg"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "titulo": "AD 04 — AD ESCALADO NOVO (2:03) — O clipe banido: Gates invade a entrevista do neurocientista que vazou o ritual de 15 segundos",
+   "inicio": "0:00",
+   "fim": "2:02",
+   "falas": [
+    {
+     "falante": "ÂNCORA DE TELEJORNAL (avatar, terno escuro)",
+     "ts": "0:00",
+     "en": "Guys, did you see this banned video clip? Gates crashed this neuroscientist's interview right after he started talking more than he should have about the secret third eye activation protocol.",
+     "pt": "Gente, vocês viram este clipe de vídeo banido? O Gates invadiu a entrevista deste neurocientista logo depois que ele começou a falar mais do que devia sobre o protocolo secreto de ativação do terceiro olho."
+    },
+    {
+     "falante": "NEUROCIENTISTA (avatar, camiseta cinza, podcast com planta ao fundo)",
+     "ts": "0:09",
+     "en": "Today, I'm going to spit in this billionaire's face and reveal all the threats I've been receiving ever since I leaked the 15-second ancient ritual that he and powerful people in a circle used to activate the third eye in seconds.",
+     "pt": "Hoje eu vou cuspir na cara deste bilionário e revelar todas as ameaças que venho recebendo desde que vazei o ritual antigo de 15 segundos que ele e pessoas poderosas num círculo usavam para ativar o terceiro olho em segundos."
+    },
+    {
+     "falante": "ENTREVISTADOR (cabelo escuro, camisa preta)",
+     "ts": "0:22",
+     "en": "What ritual is that?",
+     "pt": "Que ritual é esse?"
+    },
+    {
+     "falante": "NEUROCIENTISTA (avatar, camiseta cinza, podcast com planta ao fundo)",
+     "ts": "0:23",
+     "en": "This ritual is in sacred Jewish manuscripts that are more than 3,000 years old. It activates the third eye, which science calls the pineal gland. And this man discovered that it could awaken almost supernatural abilities. Things like accelerated manifestation, aggressive intuition, instant healing, and even clairvoyance.",
+     "pt": "Este ritual está em manuscritos judaicos sagrados com mais de 3.000 anos. Ele ativa o terceiro olho, que a ciência chama de glândula pineal. E este homem descobriu que ele podia despertar habilidades quase sobrenaturais. Coisas como manifestação acelerada, intuição agressiva, cura instantânea e até clarividência."
+    },
+    {
+     "falante": "ENTREVISTADOR (cabelo escuro, camisa preta)",
+     "ts": "0:44",
+     "en": "And how did this billionaire get access to this?",
+     "pt": "E como este bilionário teve acesso a isso?"
+    },
+    {
+     "falante": "NEUROCIENTISTA (avatar, camiseta cinza, podcast com planta ao fundo)",
+     "ts": "0:46",
+     "en": "This ritual has been passed from hand to hand in closed circles for decades. The Rockefellers, the Rothschilds, tycoons and billionaires, they all use this same ritual religiously every day before going to sleep. I discovered this by accident on a trip to Israel, and a rabbi taught me every step of this ritual. It was with him that I achieved fame, wealth, and I helped more than 77,000 people unlock this inner eye. When this started going viral, I started being followed, insulted, threatened, and I even lost my social media accounts. The elite doesn't want more awakened people. That's why they try to silence me. But enough is enough. I'm putting a short video on the Learn More button below showing how any man or woman can activate their third eye in 15 seconds with this ritual.",
+     "pt": "Este ritual vem passando de mão em mão em círculos fechados há décadas. Os Rockefeller, os Rothschild, magnatas e bilionários, todos usam este mesmo ritual religiosamente todo dia antes de dormir. Eu descobri isso por acaso numa viagem a Israel, e um rabino me ensinou cada passo deste ritual. Foi com ele que eu conquistei fama, riqueza, e ajudei mais de 77.000 pessoas a destravar este olho interior. Quando isso começou a viralizar, eu passei a ser seguido, insultado, ameaçado, e até perdi as minhas contas nas redes sociais. A elite não quer mais pessoas despertas. Por isso tentam me silenciar. Mas chega. Estou deixando um vídeo curto no botão Saiba Mais abaixo mostrando como qualquer homem ou mulher pode ativar o terceiro olho em 15 segundos com este ritual."
+    },
+    {
+     "falante": "NEUROCIENTISTA (avatar, camiseta cinza, podcast com planta ao fundo)",
+     "ts": "1:32",
+     "en": "This presentation is available for free for the next 2 hours only. Just click the button below and see what you're really capable of. This video reached more than 900,000 people in the last week, but it was taken down 5 times after the elite pressured video platforms to make it disappear. If you're watching this video, it's because your third eye is closed, and the way the richest people in the universe open it is by doing this 15-second ancient ritual that I'm going to teach in this video. So click the Learn More button below now and learn how to activate your third eye now.",
+     "pt": "Esta apresentação está disponível de graça só pelas próximas 2 horas. É só clicar no botão abaixo e ver do que você é realmente capaz. Este vídeo alcançou mais de 900.000 pessoas na última semana, mas foi derrubado 5 vezes depois que a elite pressionou as plataformas de vídeo para fazê-lo desaparecer. Se você está assistindo a este vídeo, é porque o seu terceiro olho está fechado, e o jeito que as pessoas mais ricas do universo o abrem é fazendo este ritual antigo de 15 segundos que eu vou ensinar neste vídeo. Então clique agora no botão Saiba Mais abaixo e aprenda a ativar o seu terceiro olho agora."
+    }
+   ],
+   "prints": [
+    {
+     "ts": "0:00",
+     "legenda": "Abertura: âncora de telejornal (terno escuro) em cima e, embaixo, o 'clipe banido' de uma entrevista num estúdio com plantas; 'guys did you… video clip'",
+     "arquivo": "ad04_ancora_clipe_banido_00-00-00.jpg"
+    },
+    {
+     "ts": "0:02",
+     "legenda": "Âncora; 'Gates crashed this… neuroscientist interview'",
+     "arquivo": "ad04_ancora_gates_crashed_00-00-02.jpg"
+    },
+    {
+     "ts": "0:05",
+     "legenda": "Clipe: homem de terno caminhando até o entrevistado; 'started talking… should have'",
+     "arquivo": "ad04_clipe_homem_invadindo_00-00-05.jpg"
+    },
+    {
+     "ts": "0:07",
+     "legenda": "Clipe: o homem agarra o entrevistado na cadeira; 'about the secret'",
+     "arquivo": "ad04_clipe_homem_agarra_entrevistado_00-00-07.jpg"
+    },
+    {
+     "ts": "0:08",
+     "legenda": "Âncora; '3rd Eye activation'",
+     "arquivo": "ad04_ancora_3rd_eye_activation_00-00-08.jpg"
+    },
+    {
+     "ts": "0:10",
+     "legenda": "Neurocientista (avatar, camiseta cinza, podcast com planta); 'today I'm gonna… billionaire's face'",
+     "arquivo": "ad04_neurocientista_today_im_gonna_00-00-10.jpg"
+    },
+    {
+     "ts": "0:13",
+     "legenda": "Neurocientista; 'the threats I've'",
+     "arquivo": "ad04_neurocientista_the_threats_00-00-13.jpg"
+    },
+    {
+     "ts": "0:15",
+     "legenda": "Homem de camisa azul no palco com frasco âmbar; 'ever since I… the 15 second'",
+     "arquivo": "ad04_homem_azul_frasco_palco_00-00-15.jpg"
+    },
+    {
+     "ts": "0:16",
+     "legenda": "Homem de camisa azul com dedos na testa; 'the 15 second ancient ritual that'",
+     "arquivo": "ad04_homem_azul_dedos_testa_00-00-16.jpg"
+    },
+    {
+     "ts": "0:19",
+     "legenda": "Neurocientista gesticulando; 'and powerful people in a circle used to activate'",
+     "arquivo": "ad04_neurocientista_in_a_circle_00-00-19.jpg"
+    },
+    {
+     "ts": "0:22",
+     "legenda": "Entrevistador (cabelo escuro, camisa preta); 'in seconds… what ritual is that?'",
+     "arquivo": "ad04_entrevistador_what_ritual_00-00-22.jpg"
+    },
+    {
+     "ts": "0:25",
+     "legenda": "Livro antigo com estrela de Davi e pedra azul; 'Jewish manuscripts that… 3,000 years old'",
+     "arquivo": "ad04_livro_estrela_davi_00-00-25.jpg"
+    },
+    {
+     "ts": "0:28",
+     "legenda": "Capa dourada com olho e lua; 'it activates the'",
+     "arquivo": "ad04_livro_olho_dourado_00-00-28.jpg"
+    },
+    {
+     "ts": "0:30",
+     "legenda": "Escultura branca com caneta apontando; 'which science calls the pineal gland'",
+     "arquivo": "ad04_escultura_pineal_caneta_00-00-30.jpg"
+    },
+    {
+     "ts": "0:33",
+     "legenda": "Neurocientista; 'and this man discovered that it could awaken'",
+     "arquivo": "ad04_neurocientista_this_man_00-00-33.jpg"
+    },
+    {
+     "ts": "0:35",
+     "legenda": "Neurocientista; 'almost supernatural abilities'",
+     "arquivo": "ad04_neurocientista_supernatural_00-00-35.jpg"
+    },
+    {
+     "ts": "0:38",
+     "legenda": "Homem meditando com olho em mandala roxa; 'things like accelerated manifestation'",
+     "arquivo": "ad04_meditacao_olho_mandala_00-00-38.jpg"
+    },
+    {
+     "ts": "0:40",
+     "legenda": "Mesmo plano; 'aggressive intuition'",
+     "arquivo": "ad04_meditacao_aggressive_intuition_00-00-40.jpg"
+    },
+    {
+     "ts": "0:42",
+     "legenda": "Rosto careca com olhos roxos e terceiro olho; 'instant healing and… even clairvoyance'",
+     "arquivo": "ad04_rosto_careca_olhos_roxos_00-00-42.jpg"
+    },
+    {
+     "ts": "0:44",
+     "legenda": "Entrevistador; 'and how did this billionaire get access to this'",
+     "arquivo": "ad04_entrevistador_how_did_00-00-44.jpg"
+    },
+    {
+     "ts": "0:48",
+     "legenda": "Neurocientista; 'hand to hand in closed circles'",
+     "arquivo": "ad04_neurocientista_hand_to_hand_00-00-48.jpg"
+    },
+    {
+     "ts": "0:52",
+     "legenda": "Foto antiga em P&B de homens de cartola; 'the Rockefellers'",
+     "arquivo": "ad04_rockefellers_pb_00-00-52.jpg"
+    },
+    {
+     "ts": "0:53",
+     "legenda": "Baile surrealista com máscara dourada; 'Rothschilds'",
+     "arquivo": "ad04_rothschilds_baile_00-00-53.jpg"
+    },
+    {
+     "ts": "0:55",
+     "legenda": "Mesa do baile com taças e lábios vermelhos; 'tycoons and billionaires… they all use'",
+     "arquivo": "ad04_baile_they_all_use_00-00-55.jpg"
+    },
+    {
+     "ts": "0:57",
+     "legenda": "Convidada do baile com chapéu de flores; 'the same ritual… religiously'",
+     "arquivo": "ad04_baile_same_ritual_00-00-57.jpg"
+    },
+    {
+     "ts": "1:01",
+     "legenda": "Neurocientista; 'by accident on… Israel'",
+     "arquivo": "ad04_neurocientista_israel_00-01-01.jpg"
+    },
+    {
+     "ts": "1:03",
+     "legenda": "Rabino de chapéu preto e barba branca com o dedo na testa; 'and a rabbi… step of this'",
+     "arquivo": "ad04_rabino_dedo_testa_00-01-03.jpg"
+    },
+    {
+     "ts": "1:06",
+     "legenda": "Neurocientista; 'him that I… achieved fame, wealth'",
+     "arquivo": "ad04_neurocientista_fame_wealth_00-01-06.jpg"
+    },
+    {
+     "ts": "1:11",
+     "legenda": "Homem de barba com os dedos na testa; 'more than 77,000 people unlock this'",
+     "arquivo": "ad04_homem_barba_dedos_testa_00-01-11.jpg"
+    },
+    {
+     "ts": "1:13",
+     "legenda": "Mulher com o dedo na testa; 'when this started'",
+     "arquivo": "ad04_mulher_dedo_testa_00-01-13.jpg"
+    },
+    {
+     "ts": "1:16",
+     "legenda": "Neurocientista; 'followed, insulted… threatened and I… social media accounts'",
+     "arquivo": "ad04_neurocientista_followed_insulted_00-01-16.jpg"
+    },
+    {
+     "ts": "1:20",
+     "legenda": "Jantar de gala escuro; 'the elite doesn't… want more awakened'",
+     "arquivo": "ad04_jantar_elite_00-01-20.jpg"
+    },
+    {
+     "ts": "1:23",
+     "legenda": "Neurocientista; 'try to silence… enough'",
+     "arquivo": "ad04_neurocientista_silence_enough_00-01-23.jpg"
+    },
+    {
+     "ts": "1:26",
+     "legenda": "Homem pingando óleo nas mãos; 'the learn more… below showing how'",
+     "arquivo": "ad04_homem_oleo_maos_00-01-26.jpg"
+    },
+    {
+     "ts": "1:28",
+     "legenda": "Homem esfregando as mãos com seta amarela; 'any man or woman can activate in 15'",
+     "arquivo": "ad04_homem_esfregando_maos_seta_00-01-28.jpg"
+    },
+    {
+     "ts": "1:31",
+     "legenda": "Homem com os dedos nas têmporas; 'seconds with this… this presentation is'",
+     "arquivo": "ad04_homem_dedos_testa_seta_00-01-31.jpg"
+    },
+    {
+     "ts": "1:33",
+     "legenda": "Neurocientista; 'available for free… two hours only'",
+     "arquivo": "ad04_neurocientista_available_free_00-01-33.jpg"
+    },
+    {
+     "ts": "1:38",
+     "legenda": "Neurocientista; 'this video reached'",
+     "arquivo": "ad04_neurocientista_this_video_reached_00-01-38.jpg"
+    },
+    {
+     "ts": "1:39",
+     "legenda": "Homem com os dedos na testa; 'more than 900,000… last week'",
+     "arquivo": "ad04_homem_negro_dedos_900000_00-01-39.jpg"
+    },
+    {
+     "ts": "1:42",
+     "legenda": "Tela 'Video unavailable — This content isn't available'; 'taken down five times'",
+     "arquivo": "ad04_video_unavailable_00-01-42.jpg"
+    },
+    {
+     "ts": "1:44",
+     "legenda": "Neurocientista; 'pressured video platforms… disappear'",
+     "arquivo": "ad04_neurocientista_pressured_00-01-44.jpg"
+    },
+    {
+     "ts": "1:48",
+     "legenda": "Neurocientista com gesto de mão; 'it's because your third eye is closed'",
+     "arquivo": "ad04_neurocientista_third_eye_closed_00-01-48.jpg"
+    },
+    {
+     "ts": "1:54",
+     "legenda": "Neurocientista; 'this 15 second ancient ritual that'",
+     "arquivo": "ad04_neurocientista_15_second_00-01-54.jpg"
+    },
+    {
+     "ts": "1:59",
+     "legenda": "Neurocientista com seta amarela; 'learn more button below now'",
+     "arquivo": "ad04_neurocientista_learn_more_seta_00-01-59.jpg"
+    },
+    {
+     "ts": "2:02",
+     "legenda": "Neurocientista; 'to activate your third eye now' (CTA final)",
+     "arquivo": "ad04_neurocientista_third_eye_now_00-02-02.jpg"
+    }
+   ]
+  }
+ ]
+}
