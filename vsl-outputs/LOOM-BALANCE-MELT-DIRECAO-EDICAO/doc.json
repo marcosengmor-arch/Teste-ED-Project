@@ -1,0 +1,2211 @@
+{
+ "titulo": "DIREÇÃO DE EDIÇÃO — VSL BALANCE MELT (Loom do Marcos) — Índice clicável + Transcrição com minutagens + Prints",
+ "fonte": "Fonte: Loom 'Direção de edição da VSL Balance Melt' (52:24, gravação de tela 1920x1022). Transcrição em português (AssemblyAI). Fala única do Marcos, sem marcação de personagens. Na tela: a VSL escalada de referência (AlkaMelt, no formato 'Today with Jenna & Sheinelle') aberta no player e o Google Doc 'BF-VSL Copy V2.4C — The $1 Alkaline Ritual — BalanceMelt' com as referências visuais por bloco.",
+ "nota": "Como usar: o ÍNDICE abaixo tem um link para cada bloco (clique no título). Os blocos estão em 3 partes: A) a direção geral da edição (80/20) mostrada na VSL de referência; B) o passo a passo no doc da copy, bloco a bloco da VSL; C) as leads. Cada bloco traz o resumo do que eu falo, os prints da tela com minutagem e a transcrição com [m:ss] do Loom. Prints nomeados bNN_descricao_HH-MM-SS.jpg na pasta frames/.",
+ "correcoes": "Correções de transcrição: 'Lidia/Lidy' → lead; 'Law of Attraction/Law Eternity' → lower third; 'Caitlin Jordan' → Kathleen Jordan; 'Valérie Benchinelli/Bescinelli' → Valerie Bertinelli; 'Xpechi/Expos' → expert; 'Dru/Drupal/drill' → Drew; 'Diana Chenelli/Chanelle' → Jenna & Sheinelle / Sheinelle; 'bureaus' → B-rolls; 'Balas Melt' → Balance Melt; 'LP1/GMP1' → GLP-1; 'jipe' → GIP; 'MPK' → AMPK; 'big off' → big offer; 'alcoolização' → alcalinização; 'ali de 1/2, linha de 3' → lead 1/2/3; 'Mid Balance App' → MidiBalance App; 'comissário da FJ' → comissário da FDA; 'Diamantas' → Dr. Kyle Diamantas (nome do doc); 'Dr. Fang' → Dr. Fung; 'transformação da vómito' → transformação da Valerie (seção mostrada na tela). 'Sunny' é a Sunny Anderson (coapresentadora no doc).",
+ "partes": [
+  {
+   "id": "A",
+   "titulo": "PARTE A — DIREÇÃO GERAL DA EDIÇÃO (80/20), NA VSL DE REFERÊNCIA",
+   "descricao": "0:01 → 21:03. O que tem que estar na VSL inteira, mostrado em cima da VSL escalada (AlkaMelt no formato Today/Jenna & Sheinelle)."
+  },
+  {
+   "id": "B",
+   "titulo": "PARTE B — PASSO A PASSO NO DOC DA COPY, BLOCO A BLOCO DA VSL",
+   "descricao": "21:03 → 47:12. Os elementos de edição e cada bloco da VSL Balance Melt no Google Doc, do background ao FAQ."
+  },
+  {
+   "id": "C",
+   "titulo": "PARTE C — AS LEADS",
+   "descricao": "47:12 → 52:24. Leads 01, 02 e 03, referências de edição e a trilha."
+  }
+ ],
+ "frames_dir": "VSL-Pipeline-LOOM-BM/frames",
+ "img_width_in": 4.3,
+ "blocos": [
+  {
+   "n": 1,
+   "parte": "A",
+   "titulo": "ABERTURA E FORMATO: o programa da Drew Barrymore",
+   "resumo": "Balance Melt, 'o ritual alcalino de $1'. O 80/20 da edição é o formato: VSL inteira dentro do programa da Drew Barrymore, feita com deepfake/lip sync em cima do vídeo base (não gerar do zero). Formato 4:5, feed alongado, não 9:16.",
+   "inicio": "0:01",
+   "fim": "1:22",
+   "mini": [
+    {
+     "inicio": "0:01",
+     "fim": "1:22",
+     "prints": [
+      {
+       "ts": "0:00",
+       "legenda": "Doc da copy aberto na Lead 01: referência visual exata da Dra. Kathleen Jordan (camisa branca) na cozinha com bicarbonato Arm & Hammer, copo e cúrcuma, mais B-rolls de edição (copo, barriga)",
+       "arquivo": "b01_doc_da_copy_aberto_na_lead_01_00-00-00.jpg"
+      },
+      {
+       "ts": "0:06",
+       "legenda": "Lead 01: mesma referência exata 'LEAD TODA QUANDO FOR ELA FALANDO' e a copy 'I'm about to call the police…'",
+       "arquivo": "b01_lead_01_00-00-06.jpg"
+      },
+      {
+       "ts": "0:39",
+       "legenda": "Background Story: 'ENTRADA DO BACKGROUND', referência exata do programa da Drew (mesa com a skyline) e 'FAZER NESSE FORMATO ABAIXO DE REF' (Oprah no Today, 'We are back with Oprah')",
+       "arquivo": "b01_background_story_00-00-39.jpg"
+      },
+      {
+       "ts": "1:19",
+       "legenda": "Background Story: referência do programa da Drew em cima e o formato a seguir embaixo (estúdio do Today com Jenna & Sheinelle)",
+       "arquivo": "b01_background_story_00-01-19.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "0:01",
+       "texto": "Salve, pessoal, beleza? Hoje nesse vídeo aqui eu vou mostrar para vocês ali basicamente a direção de edição dessa VSL, tá, que é da Balance Melt, é o ritual alcalino de $1, tá ok? Então basicamente, o que que por cima, né, por cima não, na verdade o mais principal dessa VSL é o formato dela, que é basicamente o formato do programa da Drew Barrymore."
+      },
+      {
+       "ts": "0:34",
+       "texto": "Vou mostrar aqui para vocês, é esse formato aqui, a VSL inteira. Não é para gerar nada disso, é simplesmente para fazer os deepfakes. Beleza, então eu vou falar aqui basicamente 80/20 da edição dessa VSL, e aí depois eu vou para os 20, que no caso são os detalhes ali e tal. Mas 80/20 dessa VSL é o formato, tá? Eu quero basicamente esse cenário aqui dentro nesse formato, que é o formato, acho que é 4x5 ali, acredito que seja um, não seja um 9x16 que todo mundo usa aí para, para ads e tudo mais, que é verticalzão, formato Stories, e não é horizontal, é basicamente o formato de feed um pouco mais alongado ali."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "parte": "A",
+   "titulo": "AS 4 PERSONAGENS",
+   "resumo": "Drew (apresentadora principal), Sunny Anderson (coapresentadora), Valerie Bertinelli (a celebridade) e a expert Dra. Kathleen Jordan. Takes frontais de cada uma e olhares para o lado, modelados do vídeo base.",
+   "inicio": "1:24",
+   "fim": "2:31",
+   "mini": [
+    {
+     "inicio": "1:24",
+     "fim": "2:31",
+     "prints": [
+      {
+       "ts": "1:33",
+       "legenda": "Background Story: take da Drew Barrymore no programa (logo 'watch drew weekdays') e, abaixo, o formato da apresentadora na referência",
+       "arquivo": "b02_background_story_00-01-33.jpg"
+      },
+      {
+       "ts": "1:39",
+       "legenda": "Background Story: bloco 'ENTRADA DO BACKGROUND' com as duas referências lado a lado (Drew x Today)",
+       "arquivo": "b02_background_story_00-01-39.jpg"
+      },
+      {
+       "ts": "2:08",
+       "legenda": "Background Story: as 4 personagens da VSL definidas a partir do programa da Drew (referência exata com link do YouTube 'Drew Barrymore Learns About Surprising Menopause Symptoms')",
+       "arquivo": "b02_background_story_00-02-08.jpg"
+      },
+      {
+       "ts": "2:16",
+       "legenda": "Doc: take da Drew falando para a câmera e o formato da Jenna de vermelho; copy 'And she's going to open her heart, no filter…'",
+       "arquivo": "b02_doc_00-02-16.jpg"
+      },
+      {
+       "ts": "2:22",
+       "legenda": "Doc: Drew com as mãos juntas (referência exata) e Jenna 'you're finally free'; copy 'Now, Valerie, let's lay it all out…'",
+       "arquivo": "b02_doc_00-02-22.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "1:24",
+       "texto": "Então a gente vai pegar isso daqui e colocar aqui dentro, assim como eles fizeram com essa VSL, tá? E o que acontece, primeiro ponto é esse, né, do formato. Vai ser o formato da Drew. A gente tem basicamente a Drew e a, deixa eu ver o nome dela, a Sunny, como as duas apresentadoras do programa, sendo a Drew a principal, a Sunny a co-apresentadora. A gente tem a Valerie Bertinelli, que é a personagem da VSL, no caso a famosa celebridade ali."
+      },
+      {
+       "ts": "1:59",
+       "texto": "E tem a expert da VSL, que essa doutora aqui, Doutora Kathleen Jordan, tá? Então tipo, são essas 4 personagens aqui para essa VSL. E aí obviamente vai ter takes frontais que vão pegar a Drew ali, tem outros da Sunny, tem outros que vai pegar a própria Valerie Bertinelli ali falando também, olha, olhares aqui para o lado e tudo mais. Então deixei muito bem parecido com que a gente vai utilizar e vai modelar, beleza?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "parte": "A",
+   "titulo": "A VSL ESCALADA DE REFERÊNCIA",
+   "resumo": "A copy foi modelada com controles e a edição não pode ser inferior. Abre a VSL escalada (AlkaMelt no 'Today with Jenna & Sheinelle') no mudo: não é gerado, é lip sync em cima das personagens; o background narra a mini história da Oprah, que aqui vira a da Valerie.",
+   "inicio": "2:31",
+   "fim": "3:55",
+   "mini": [
+    {
+     "inicio": "2:31",
+     "fim": "3:55",
+     "prints": [
+      {
+       "ts": "2:34",
+       "legenda": "Doc no Background Story: referência exata do programa da Drew e formato do Today (antes de abrir a VSL escalada)",
+       "arquivo": "b03_doc_no_background_story_00-02-34.jpg"
+      },
+      {
+       "ts": "2:50",
+       "legenda": "VSL escalada de referência (AlkaMelt) aberta no player: vinheta 'Today with Jenna & Sheinelle' na tela 4:5",
+       "arquivo": "b03_vsl_escalada_de_referencia_00-02-50.jpg"
+      },
+      {
+       "ts": "3:06",
+       "legenda": "VSL de referência: Sheinelle (apresentadora) no estúdio, legenda branca com tarja rosa e logo 'Jenna & Sheinelle' no canto",
+       "arquivo": "b03_vsl_de_referencia_00-03-06.jpg"
+      },
+      {
+       "ts": "3:24",
+       "legenda": "VSL de referência: a expert preparando o copo de bicarbonato ('the baking soda'), estoque orgânico",
+       "arquivo": "b03_vsl_de_referencia_00-03-24.jpg"
+      },
+      {
+       "ts": "3:36",
+       "legenda": "VSL de referência: Jenna de vermelho, take frontal ('in your kitchen')",
+       "arquivo": "b03_vsl_de_referencia_00-03-36.jpg"
+      },
+      {
+       "ts": "3:42",
+       "legenda": "VSL de referência: bloco de narração da história da Oprah com foto antiga em P&B ('in the public eye')",
+       "arquivo": "b03_vsl_de_referencia_00-03-42.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "2:31",
+       "texto": "Porque a copy ela foi modelada com alguns controles dentro dela, e a edição a gente tem que seguir a mesma coisa, tá? A gente não pode ser inferior porque senão vai dar ruim, tá? Então o que acontece, eu vou mostrar para vocês aqui Continuando com 80/20 da edição, mostrando para vocês outra parte essencial aqui, que é a VSL que, a VSL que eu modelei, a VSL escalada no caso. Aí vou mostrar aqui para vocês algumas coisas e explicando, vou deixar no mudo aqui e explicando algumas coisas que são essenciais para a gente utilizar nessa VSL, tá?"
+      },
+      {
+       "ts": "3:07",
+       "texto": "Deixa eu recarregar aqui. Aqui a lead e aqui tem um programa. Percebam que não é gerado, é simplesmente feito um lip sync em cima das personagens da VSL. Então aqui, por exemplo, é um take do programa."
+      },
+      {
+       "ts": "3:38",
+       "texto": "Oprah has been open about her struggle with weight for 25 years. She brought viewers along on her journey of dieting. Que é que eu vou até falar para vocês ali embaixo na background que vai ter isso daqui, só que da Valerie Bertinelli, várias imagens dela mais antiga, que um take dela da Oprah falando."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "parte": "A",
+   "titulo": "TRILHA, LOGO, LEGENDA E ESTOQUES",
+   "resumo": "Trilha mais para cima só no bloco de narração; o resto da VSL com trilhas light e clean, porque o programa é tranquilo. Logo do programa no canto, legenda na paleta de cores do programa, estoques de bicarbonato orgânicos e reais, alternando imagem e vídeo.",
+   "inicio": "3:57",
+   "fim": "5:33",
+   "mini": [
+    {
+     "inicio": "3:57",
+     "fim": "5:33",
+     "prints": [
+      {
+       "ts": "4:00",
+       "legenda": "VSL de referência: B-roll da Oprah no 'The Oprah Podcast' ('Obesity is a…')",
+       "arquivo": "b04_vsl_de_referencia_00-04-00.jpg"
+      },
+      {
+       "ts": "4:06",
+       "legenda": "VSL de referência: take da expert no microfone ('did not wake up')",
+       "arquivo": "b04_vsl_de_referencia_00-04-06.jpg"
+      },
+      {
+       "ts": "4:18",
+       "legenda": "VSL de referência: Oprah caminhando no campo ('Oprah says she's…'), estoque orgânico de vídeo",
+       "arquivo": "b04_vsl_de_referencia_00-04-18.jpg"
+      },
+      {
+       "ts": "4:58",
+       "legenda": "VSL de referência: Oprah no palco ('Not because…'), alternando vídeo e imagem",
+       "arquivo": "b04_vsl_de_referencia_00-04-58.jpg"
+      },
+      {
+       "ts": "5:14",
+       "legenda": "VSL de referência: Oprah de branco ('before breakfast')",
+       "arquivo": "b04_vsl_de_referencia_00-05-14.jpg"
+      },
+      {
+       "ts": "5:20",
+       "legenda": "VSL de referência: Oprah no tapete vermelho ('keep the weight off')",
+       "arquivo": "b04_vsl_de_referencia_00-05-20.jpg"
+      },
+      {
+       "ts": "5:38",
+       "legenda": "Jogo de câmera: Jenna em plano fechado ('all of it')",
+       "arquivo": "b04_jogo_de_camera_00-05-38.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "3:57",
+       "texto": "Então assim, tem tem várias coisas ali que que a gente vai pegar. Para reaproveitar. Vou mostrar mais da background ali depois, mas o que que eu quero focar com vocês aqui? A trilha que entra aqui, no caso é uma trilha mais para cima e tal. Obviamente é nesse bloco de narração, é basicamente como se tivesse narrando uma mini história ali da Oprah, e no caso vai ser da Valerie. E a trilha do resto da VSL, né, um pouco mais light."
+      },
+      {
+       "ts": "4:28",
+       "texto": "Ela é, como o programa ele é mais tranquilo, ele é mais sem barulho, né, não tem musical ali, é mais elas falando só. A gente vai trabalhar com trilhas mais light e mais clean em blocos específicos da VSL que eu vou explicar depois para vocês. Mas continuando, 80/20 é basicamente adaptar toda a VSL, toda a copy para dentro desse formato aqui. Beleza, aqui é um programa da Jenna & Sheinelle e como vocês podem ver tem a logo do programa aqui, né, tem a legenda ali que vai igualzinha a paleta de cores do programa."
+      },
+      {
+       "ts": "5:10",
+       "texto": "Então percebam que é tudo muito bem feito, né, até na geração das IAs, estoques de bicarbonato que eu quero o mais orgânico possível, tipo esses aqui. Imagens, vídeos, tudo real, sabe? Takes reais, alternando entre imagem, vídeos. Olha, altera bastante. E aqui tem entrada do programa que eu vou mostrar para vocês umas coisinhas que também são 80/20."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "parte": "A",
+   "titulo": "JOGOS DE CÂMERA E LOWER THIRD",
+   "resumo": "Lip sync bem feito e naturalidade acima de tudo. Jogos de câmera do talk show: câmera A e B, plano aberto e fechado, a outra reagindo enquanto uma fala. Lower third de apresentação ('Oprah Winfrey, autora de…') ao entrar cada pessoa. O vídeo base tem esses ângulos para usar.",
+   "inicio": "5:46",
+   "fim": "8:01",
+   "mini": [
+    {
+     "inicio": "5:46",
+     "fim": "7:19",
+     "prints": [
+      {
+       "ts": "5:48",
+       "legenda": "Estoque de matéria: capa do National Enquirer 'Oprah hits 246 pounds!' ('All the headlines')",
+       "arquivo": "b05_estoque_de_materia_00-05-48.jpg"
+      },
+      {
+       "ts": "6:00",
+       "legenda": "Jogo de câmera: Oprah em close, câmera A ('not thinking about what')",
+       "arquivo": "b05_jogo_de_camera_00-06-00.jpg"
+      },
+      {
+       "ts": "6:18",
+       "legenda": "Jogo de câmera: Oprah de outro ângulo, câmera B ('and I certainly')",
+       "arquivo": "b05_jogo_de_camera_00-06-18.jpg"
+      },
+      {
+       "ts": "6:37",
+       "legenda": "Jogo de câmera: plano aberto do estúdio com o painel 'OPRAH' ('and the next day')",
+       "arquivo": "b05_jogo_de_camera_00-06-37.jpg"
+      },
+      {
+       "ts": "6:43",
+       "legenda": "Jogo de câmera: Sheinelle reagindo enquanto a outra fala ('for Thanksgiving')",
+       "arquivo": "b05_jogo_de_camera_00-06-43.jpg"
+      },
+      {
+       "ts": "7:08",
+       "legenda": "Estoque de matéria: New York Post 'Oprah Winfrey recalls Joan Rivers body shaming her on TV' ('that I suffered')",
+       "arquivo": "b05_estoque_de_materia_00-07-08.jpg"
+      },
+      {
+       "ts": "7:14",
+       "legenda": "Foto da Oprah ('And I thought'), take de imagem entre os de vídeo",
+       "arquivo": "b05_foto_da_oprah_00-07-14.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "5:46",
+       "texto": "Então perceba que o lip sync é muito bem feito, tá? E outra coisa que é importante que eu quero falar com vocês aqui é basicamente os jogos, os jogos de câmera, né? Então, por exemplo, tem a Oprah falando aí de uma câmera, sei lá, câmera A, tá? E essa mesma câmera ela vai, vai ir para outros lugares que nem vai aparecer agora. Outra coisa, tá aparecendo aqui Oprah Winfrey, qual a autora de Eu Não Sei O Quê, aí aparece a coisa da Oprah aqui também."
+      },
+      {
+       "ts": "6:20",
+       "texto": "A gente vai ter isso, é que vai ser o lower third. Então tipo, vai ter essa que eu vou mostrar para vocês ali já já, o que que vai ser essa lower third, que eu chamo de apresentação, né, e quanto tempo ela vai durar. Então vou mostrar para vocês, mas a naturalidade é o que a gente pede É o que eu peço muito para essa VSL. O vídeo base que vocês têm para fazer geração dos lip syncs são vídeos onde tem vários jogos de câmera e dá para utilizar isso, tá?"
+      },
+      {
+       "ts": "6:52",
+       "texto": "Então, por exemplo, aqui jogo de câmera da Sheinelle, a Oprah continua falando ali, e por exemplo, bora esperar aqui, vai mudar a câmera de novo. Mudou para outra câmera, uma câmera B. Aí tem um estoque da Oprah que entra, estoque de matéria Oprah, enquanto ela fala, né? Enquanto ela vai falando ali, enquanto ela tá falando ali, vai tendo isso, sabe?"
+      }
+     ]
+    },
+    {
+     "inicio": "7:19",
+     "fim": "8:01",
+     "prints": [
+      {
+       "ts": "7:29",
+       "legenda": "Plano aberto com as três no sofá ('I feel like many of us')",
+       "arquivo": "b05_plano_aberto_com_as_tres_no_sofa_00-07-29.jpg"
+      },
+      {
+       "ts": "7:41",
+       "legenda": "Plano aberto do estúdio ('you're saying')",
+       "arquivo": "b05_plano_aberto_do_estudio_00-07-41.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "7:19",
+       "texto": "Muito, muito bem encaixado, tipo assim, não é forçado, não é uma coisa que estraga. Porque presta atenção, é um talk show, é um programa, tá? Então tipo, ó, outra câmera, aí muda para outra câmera. Aquela era uma câmera mais ampla, essa câmera mais perto, a Oprah reagindo enquanto a outra tá falando. Aí muda para essa outra câmera e aí volta para câmera principal, sacou? Então tipo, é isso que eu preciso nessa VSL, ó, Oprah falando de longe, tá ligado?"
+      },
+      {
+       "ts": "7:52",
+       "texto": "Oprah falando de perto, é exatamente isso. É por isso que eu tô falando logo no começo isso, porque é essencial para essa VSL performar, beleza?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "parte": "A",
+   "titulo": "TRANSIÇÕES DO PROGRAMA",
+   "resumo": "Criar a transição do programa com a logo (eles criaram a deles) e validar antes. Tudo que entra, take, prova ou B-roll, entra e sai por essa transição; isso dá a naturalidade de programa de TV.",
+   "inicio": "8:01",
+   "fim": "9:20",
+   "mini": [
+    {
+     "inicio": "8:01",
+     "fim": "9:20",
+     "prints": [
+      {
+       "ts": "8:03",
+       "legenda": "Transição do programa: logo 'Jenna & Sheinelle' passando sobre o take ('And I was like… what?')",
+       "arquivo": "b06_transicao_do_programa_00-08-03.jpg"
+      },
+      {
+       "ts": "8:09",
+       "legenda": "Take que entra depois da transição: senhora em close ('And I was like… what?')",
+       "arquivo": "b06_take_que_entra_depois_da_transicao_00-08-09.jpg"
+      },
+      {
+       "ts": "8:33",
+       "legenda": "Plano aberto com o painel OPRAH ('but I didn't realize')",
+       "arquivo": "b06_plano_aberto_com_o_painel_oprah_00-08-33.jpg"
+      },
+      {
+       "ts": "9:10",
+       "legenda": "Plano aberto, Oprah no sofá ('I'm going to do it')",
+       "arquivo": "b06_plano_aberto_oprah_no_sofa_00-09-10.jpg"
+      },
+      {
+       "ts": "9:16",
+       "legenda": "Oprah em close ('Then I got off of it')",
+       "arquivo": "b06_oprah_em_close_00-09-16.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "8:01",
+       "texto": "A edição dela precisa ser assim. Aqui a gente tem uma tradução, uma transição, que no caso é do programa deles, né? Então, tipo, eles criaram na verdade essa transição. Eu preciso que vocês criem também. E aí, cara, tudo isso tem que ser conversado comigo antes para ver se tá tudo certo. Ótimo, fizeram uma uma transição ali do programa, né, com a logo do programa e tal. E aí vai para um take e aí volta. Então assim, o que que eles fazem, tá?"
+      },
+      {
+       "ts": "8:32",
+       "texto": "O programa ele é basicamente focado em naturalidade, coisas padrões do programa. Então tudo que entrar, seja take, por exemplo, tá falando do pai da Oprah lá, e aí ela vem e entra falando, por exemplo, aí faz a transição. Aí, por exemplo, vai entrar uma prova depois ali Aí vai e faz essa transição, sacou? Então, tipo, ter isso dentro da VSL é essencial e a naturalidade fica muito alta. Beleza? Deixa eu pular de novo aqui."
+      },
+      {
+       "ts": "9:04",
+       "texto": "Acho que travou aí. Tá travando demais quando eu fico compartilhando, mas enfim, deixa eu ver se destrava. Tá. Aí tá, algumas coisas são desse tipo, né, como eu falei. Deixa eu ver aqui outras coisas, tá?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "parte": "A",
+   "titulo": "A ENTRADA DA EXPERT E A TARJA DE EXPLICAÇÃO",
+   "resumo": "A expert não aparece até o fim do background, quando é apresentada com palmas. B-roll nunca entra 'do nada': passa pela transição. Layout da explicação: expert no quadradinho e a tarja embaixo como headline ('Agora a Dra. Ania vai explicar como as canetas funcionam no corpo'), tudo na paleta da Drew.",
+   "inicio": "9:20",
+   "fim": "11:26",
+   "mini": [
+    {
+     "inicio": "9:20",
+     "fim": "10:52",
+     "prints": [
+      {
+       "ts": "9:26",
+       "legenda": "Jenna ('thousands of dollars for?')",
+       "arquivo": "b07_jenna_00-09-26.jpg"
+      },
+      {
+       "ts": "9:32",
+       "legenda": "Telão: duas mulheres em vídeo caseiro na tela ('Do you know why')",
+       "arquivo": "b07_telao_00-09-32.jpg"
+      },
+      {
+       "ts": "10:12",
+       "legenda": "Jenna perguntando ('How is that')",
+       "arquivo": "b07_jenna_perguntando_00-10-12.jpg"
+      },
+      {
+       "ts": "10:18",
+       "legenda": "Entrada da expert no programa: Dra. Ania (blazer rosa) ('So, let me tell you the…')",
+       "arquivo": "b07_entrada_da_expert_no_programa_00-10-18.jpg"
+      },
+      {
+       "ts": "10:24",
+       "legenda": "B-roll: mulher com a caneta de emagrecimento ('become the most popular')",
+       "arquivo": "b07_b_roll_00-10-24.jpg"
+      },
+      {
+       "ts": "10:30",
+       "legenda": "Layout da explicação: animação do corpo com GLP-1 e GIP, expert no quadradinho e a tarja 'NOW, DR. ANIA EXPLAINS HOW THE INJECTION PENS WORK INSIDE YOUR BODY'",
+       "arquivo": "b07_layout_da_explicacao_00-10-30.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "9:20",
+       "texto": "Outra parada interessante, importante de falar aqui, que são as explicações, tá? Lá para o marketing tese, aqui já entra a expert, né? Então outra coisa, antes, até o final do background, né, até a parte que ela realmente apresenta, a expert não precisa, não pode aparecer, sacou? Então tipo, ela vai aparecer depois. Mas ela não é o foco, sabe? É como se ela tivesse, como se tivesse só as três lá, a Valerie e as duas, porque ela fica um pouco mais para o canto, sabe?"
+      },
+      {
+       "ts": "9:55",
+       "texto": "Então acho que dá para ficar de boa assim em relação a isso. E aí depois vai entrar ela em cena, aí vai ter as palmas, vai ter não sei o quê e tal. Tipo, eu vou mostrar ali na copy como é que vai ficar, mas é importante mencionar isso aqui. Por exemplo, ela vai entrar para explicar, né, E aí ela vai fazer aquele, aquela transição do programa natural que eu falei para vocês, para gerar. Aí, ó, vem um B-roll, tá ligado? Então, tipo, não é um B-roll do nada, tipo, entra essa parada, sabe?"
+      },
+      {
+       "ts": "10:27",
+       "texto": "Não é do nada, mano, não é do nada. É uma parada que eu jogo uma transição do programa que vai entrar o B-roll, tá ligado? Para te ver que isso não é que nem as VSLs padrões que a gente tá, que a gente faz. Então, tipo, tem um negócio diferente, tem toda a questão do programa, da estrutura do programa, da edição em cima do programa de TV, certo?"
+      }
+     ]
+    },
+    {
+     "inicio": "10:52",
+     "fim": "11:26",
+     "prints": [
+      {
+       "ts": "11:10",
+       "legenda": "Mesmo layout de explicação com a animação do intestino e a tarja embaixo",
+       "arquivo": "b07_mesmo_layout_de_explicacao_com_a_animaca_00-11-10.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "10:52",
+       "texto": "Então isso é extremamente importante de falar. Outra coisa, saiu do estoque, já veio para esse framework aqui, esse frame aqui, esse mockup, esse layout, onde aqui fica quadradinho a expert falando Aqui vem uma tarja, né, que vem basicamente aqui falando: agora a Doutora Ania vai explicar como as canetas, as canetas de emagrecimento funcionam dentro do corpo, sabe? Então tipo, isso prende atenção, é como se fosse uma headline, né, só que embaixo, tá ligado?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "parte": "A",
+   "titulo": "ANIMAÇÕES COM IA DO MECANISMO",
+   "resumo": "Fazer animações como as da referência (sem copiar igual): GLP-1 e GIP mandando sinal ao cérebro, a frase 'estamos bem, para de comer, começa a queimar', o GLP-1 morrendo, o estômago apagando, a pessoa engordando. Seguir a copy frase a frase (saladas, exercícios sacrificantes) com qualidade alta.",
+   "inicio": "11:26",
+   "fim": "13:09",
+   "mini": [
+    {
+     "inicio": "11:26",
+     "fim": "13:09",
+     "prints": [
+      {
+       "ts": "11:50",
+       "legenda": "Layout de explicação: animação gerada com IA ('GLP-1 and GIP')",
+       "arquivo": "b08_layout_de_explicacao_00-11-50.jpg"
+      },
+      {
+       "ts": "12:22",
+       "legenda": "Expert ('But here's the problem…')",
+       "arquivo": "b08_expert_00-12-22.jpg"
+      },
+      {
+       "ts": "12:28",
+       "legenda": "Animação: intestino com GLP-1 desenhado sobre o suéter ('quietly shut down')",
+       "arquivo": "b08_animacao_00-12-28.jpg"
+      },
+      {
+       "ts": "12:34",
+       "legenda": "Animação: corpo engordando ('And when that happens?')",
+       "arquivo": "b08_animacao_00-12-34.jpg"
+      },
+      {
+       "ts": "12:40",
+       "legenda": "Animação: mulher acumulando gordura ('Store everything.')",
+       "arquivo": "b08_animacao_00-12-40.jpg"
+      },
+      {
+       "ts": "12:52",
+       "legenda": "Estoque: mulher exausta na academia ('if you spend hours')",
+       "arquivo": "b08_estoque_00-12-52.jpg"
+      },
+      {
+       "ts": "12:58",
+       "legenda": "Expert ('to every single pound')",
+       "arquivo": "b08_expert_00-12-58.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "11:26",
+       "texto": "E aí aqui tem basicamente, por favor, aqui eles fizeram uma animação que eu peço que vocês façam também, tá? Tipo, acho que é a mesma, acho meio estranho de fazer a mesma, até porque a gente tá querendo fazer uma inovação no mercado. Mas levem como referência, tá, para gerar. E todo layout precisa ser do programa da Drew Barrymore, tá? Então tipo, precisa ter toda a paleta do programa que eu vou mostrar daqui a pouco no documento para vocês."
+      },
+      {
+       "ts": "12:01",
+       "texto": "Beleza, mas isso daqui é totalmente importante. Então olha, percebam que tem as animaçõezinhas geradas com GLP-1 e GIP, tá? Aí vê, ó, que o sinal vai enviando para o cérebro, tá? E aí aparece a frase lá: nós estamos bem, para de queimar, para de comer, vamos começar a queimar, fogo, fica magra, tá ligado? É isso, pá, estoques reais. Estoques orgânicos. Aí tem outro estoque gerado com o IA de GLP-1 morrendo, sabe, o estômago apagando."
+      },
+      {
+       "ts": "12:34",
+       "texto": "E aí tem basicamente outra animação, ó, a pessoa ficando gorda. Então assim, sigam a copy e faça essas gerações de animação, é bem simples, né, no caso dentro da copy, sabe, dentro do bloco, conforme a copy vai falando. Por exemplo, saladas, aí exercícios desgastantes, exercícios sacrificantes, entendeu? Então percebam que a qualidade dos estoques é altíssima, tá? Tanto os estoques orgânicos quanto as animações feitas com IA são muito bem feitas, beleza?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "parte": "A",
+   "titulo": "PÚBLICO 35+ E ESTOQUES DE INVERNO",
+   "resumo": "Todos os estoques, B-rolls e inserts com mulheres acima de 35-40 anos, nunca jovens. A VSL sai entre o Natal e o fim do ano, inverno lá fora: estoques com roupa de inverno; praia só quando a copy falar de praia; pegada fitness quando couber.",
+   "inicio": "13:09",
+   "fim": "15:16",
+   "mini": [
+    {
+     "inicio": "13:09",
+     "fim": "14:40",
+     "prints": [
+      {
+       "ts": "13:10",
+       "legenda": "Estoque: mulher comendo doce ('out of nowhere')",
+       "arquivo": "b09_estoque_00-13-10.jpg"
+      },
+      {
+       "ts": "13:26",
+       "legenda": "Estoque: barriga ('Your body starts…')",
+       "arquivo": "b09_estoque_00-13-26.jpg"
+      },
+      {
+       "ts": "13:35",
+       "legenda": "Expert ('inside me')",
+       "arquivo": "b09_expert_00-13-35.jpg"
+      },
+      {
+       "ts": "13:41",
+       "legenda": "Animação: sinal chegando ao cérebro ('was finally getting')",
+       "arquivo": "b09_animacao_00-13-41.jpg"
+      },
+      {
+       "ts": "13:53",
+       "legenda": "Transição do programa entrando ('and GIP')",
+       "arquivo": "b09_transicao_do_programa_entrando_00-13-53.jpg"
+      },
+      {
+       "ts": "13:59",
+       "legenda": "Layout de explicação com a animação das versões sintéticas ('With synthetic versions')",
+       "arquivo": "b09_layout_de_explicacao_com_a_animacao_das_00-13-59.jpg"
+      },
+      {
+       "ts": "14:11",
+       "legenda": "Transição do programa saindo sobre a expert ('completely. The result?')",
+       "arquivo": "b09_transicao_do_programa_saindo_sobre_a_exp_00-14-11.jpg"
+      },
+      {
+       "ts": "14:18",
+       "legenda": "Estudo rolando na tela como no celular: 'Stopping weight-loss injections can make losing fat up to 5x harder than before you started'",
+       "arquivo": "b09_estudo_rolando_na_tela_como_no_celular_00-14-18.jpg"
+      },
+      {
+       "ts": "14:30",
+       "legenda": "Estoque: mulher acima do peso, roupa de inverno ('Your body has forgotten')",
+       "arquivo": "b09_estoque_00-14-30.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "13:09",
+       "texto": "Então eu preciso, ó, os doces, sabe? Outra coisa, foquem em estoques de mulheres acima de 35, 40 anos, tá? Nada de focar tipo mulheres mais jovens. Não, tem que ser acima de 35, 40, tá? Então vai fazer B-roll, vai fazer estoque, vai fazer isso, todas as vezes que for usar inserts, né, de edição, usem acima de 35, acima de 40. Isso é essencial porque é o público-alvo, tá?"
+      },
+      {
+       "ts": "13:41",
+       "texto": "Olha aí, esse daí é basicamente outro, outra animação que eles fizeram, né, que é a mesma no caso. Reaproveitaram ali para explicar outra coisa. E aí tem as provas que elas entram na VSL, tá? Fizeram outra transição, né, para explicar outra coisa aqui das versões sintéticas e tal. Aí mandam um sinal para o— manda o sinal lá para o cérebro e tal. Aí entra a frase, aí o GLP-1 e GIP vai morrendo, né?"
+      },
+      {
+       "ts": "14:11",
+       "texto": "E transição de novo. Então, tipo, ela entra a transição, depois ela sai. E outra coisa, tá importante falar aqui para vocês, o foco dessa VSL, ela vai sair do Natal para o final do ano, e essa época do ano é inverno lá fora. Então faz sentido estoques assim, ó, tá? Obviamente, né, pessoas mais gordas e tudo mais, faz sentido usar isso daí. Para trazer."
+      }
+     ]
+    },
+    {
+     "inicio": "14:40",
+     "fim": "15:16",
+     "prints": [
+      {
+       "ts": "15:10",
+       "legenda": "Estoque: mesma mulher na varanda ('Your body has forgotten')",
+       "arquivo": "b09_estoque_00-15-10.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "14:40",
+       "texto": "Então, tipo, na parte que for falar de praia e tudo mais, beleza, pode usar. Mas quando não for, pode pegar algo mais, sei lá, um B-roll, um insert mais fitness assim, ou enfim. Mas levando em consideração, principalmente nos estoques de gordas assim, no caso com maior referência ao inverno, né, porque eles basicamente estão no inverno lá também. Então você tentar aqui, eles vão entrar, eu vou fazer uma prova, uma, eu vou entrar com estudo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "parte": "A",
+   "titulo": "ESTUDOS ROLANDO NA TELA E SETA VERMELHA",
+   "resumo": "Todo estudo entra como se a pessoa rolasse o celular com o dedo até a manchete. No mecanismo: o jardim, as células L criando GLP-1, o intestino ficando verde, o sinal parando de chegar ao cérebro. Camuflar bem a oferta dentro do formato da Drew. Seta vermelha para sinalizar no estudo.",
+   "inicio": "15:16",
+   "fim": "18:07",
+   "mini": [
+    {
+     "inicio": "15:16",
+     "fim": "16:48",
+     "prints": [
+      {
+       "ts": "15:16",
+       "legenda": "Estudo rolando na tela (manchete e subtítulo)",
+       "arquivo": "b10_estudo_rolando_na_tela_00-15-16.jpg"
+      },
+      {
+       "ts": "15:35",
+       "legenda": "Expert ('But the moment you stop?')",
+       "arquivo": "b10_expert_00-15-35.jpg"
+      },
+      {
+       "ts": "15:43",
+       "legenda": "Estudo rolando com a legenda ('after you stop, losing weight')",
+       "arquivo": "b10_estudo_rolando_com_a_legenda_00-15-43.jpg"
+      },
+      {
+       "ts": "16:01",
+       "legenda": "Animação do mecanismo: o intestino como jardim ('like a garden')",
+       "arquivo": "b10_animacao_do_mecanismo_00-16-01.jpg"
+      },
+      {
+       "ts": "16:09",
+       "legenda": "Animação: intestino ácido ('is too acidic?')",
+       "arquivo": "b10_animacao_00-16-09.jpg"
+      },
+      {
+       "ts": "16:22",
+       "legenda": "Animação: intestino com GLP-1 sobre o suéter ('turns your gut')",
+       "arquivo": "b10_animacao_00-16-22.jpg"
+      },
+      {
+       "ts": "16:34",
+       "legenda": "Transição do programa ('these hormones?')",
+       "arquivo": "b10_transicao_do_programa_00-16-34.jpg"
+      },
+      {
+       "ts": "16:46",
+       "legenda": "Expert ('this simple recipe')",
+       "arquivo": "b10_expert_00-16-46.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "15:16",
+       "texto": "Todos os estudos da VSL elas vão entrar assim, tá, é rolando a tela, então é como se fosse a pessoa tivesse acessando o celular dela um estudo e ela vai lá e rola a tela para cima para ver o estudo, tá ligado? Então vai ser assim. Tá? Então, por exemplo, aqui ele rolou ali basicamente e abriu o estudo, tá? Então, tipo, isso é extremamente, extremamente essencial, ó, tá vendo? Aí tem lá a manchete, tá ligado?"
+      },
+      {
+       "ts": "15:47",
+       "texto": "Então isso é extremamente importante, tá? Toda essa ela vai ser assim, todos os momentos importantes. Perceba que aqui no mecanismo tem muita GLP-1 ali, o jardim, a comparação com o jardim, as células L criando o GLP-1 lá dentro do corpo, sabe? O GLP-1 dentro do intestino ficando verde, sabe? Então tipo assim, tudo que for falando na copy, ir gerando, tá ligado?"
+      },
+      {
+       "ts": "16:19",
+       "texto": "Os B-rolls de qualidade, pílulas, joga isso daí. IA também fazendo a questão da animação ali do intestino e tal. Com GLP-1. Então, ó, aqui morre, né? E aí é interessante isso daí, ó. Aí para de chegar o sinal lá no cérebro, sabe, mano? Eu tô gastando um puta tempo nisso porque isso é extremamente essencial para essa VSL, e é 80/20 da VSL."
+      }
+     ]
+    },
+    {
+     "inicio": "16:48",
+     "fim": "18:07",
+     "prints": [
+      {
+       "ts": "16:53",
+       "legenda": "Animação: intestino neutralizando o ácido ('the pH, and neutralizes that acid')",
+       "arquivo": "b10_animacao_00-16-53.jpg"
+      },
+      {
+       "ts": "17:01",
+       "legenda": "Animação: intestino produzindo GLP-1 e GIP ('producing GLP-1')",
+       "arquivo": "b10_animacao_00-17-01.jpg"
+      },
+      {
+       "ts": "17:32",
+       "legenda": "Transição do programa ('Yeah, let's see it')",
+       "arquivo": "b10_transicao_do_programa_00-17-32.jpg"
+      },
+      {
+       "ts": "17:38",
+       "legenda": "Layout de estudo: JCEM (The Journal of Clinical Endocrinology & Metabolism) com a tarja 'HOW BAKING SODA WORKS IN YOUR GUT TO REDUCE HUNGER SIGNALS'",
+       "arquivo": "b10_layout_de_estudo_00-17-38.jpg"
+      },
+      {
+       "ts": "17:51",
+       "legenda": "Estudo rolando com a ressonância funcional ('used functional MRI')",
+       "arquivo": "b10_estudo_rolando_com_a_ressonancia_funcion_00-17-51.jpg"
+      },
+      {
+       "ts": "18:01",
+       "legenda": "Seta vermelha apontando a área da fome na ressonância ('See those hunger…')",
+       "arquivo": "b10_seta_vermelha_apontando_a_area_da_fome_n_00-18-01.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "16:48",
+       "texto": "Receitinhas caseiras também, sabe? Essas gerações com IA, tudo, tudo que eu tô falando é extremamente importante. Antes de tudo nessa VSL, tá? Trazer essa camuflagem, fazer uma camuflagem muito bem feita dessa oferta dentro desse formato do programa da Drew é extremamente essencial. E a gente vai criar com base nessas referências algo melhor, sabe? Da pessoa ver, da pessoa entender. Então, tipo, todas as evoluções de VSLs validadas, elas passaram por essa evolução de edição também, tá?"
+      },
+      {
+       "ts": "17:22",
+       "texto": "As primeiras, elas tinham basicamente uma edição muito ruim, tudo travado. E essa daqui foi a mais natural que a gente teve até agora. Então a gente precisa bater o controle dela, precisa tirar o controle dela. E exatamente assim, outro estudo na tela, né? Aí aqui, por exemplo, como baking soda funciona no seu intestino para reduzir sinais de fome. Aí entra basicamente o mesmo layout, e aí entra o estudo, que aí vai rolando estudo com o dedo, como se a pessoa rodasse com o dedo estudo."
+      },
+      {
+       "ts": "17:53",
+       "texto": "E aparece lá, tá ligado? Então tipo, mano, isso daqui é muito forte. Outra coisa que é muito forte, eles sinalizam também, ó, seta vermelha, sabe? Então isso daqui é muito bom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "parte": "A",
+   "titulo": "INGREDIENTES, DPP-4 E AMPK",
+   "resumo": "Ingredientes com estoques orgânicos de TikTok (a senhora asiática cortando gengibre), estudo rolando, animação da enzima DPP-4, GLP-1 e GIP, e a animação do AMPK: com ele desligado a comida vai para a barriga, ativado vai para a energia. Estoques realistas, pegada TikTok.",
+   "inicio": "18:07",
+   "fim": "20:01",
+   "mini": [
+    {
+     "inicio": "18:07",
+     "fim": "19:42",
+     "prints": [
+      {
+       "ts": "18:14",
+       "legenda": "Ingredientes: senhora asiática (estoque de TikTok) ('Ginger has been used')",
+       "arquivo": "b11_ingredientes_00-18-14.jpg"
+      },
+      {
+       "ts": "18:20",
+       "legenda": "Senhora cortando gengibre ('in Asian medicine')",
+       "arquivo": "b11_senhora_cortando_gengibre_00-18-20.jpg"
+      },
+      {
+       "ts": "18:26",
+       "legenda": "Gengibre em close ('is that ginger contains')",
+       "arquivo": "b11_gengibre_em_close_00-18-26.jpg"
+      },
+      {
+       "ts": "18:38",
+       "legenda": "Estudo rolando com o trecho 'DPP-4 activity' destacado",
+       "arquivo": "b11_estudo_rolando_com_o_trecho_dpp_4_activi_00-18-38.jpg"
+      },
+      {
+       "ts": "18:44",
+       "legenda": "Animação da enzima DPP-4 ('it shuts DPP-4 down')",
+       "arquivo": "b11_animacao_da_enzima_dpp_4_00-18-44.jpg"
+      },
+      {
+       "ts": "18:56",
+       "legenda": "Animação do intestino com GLP-1 e GIP ('from being destroyed')",
+       "arquivo": "b11_animacao_do_intestino_com_glp_1_e_gip_00-18-56.jpg"
+      },
+      {
+       "ts": "19:10",
+       "legenda": "Animação do AMPK: comida indo para a barriga ou para a energia (raio), fundo vermelho ('And there's…')",
+       "arquivo": "b11_animacao_do_ampk_00-19-10.jpg"
+      },
+      {
+       "ts": "19:19",
+       "legenda": "Expert ('So when AMPK is active?')",
+       "arquivo": "b11_expert_00-19-19.jpg"
+      },
+      {
+       "ts": "19:31",
+       "legenda": "Animação do AMPK ativado ('But when AMPK…')",
+       "arquivo": "b11_animacao_do_ampk_ativado_00-19-31.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "18:07",
+       "texto": "Aqui já é a parte dos ingredientes. Eu vou passar, eu tô passando isso daqui porque basicamente a nossa VSL, é construída em cima disso, tá? Aí que ele fala do ginger ale lá na parte dos ingredientes, que é Basicamente o gengibre, né? Aí usaram o quê? Stocks de TikTok, stocks orgânicos, tá ligado? A velhinha ali cortando gengibre, acho que deve ser asiática. Deixa eu colocar no 2x aqui, ó. De novo rolando o estudo, tá ligado?"
+      },
+      {
+       "ts": "18:38",
+       "texto": "Para mostrar ali a informação, a fonte, a prova. Então isso é extremamente importante. Essa animação da enzima também é importante. Que a enzima, ela, quando não tem a enzima, a célula consegue liberar o amônio. Aqui novamente outras animações com GLP-1 e GIP. E aqui é uma animação que eu quero, importante de colocar, que é sobre o AMPK, né? Aqui tem duas coisas aqui, que é a barriga, né, que é gordura, e a energia."
+      },
+      {
+       "ts": "19:13",
+       "texto": "Aí ela explica basicamente que a comida, com esse AMPK, ele, com AMPK ativo, a comida ela não vai mais para barriga, ela vai para energia. Ou seja, tu vai gastando e vai basicamente para energia, né? Aí você usa basicamente alguns estoques ali de, que nem eu falei, pegada fitness. Aqui de novo, ó, a comida indo para barriga quando tá desligado o AMPK, e quando tá ativado ele vai para energia."
+      }
+     ]
+    },
+    {
+     "inicio": "19:42",
+     "fim": "20:01",
+     "prints": [
+      {
+       "ts": "19:46",
+       "legenda": "Estoque: mulher plus size de rosa ('your hips, your thighs')",
+       "arquivo": "b11_estoque_00-19-46.jpg"
+      },
+      {
+       "ts": "19:58",
+       "legenda": "Expert ('years of research')",
+       "arquivo": "b11_expert_00-19-58.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "19:42",
+       "texto": "Ele é usado, a gordura vai, a comida vai ser usada como energia. Então vejam que tudo é muito realístico, velho, tanto os B-rolls, sabe, tipo assim, é bem, bem massa assim, tipo pegada muito de TikTok. Isso é extremamente importante de utilizar porque o nosso público ele é esse, beleza."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "parte": "A",
+   "titulo": "TRANSFORMAÇÃO DA OPRAH E CÁPSULA X GOTAS",
+   "resumo": "Na transformação, alternar takes de vídeo e imagem (é um padrão). No laboratório: animação da cápsula sendo degradada no ácido do estômago e das gotas que chegam mais rápido ao intestino, com o estudo.",
+   "inicio": "20:01",
+   "fim": "21:02",
+   "mini": [
+    {
+     "inicio": "20:01",
+     "fim": "21:02",
+     "prints": [
+      {
+       "ts": "20:10",
+       "legenda": "Transformação da Oprah: take dela ('The food noise? Gone.')",
+       "arquivo": "b12_transformacao_da_oprah_00-20-10.jpg"
+      },
+      {
+       "ts": "20:16",
+       "legenda": "Transformação: Oprah de roxo ('I wake up with energy')",
+       "arquivo": "b12_transformacao_00-20-16.jpg"
+      },
+      {
+       "ts": "20:22",
+       "legenda": "Transformação: Oprah em vídeo ('dinner')",
+       "arquivo": "b12_transformacao_00-20-22.jpg"
+      },
+      {
+       "ts": "20:36",
+       "legenda": "Gotas: mulher pingando o produto na boca ('they… directly')",
+       "arquivo": "b12_gotas_00-20-36.jpg"
+      },
+      {
+       "ts": "20:48",
+       "legenda": "Animação/infográfico: 'Sublingual Liquid', 'up to 6x more bioactive compound', '10x faster to absorb'",
+       "arquivo": "b12_animacao_infografico_00-20-48.jpg"
+      },
+      {
+       "ts": "20:57",
+       "legenda": "Infográfico: pó e cápsula chegam ao intestino com 9-10% ativos x gotas",
+       "arquivo": "b12_infografico_00-20-57.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "20:01",
+       "texto": "E outra coisa que é interessante também, tem na parte da transformação da Oprah ali que eu falo da, que ela fala dela e tudo mais, que ela emagreceu. Vários estoques, eles fazem takes de vídeo, imagem, ó, takes de vídeo, sabe? É um padrão, tá? É um padrão. Então a gente vai fazer essa parada também na parte de laboratório. As animações geradas com a cápsula que não funciona, que tem, ó, basicamente ela é degradada lá no ácido do intestino, do estômago e tal."
+      },
+      {
+       "ts": "20:37",
+       "texto": "E aí as gotas do produto levam mais velozmente a fórmula até o intestino, são mais absorvidas. Tem um estudo lá também que mostra isso e tudo mais. E aí depois eu vou passar para o— eu vou passar basicamente depois ali para o big offer e tudo mais. Mas agora eu vou para o documento. Vocês entenderam basicamente o que que eu preciso nessa VSL, que é 80/20."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "parte": "B",
+   "titulo": "DOC: GUIA DE ELEMENTOS DE EDIÇÃO",
+   "resumo": "Começa o passo a passo no doc. Guia de elementos: formato (programa da Drew), logo da Drew no canto o vídeo todo, animação dos nomes (lower third 'Dr. Kathleen Jordan, Chief Medical Officer, Midi Health'), transição de cena de 1 s com a imagem do programa a animar. O vídeo base está em todos os blocos.",
+   "inicio": "21:03",
+   "fim": "22:19",
+   "mini": [
+    {
+     "inicio": "21:03",
+     "fim": "22:19",
+     "prints": [
+      {
+       "ts": "21:08",
+       "legenda": "Fim da revisão da VSL escalada: infográfico 'Side-by-side: bioactive compound that reaches the gut' (pó 9%, cápsula 10% x gotas sublinguais 10x)",
+       "arquivo": "b13_fim_da_revisao_da_vsl_escalada_00-21-08.jpg"
+      },
+      {
+       "ts": "21:27",
+       "legenda": "Doc volta para o Background Story: referência do programa da Drew e formato Today",
+       "arquivo": "b13_doc_volta_para_o_background_story_00-21-27.jpg"
+      },
+      {
+       "ts": "21:34",
+       "legenda": "Doc 'Elementos de Edição': 'Formato: Programa de TV - The Drew Barrymore Show', logo da Drew durante o vídeo todo, lower third 'Dr. Kathleen Jordan, Chief Medical Officer, Midi Health' e transição com o logo amarelo 'DREW'",
+       "arquivo": "b13_doc_elementos_de_edicao_00-21-34.jpg"
+      },
+      {
+       "ts": "22:07",
+       "legenda": "Elementos de Edição: [Animação dos Nomes] 3 s, [Transição de Cena] 1 s ('animar imagem abaixo'), e a sequência da transição do Today (Jenna & Sheinelle) como referência",
+       "arquivo": "b13_elementos_de_edicao_00-22-07.jpg"
+      },
+      {
+       "ts": "22:20",
+       "legenda": "Elementos de Edição: lower third da Dra. Kathleen Jordan, transição com o logo DREW e os quadros da transição do Today; '[Apresentação de Elementos da VSL no Telão - 2 s, depois amplia com cantos da tela do programa]'",
+       "arquivo": "b13_elementos_de_edicao_00-22-20.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "21:03",
+       "texto": "E agora eu vou passar basicamente, vou passar basicamente o que que vai rolar, né, de edição e tudo mais ali em cima, tá. Eu não vou me alongar, eu vou simplesmente passar por cima porque esse daqui eu já passei muito com vocês, tá. Mas o que que vai ser, né, vai ser basicamente essa parada do programa. E eu coloquei aqui uma guia de elementos de edição, que seria o quê? Seria basicamente formato, seria logo da Drew, que no caso é esse daqui, tá?"
+      },
+      {
+       "ts": "21:35",
+       "texto": "O vídeo base você já tem, ele tá aqui, ó, no background em todos os blocos, né? Aqui, ó, basicamente o vídeo base, tá? Com as 4 elementos de edição vai ser a logo no canto, animação dos nomes, né? Você basicamente ali quem é a pessoa e o que que ela é e tal. Isso daqui vai ser a transição, vai ser essa, essa imagem aqui, ó, do programa, que vai ser a transição, que é essa transição aqui de baixo."
+      },
+      {
+       "ts": "22:10",
+       "texto": "Então vocês vão ter que gerar, gerar e animar essa parada, criar esse efeito de transição com esse mockup de cima, beleza? E aí eu deixo para vocês, já tá tudo aqui."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "parte": "B",
+   "titulo": "TELÃO E TAKES GERADOS",
+   "resumo": "Apresentação no telão: depoimentos e elementos aparecem no telão do programa, recortado na vertical, e depois ampliam com as laterais nas cores do programa. Takes delas olhando para o telão não existem no vídeo base e precisam ser gerados com máxima perfeição; 90-95% é lip sync, porque o público de emagrecimento sabe quando é IA.",
+   "inicio": "22:21",
+   "fim": "24:17",
+   "mini": [
+    {
+     "inicio": "22:21",
+     "fim": "23:51",
+     "prints": [
+      {
+       "ts": "23:00",
+       "legenda": "Elementos de Edição: telão do programa da Drew (cena no sofá) e a moldura colorida da Drew com Ben Stiller e Owen Wilson; '[Apresentação de Elementos da VSL (Prova, Estudos, etc) 5 s, sempre rolando a tela]'",
+       "arquivo": "b14_elementos_de_edicao_00-23-00.jpg"
+      },
+      {
+       "ts": "23:22",
+       "legenda": "Telão: exemplo do programa da Drew e da moldura colorida com convidados, que vira a borda do telão da VSL",
+       "arquivo": "b14_telao_00-23-22.jpg"
+      },
+      {
+       "ts": "23:45",
+       "legenda": "Telão: referência de como o elemento entra no telão e amplia com os cantos do programa, seguida do mockup do estudo/animação (intestino)",
+       "arquivo": "b14_telao_00-23-45.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "22:21",
+       "texto": "Apresentação no telão, vai ter alguns momentos que vai aparecer alguma coisa no telão. Tá, como depois vai entrar, por exemplo, mulheres dando depoimentos, vai entrar algumas coisas ali. Basicamente, acho que só são as mulheres ali dando depoimento. Enfim, vai aparecer no telão. Como aparece no telão? Exatamente assim. Obviamente não vai pegar tudo isso aqui, né, porque tá na horizontal, mas vai pegar ali um frame vertical que vai aparecer ali basicamente o que tiver que aparecer. Por exemplo, elas conversando com a fulana."
+      },
+      {
+       "ts": "22:53",
+       "texto": "Então, tipo, obviamente, obviamente tem alguns takes que vão precisar ser gerados com IA, como por exemplo elas olhando para o telão. Esse take ele não existe, não existe, não existe no vídeo base para fazer lip sync. Então vocês vão ter que gerar com a máxima perfeição possível essa conversa, sabe, delas olhando para o telão ali, mas 90%, 95% vai ser lip sync, tá?"
+      },
+      {
+       "ts": "23:23",
+       "texto": "É o que funciona no mercado. As pessoas estão extremamente céticas, elas sabem quando é IA, tá? Principalmente o público de emagrecimento. Beleza, jogou no telão, vai encher a tela, vai aproximar a tela. Isso daqui foi só uma imagem que ela recortou, mas no caso aqui vai ficar vertical, né? E essas laterais ali, ó, com essas cores aqui, que é do programa. Tá, então tipo que nem aqui, ó, essas cores são tudo do programa. Então tipo todos esses frames são do programa."
+      }
+     ]
+    },
+    {
+     "inicio": "23:51",
+     "fim": "24:17",
+     "prints": [
+      {
+       "ts": "24:03",
+       "legenda": "Volta ao topo dos Elementos de Edição: logo DREW, transição do Today e o telão",
+       "arquivo": "b14_volta_ao_topo_dos_elementos_de_edicao_00-24-03.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "23:51",
+       "texto": "Isso daqui foi o que eu falo, que eu mostrei para vocês ali, que vai precisar ser gerado, né, dentro desse mockup dessas cores, tipo aquele negócio de Copacabana lá e tal, é uma parada que ela usa esses negócio aqui e tal, essas cores. Então tipo tudo isso é para a gente ter o máximo, máximo de normalidade dentro do programa, tá?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "parte": "B",
+   "titulo": "BACKGROUND: A VALERIE",
+   "resumo": "Duas apresentadoras e a Valerie; a expert só aparece quando entra. Take da Valerie já gerado para animar; palmas e câmera no público recortadas do vídeo original (volta do programa); fotos da Valerie (casamento, o marido que morreu, mais pesada, magra, engordou de novo, antes e depois); falas direcionadas para a câmera.",
+   "inicio": "24:17",
+   "fim": "25:59",
+   "mini": [
+    {
+     "inicio": "24:17",
+     "fim": "25:59",
+     "prints": [
+      {
+       "ts": "24:28",
+       "legenda": "Background: copy 'Ladies, you have no idea! We're back with the wonderful Valerie Bertinelli…' [Sunny Anderson], com take exato da Sunny no programa da Drew e o formato da Sheinelle no Today",
+       "arquivo": "b15_background_00-24-28.jpg"
+      },
+      {
+       "ts": "24:34",
+       "legenda": "Background: Oprah no Today ('as much as mine'), copy 'I won't lie: no woman has had her weight struggle more exposed than me…' e '[NARRAÇÃO FEMININA E STOCKS DA VALERIE CONFORME COPY]'",
+       "arquivo": "b15_background_00-24-34.jpg"
+      },
+      {
+       "ts": "24:40",
+       "legenda": "Background: B-rolls de referência da narração e o primeiro take da Dra. Kathleen Jordan (camisa preta, microfone) com 'obesity is a chronic disease, not a personal failure'",
+       "arquivo": "b15_background_00-24-40.jpg"
+      },
+      {
+       "ts": "25:09",
+       "legenda": "Background: '[AQUI VAI TER PALMAS E CÂMERA NO PÚBLICO, COMO SE TIVESSE VOLTANDO PRO PROGRAMA, RECORTAR DO VÍDEO O TRECHO]' com a plateia da Drew aplaudindo e o take da Drew em seguida",
+       "arquivo": "b15_background_00-25-09.jpg"
+      },
+      {
+       "ts": "25:15",
+       "legenda": "Background: take de referência da Oprah e B-rolls da narração da Valerie",
+       "arquivo": "b15_background_00-25-15.jpg"
+      },
+      {
+       "ts": "25:27",
+       "legenda": "Background: referências de B-rolls da Oprah (rosa, New York Post 'Oprah Winfrey recalls Joan Rivers…', 'everybody's jokes') e a copy 'All those years in the tabloids…'",
+       "arquivo": "b15_background_00-25-27.jpg"
+      },
+      {
+       "ts": "25:33",
+       "legenda": "Background: B-roll exato da capa da People 'Valerie Bertinelli — Bikini body at 48!' e fotos dela; copy 'I still have the People cover bikini in the back of my closet…' e fotos do casamento",
+       "arquivo": "b15_background_00-25-33.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "24:17",
+       "texto": "Então a background vai ser que nem eu falei, vai ter as duas copas, as duas apresentadoras, a Valerie Bertinelli e a expert. Até a expert entrar de fato, ela não vai aparecer, tá? Então vai ter basicamente aqui a mesma coisa, né? Tipo, vai ser a Valerie falando. Eu coloquei várias coisas já aqui, coloquei foto para usar, coloquei as referências aqui, vocês vão ter as referências visuais aqui. Aqui vai ser o take que ela vai estar falando. Então você vai animar isso daqui que eu já gerei, né, como se fosse essa aqui."
+      },
+      {
+       "ts": "24:51",
+       "texto": "Aqui o take da outra, no caso vai ser take da Valerie e tudo mais. Aqui vai ter palmas e câmera no público como se tivesse voltando do programa, do programa, recortar o vídeo, o trecho do vídeo, que no vídeo original já tem isso. É isso assim, não utilizar isso daqui, o orgânico, que essa parte aqui é basicamente só comentada, né, só é só narração lá, que nem vocês viram lá da Oprah. E aí vai aqui mesmo, vai começar o programa, é quando ela vem, aí começa o papo com a Valerie, né."
+      },
+      {
+       "ts": "25:26",
+       "texto": "Então a Valerie vai estar ali, vai estar falando e tal. Tem a foto dela para usar aqui, tem algumas fotos que eu coloquei dela, fotos do casamento, que ela, que o cara morreu Aqui tem fotos dela extremamente maior, aqui já tava magra como um jarro, aqui já voltou a engordar, aqui tem um antes e depois. Se atenta também, muita coisa que alguns momentos tem falas direcionadas para câmera, sabe? Então tipo, alguns momentos vai ser olhando para câmera, então isso é importante ali colocar, tá?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "parte": "B",
+   "titulo": "ENTRADA DA EXPERT E O TELÃO 'WEIGHT GAIN'",
+   "resumo": "B-rolls gerados da expert, inclusive fazendo a receita dentro do programa da Drew; estilos de câmera; aplausos, a doutora na tela, as meninas e a plateia aplaudindo; segue a copy com estoques e animações. O frame 'weight gain' atrás é o telão a usar: apagar o texto, pessoa em 9:16 no meio, bordas animadas.",
+   "inicio": "25:59",
+   "fim": "27:35",
+   "mini": [
+    {
+     "inicio": "25:59",
+     "fim": "27:35",
+     "prints": [
+      {
+       "ts": "26:03",
+       "legenda": "Entrada da expert: copy 'And speaking of her… Dr. Kathleen Jordan is here. America's leading authority on obesity…' com B-rolls de referência (cientista no laboratório, Oprah com a médica 'behind the scenes')",
+       "arquivo": "b16_entrada_da_expert_00-26-03.jpg"
+      },
+      {
+       "ts": "26:09",
+       "legenda": "Entrada da expert: B-roll da médica de jaleco com 'baking soda' e fotos da Valerie antes e depois; 'Right. And, for the first time in my life, the weight didn't come back'",
+       "arquivo": "b16_entrada_da_expert_00-26-09.jpg"
+      },
+      {
+       "ts": "26:15",
+       "legenda": "Entrada da expert: mesmas referências (médica de jaleco preparando bicarbonato, Valerie antes e depois) e o take exato da Drew em seguida",
+       "arquivo": "b16_entrada_da_expert_00-26-15.jpg"
+      },
+      {
+       "ts": "26:28",
+       "legenda": "Entrada da expert: 'Dr. Jordan, welcome.' com takes exatos da Drew e da convidada aplaudindo no programa",
+       "arquivo": "b16_entrada_da_expert_00-26-28.jpg"
+      },
+      {
+       "ts": "26:43",
+       "legenda": "Fim do mecanismo no doc: animação 'BALANCED PH = HIGH PRODUCTION' (intestino com GLP-1) e o diálogo 'That's the whole secret, ladies…'",
+       "arquivo": "b16_fim_do_mecanismo_no_doc_00-26-43.jpg"
+      },
+      {
+       "ts": "27:01",
+       "legenda": "Telão do programa: referência exata com o painel 'weight gain' atrás das apresentadoras (cena do telão a usar) e take da Valerie de óculos",
+       "arquivo": "b16_telao_do_programa_00-27-01.jpg"
+      },
+      {
+       "ts": "27:33",
+       "legenda": "Mesma cena do 'weight gain' no telão da Drew, com a Valerie em close logo abaixo",
+       "arquivo": "b16_mesma_cena_do_weight_gain_no_telao_da_dr_00-27-33.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "25:59",
+       "texto": "Aqui vai ser a entrada da expert, eu coloquei ali gerar alguns B-rolls dela e tal. Como esse aqui, como esse aqui, aqui ela fazendo receita dentro do programa da Drew, tá? Então tipo tudo isso, cara, tudo isso, tudo isso. Aí aqui eu coloquei as conversas, né, de estilo de câmeras aqui, tudo mais. E aí ela aqui tem um para— aqui tem a entrada dela, né?"
+      },
+      {
+       "ts": "26:29",
+       "texto": "Aí tem aqui basicamente, aqui tem aplausos, aparece a doutora na tela. As meninas aplaudindo, plateia também. Daí continua a copy, aí continua a copy aqui e tal, estoques, a background. É isso, é o marketing testes. Já passei com vocês ali basicamente o que que vai ter, né? Então tipo essa parada de estoques e tudo mais, animações, estoques reais. Eu coloquei muita coisa aqui já para vocês terem base, referência. Aqui é uma parada que é interessante. Tem esse frame de weight gain ali atrás do telão."
+      },
+      {
+       "ts": "27:03",
+       "texto": "Então esse é o telão que a gente vai utilizar, sacou? Então quando vocês forem, por exemplo, colocar alguém para falar aqui, imagina que apaga esse weight gain, deixa vertical aqui, e aí fica as bordas, essas bordas animadas ali com esses símbolos, né? E no meio vai ter a pessoa falando, tá? É como se tivesse— mantém ali a horizontal, né? Esse horizontalzão. E vai ficar como se fosse 9 por 16 ali, aqui, tá? E a pessoa aparece."
+      },
+      {
+       "ts": "27:34",
+       "texto": "Beleza."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "parte": "B",
+   "titulo": "TRECHO MIDIÁTICO (NBC NEWS)",
+   "resumo": "Recortar o trecho exato da NBC News (existe de verdade) e adaptar ao 4:5 com a moldura, seguindo a minutagem e a copy do doc. Estoques de divórcio e de uma senhora fazendo a receita de bicarbonato.",
+   "inicio": "27:36",
+   "fim": "28:19",
+   "mini": [
+    {
+     "inicio": "27:36",
+     "fim": "28:19",
+     "prints": [
+      {
+       "ts": "27:39",
+       "legenda": "Trecho midiático: '[Trecho Midiático da NBC News] FDA orders warning on popular GLP-1 weight loss drugs [min 00:00 - 00:35]' com o texto exato a recortar",
+       "arquivo": "b17_trecho_midiatico_00-27-39.jpg"
+      },
+      {
+       "ts": "28:17",
+       "legenda": "Doc: B-rolls do mecanismo (intestino 'it neutralizes the acid', 'shutting down') e do copo de bicarbonato ('calling the baking soda')",
+       "arquivo": "b17_doc_00-28-17.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "27:36",
+       "texto": "Outra coisa importante, interessante, aqui vai ter trecho midiático. Então vai ser um trecho exato recortado. Vocês vão recortar esse trecho, adaptar para o formato, né? Não sei se é 9 por 16, mas é um formato, acho que é 4 por 5 ali e tal. E vocês vão colocar esse frame, colocar a coisa da NBC News como se fosse um recorte da NBC News, que esse daqui realmente existe. Aí vocês vão simplesmente recortar e colar, beleza? Tá aqui a minutagem exata e tá aqui a cópia para vocês se guiarem aí onde cortar."
+      },
+      {
+       "ts": "28:11",
+       "texto": "Aqui, Stocks fala de divórcio fazendo receita de bicarbonato, e tem uma senhora fazendo alguns B-rolls ali."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "parte": "B",
+   "titulo": "A DEMONSTRAÇÃO DOS RECIPIENTES (pH)",
+   "resumo": "Referência na montagem 25:13. Gerar na cozinha do programa da Drew, com a Drew e a Dra. Kathleen. Recipiente da esquerda '7 AM', da direita '10 PM'; fitas de pH ficam vermelhas; bicarbonato na esquerda só borbulha, na direita fica esbranquiçado; fita da direita fica verde; 2 blocos de gordura: na esquerda nada, na direita derrete; fecha com 'pH balanceado, alta produção de GLP-1'.",
+   "inicio": "28:20",
+   "fim": "33:37",
+   "mini": [
+    {
+     "inicio": "28:20",
+     "fim": "29:51",
+     "prints": [
+      {
+       "ts": "28:23",
+       "legenda": "Demonstração (referência): Dr. Oz e Oprah com dois recipientes de líquido verde, 'it's not at the ideal pH' e a animação 'HIGH ACIDITY = NO HORMONES'; copy 'Look at these two containers…'",
+       "arquivo": "b18_demonstracao_00-28-23.jpg"
+      },
+      {
+       "ts": "29:03",
+       "legenda": "Demonstração: as mesmas referências com a copy do recipiente que representa o fluido do intestino",
+       "arquivo": "b18_demonstracao_00-29-03.jpg"
+      },
+      {
+       "ts": "29:25",
+       "legenda": "Demonstração: bloco da Dra. Kathleen Jordan com as referências do Dr. Oz e da Oprah",
+       "arquivo": "b18_demonstracao_00-29-25.jpg"
+      },
+      {
+       "ts": "29:43",
+       "legenda": "Demonstração: print de referência da cozinha do programa da Drew (Drew na bancada) colado no doc, onde os recipientes serão gerados",
+       "arquivo": "b18_demonstracao_00-29-43.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "28:20",
+       "texto": "E aqui vem a demonstração. Essa demonstração, se vocês sentirem dificuldade, vocês me falem que eu passo para vocês. Na verdade, eu vou passar agora aqui, só um minuto que eu vou colocar o link aqui. Aqui, voltando, vocês vão— eu vou colocar aqui, ó, exatamente, é montagem 25:13, tá? A partir dele."
+      },
+      {
+       "ts": "28:51",
+       "texto": "Então, tipo, vocês vão ver esse vídeo aqui nessa minutagem que vai ter basicamente explicação dessa extração, tá? É uma versão bem mais curta que eu fiz. No caso, é basicamente dois recipientes ali. Aqui vai ser dentro do programa da Drew. Também vou colocar agora aqui o print de referência para vocês terem uma ideia de onde vão gerar isso. Pronto, vou colocar agora aqui, ó, a referência, tá? Lá no programa da Drew é basicamente, acho que não foi, é basicamente como se fosse uma cozinha, né?"
+      },
+      {
+       "ts": "29:28",
+       "texto": "Então vocês vão pegar e vão gerar esses recipientes aqui dentro, tá? Nesse frame aqui e tudo mais. Só que obviamente os recipientes ali, tá? E aqui quem vai estar do lado vai ser a Drew e a Doutora Kathleen, tá? E aí obviamente vai ser uma parte gerada com IA que vai ser feito isso daí."
+      }
+     ]
+    },
+    {
+     "inicio": "29:52",
+     "fim": "31:21",
+     "prints": [
+      {
+       "ts": "30:09",
+       "legenda": "Demonstração: cozinha da Drew + referências do Dr. Oz/Oprah e da animação de acidez",
+       "arquivo": "b18_demonstracao_00-30-09.jpg"
+      },
+      {
+       "ts": "30:39",
+       "legenda": "Demonstração: Dr. Oz e Oprah despejando bicarbonato ('soda is starting to turn green'); copy 'Container 1 is your gut at 7 a.m. Container 2 is 10 p.m.…'",
+       "arquivo": "b18_demonstracao_00-30-39.jpg"
+      },
+      {
+       "ts": "31:19",
+       "legenda": "Demonstração: trecho 'Now watch the miracle when we alkalize at the right time, at 10 p.m.…' selecionado no doc",
+       "arquivo": "b18_demonstracao_00-31-19.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "29:52",
+       "texto": "E outra coisa, eu quero que isso fique o mais natural possível, assim como foi feito aqui, com o máximo, máxima perfeição. Dr. Oz, máxima perfeição, Oprah também. Então a gente tem que buscar excelência máxima, tá, aqui dentro da geração industrial. Então aqui, por exemplo, vai ter os dois recipientes, né. O primeiro container aqui, esse aqui vai ter escrito ali 7 AM, e o da direita vai ter 10 PM, que no caso são os horários."
+      },
+      {
+       "ts": "30:24",
+       "texto": "Eu falei aqui para colocar. E aí primeiramente ele vai mostrar os recipientes, depois ele vai colocar as fitas para medir o pH. As duas vão dar vermelho, né? Aí ela, aí ele vai colocar na direita, não é na esquerda, vai colocar na direita o baking soda. Na verdade, ele vai colocar nos dois aqui, tá? Ele vai colocar primeiro na esquerda aqui. É, eu tinha acabado, eu vou colocar aqui o comentário, eu vou arrumar. Mas ele vai colocar aqui, por exemplo, se você coloca o baking soda às 7 horas da manhã, veja Aí ele vai colocar, sacou, no recipiente 1."
+      },
+      {
+       "ts": "31:02",
+       "texto": "Só que não vai acontecer nada, vai começar a borbulhar, tá, começar a borbulhar só, vai começar a borbulhar. E aí agora veja o milagre da alcalinização quando a gente coloca as 10. Aí ele coloca na direita, né, no caso é o pote 2, e aí começa a ficar dessa cor, entendeu?"
+      }
+     ]
+    },
+    {
+     "inicio": "31:22",
+     "fim": "32:59",
+     "prints": [
+      {
+       "ts": "31:59",
+       "legenda": "Demonstração: trecho 'If you take baking soda at 7 a.m., watch: it foams and fizzes…' destacado em amarelo (comentário do Marcos)",
+       "arquivo": "b18_demonstracao_00-31-59.jpg"
+      },
+      {
+       "ts": "32:45",
+       "legenda": "Demonstração: 'The strip goes from red to GREEN, the perfect pH' e as referências da gordura nos recipientes ('lowering the gut's acidity')",
+       "arquivo": "b18_demonstracao_00-32-45.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "31:22",
+       "texto": "Então, por exemplo, aqui Vou até colocar logo, senão vou me esquecer. Ele coloca primeiro no recipiente da esquerda e sobe uma borbulha, depois coloca na direita. E fica branco."
+      },
+      {
+       "ts": "31:55",
+       "texto": "É um branco meio esbranquiçado ali, tá? Mas essa reação que acontece, tá? Aí depois ele vem, fala: the strips goes from red to green pH. Aqui no caso vai ser basicamente as fitas, né? Ele coloca de novo as fitas. As fitas de pH, que aí no caso na direita aqui vai ficar verde."
+      },
+      {
+       "ts": "32:32",
+       "texto": "No caso, a direita fica verde, tá? Basicamente ele vai colocar na direita só aqui. Tá? E aí só vai colocar na direita a fita, até deixar claro aqui, na direita, e ela fica verde."
+      }
+     ]
+    },
+    {
+     "inicio": "32:59",
+     "fim": "33:37",
+     "prints": [
+      {
+       "ts": "33:07",
+       "legenda": "Demonstração: os 2 blocos de gordura (Dr. Oz e Oprah segurando a gordura) e a copy 'In container 1… nothing happens. Now look at container 2…'",
+       "arquivo": "b18_demonstracao_00-33-07.jpg"
+      },
+      {
+       "ts": "33:23",
+       "legenda": "Demonstração: 'My God! The fat is melting away completely!' e a animação 'BALANCED PH = HIGH PRODUCTION'",
+       "arquivo": "b18_demonstracao_00-33-23.jpg"
+      },
+      {
+       "ts": "33:30",
+       "legenda": "Fim da demonstração: 'Okay, Dr. Jordan, but how do we actually make this real alkaline ritual?' e B-rolls do intestino ('it neutralizes the acid', 'and GIP again')",
+       "arquivo": "b18_fim_da_demonstracao_00-33-30.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "32:59",
+       "texto": "Pronto, perfeito. Aí tá, tá, tá, porque o ácido neutralizou e tal, tal, tal. E para provar isso eu vou colocar ali basicamente 2 blocos de gordura. Aí ele vai, coloca na da esquerda nada funciona, que no caso vai ser como se fosse da direita aqui, né? E quando ele colocar na da direita, que é como se fosse da esquerda, vai derreter a gordura. E aí basicamente tem uns toquezinho aqui mostrando isso, né? pH balanceado, alta produção de GLP-1, tá?"
+      },
+      {
+       "ts": "33:30",
+       "texto": "E aqui termina a demonstração. Depois continua ali e tudo mais, os estudos que eu já mostrei para vocês e tal."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "parte": "B",
+   "titulo": "PRODUTO E O LABORATÓRIO VITAL CORE NATURALS",
+   "resumo": "Os potes de farmácia que não funcionam (gengibre, berberina). Gerar o laboratório Vital Core Naturals (trocar o nome e a logo da referência) com a expert lá dentro; muitos estoques reais de laboratório; a pílula derretendo no estômago e as gotas indo direto ao intestino.",
+   "inicio": "33:38",
+   "fim": "34:50",
+   "mini": [
+    {
+     "inicio": "33:38",
+     "fim": "34:50",
+     "prints": [
+      {
+       "ts": "33:43",
+       "legenda": "Produto: takes da Sunny/Sheinelle ('So… the medications') e B-roll do supermercado ('99% of dietary supplements on the market use low-quality raw materials')",
+       "arquivo": "b19_produto_00-33-43.jpg"
+      },
+      {
+       "ts": "33:49",
+       "legenda": "Produto: B-rolls de bicarbonato e suplementos na prateleira e os potes de farmácia que não funcionam (Ginger Root, Berberine na Amazon)",
+       "arquivo": "b19_produto_00-33-49.jpg"
+      },
+      {
+       "ts": "33:55",
+       "legenda": "Produto: 'Of course they can, Drew. I found a simple way…' com B-rolls da médica e do laboratório BioActive Naturals (referência a trocar pelo Vital Core Naturals)",
+       "arquivo": "b19_produto_00-33-55.jpg"
+      },
+      {
+       "ts": "34:01",
+       "legenda": "Produto: 'I knocked on the door of VitalCore Naturals…' sobre as referências do laboratório (fachada, aperto de mão, máquinas)",
+       "arquivo": "b19_produto_00-34-01.jpg"
+      },
+      {
+       "ts": "34:15",
+       "legenda": "Produto: B-rolls reais de laboratório ('And I asked them', 'we had a formula', 'liquid formula', 'the sodium bicarbonate')",
+       "arquivo": "b19_produto_00-34-15.jpg"
+      },
+      {
+       "ts": "34:29",
+       "legenda": "Produto: animação da cápsula se desfazendo no estômago ('45 minutes', 'up to 60% of the…') e das gotas sublinguais ('they absorb directly', 'to the bloodstream')",
+       "arquivo": "b19_produto_00-34-29.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "33:38",
+       "texto": "E aí tem a parte do produto. O produto basicamente vai ser também, como eu falei aqui, ela fala basicamente alguns, de alguns potes de farmácia que não funcionam, como gengibre, berberina. Coloquei aqui eles. Aqui vai ser necessário gerar alguns, algumas imagens desse laboratório que eu dei o nome de Vital Core Naturals. Então tipo vai trocar o nome do laboratório, logo também. E aí no caso vai ser gerado aqui à frente, vai ser gerado logo dentro, vai ser gerado ela aqui lá dentro com a logo e tudo mais, que no caso é a nossa expert."
+      },
+      {
+       "ts": "34:17",
+       "texto": "Vários estoques reais, reais, não é IA, reais de laboratório, dentro de laboratório, tá? Isso é muito importante. Aqui já é IA, né, tem todos os ingredientes aqui, mas a maioria ali são, são B-rolls reais ali dentro de laboratório. Aqui tem a pílula, né, que eu já falei ali, que vai gerar em A, que no caso ela dentro do estômago ali derretendo sem funcionar e tudo mais. E as gotas que vão diretamente para o intestino, acelera um GLP-1 e tudo mais."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "parte": "B",
+   "titulo": "TRANSFORMAÇÃO DA VALERIE E DEPOIMENTOS NO TELÃO",
+   "resumo": "Antes e depois da Valerie frase a frase, celebridades com antes e depois, e os depoimentos no telão (centralizado com as laterais do layout), com a conversa delas com a mulher do telão. Jogo de câmera telão x tela cheia, letterings, B-rolls de alta qualidade, 35+.",
+   "inicio": "34:51",
+   "fim": "36:11",
+   "mini": [
+    {
+     "inicio": "34:51",
+     "fim": "36:11",
+     "prints": [
+      {
+       "ts": "34:54",
+       "legenda": "Transformação: Valerie antes e depois (preto) e foto no espelho; copy '3 months of this every night, and I lost 47 pounds…'",
+       "arquivo": "b20_transformacao_00-34-54.jpg"
+      },
+      {
+       "ts": "35:00",
+       "legenda": "Transformação: Valerie no espelho e copy 'For the first time in years, I sleep through the night…' com trechos destacados",
+       "arquivo": "b20_transformacao_00-35-00.jpg"
+      },
+      {
+       "ts": "35:06",
+       "legenda": "Celebridades: Melissa McCarthy (InStyle) e Kathy Bates antes e depois; 'And it wasn't just Val. Several celebrities started using the formula…'",
+       "arquivo": "b20_celebridades_00-35-06.jpg"
+      },
+      {
+       "ts": "35:12",
+       "legenda": "Depoimentos no telão: 'Let's go live with Eleanor, from Tulsa, Oklahoma' com o mockup do telão rosa e as referências do depoimento 1",
+       "arquivo": "b20_depoimentos_no_telao_00-35-12.jpg"
+      },
+      {
+       "ts": "35:29",
+       "legenda": "Depoimento 1 no telão ('Hi, Drew, hi, everyone… I was around 300 pounds') e B-rolls de referência",
+       "arquivo": "b20_depoimento_1_no_telao_00-35-29.jpg"
+      },
+      {
+       "ts": "35:45",
+       "legenda": "Depoimento 1 encerrando ('Hugs, Eleanor!') e a entrada do depoimento 2 ('We also have Melissa, from Knoxville, Tennessee')",
+       "arquivo": "b20_depoimento_1_encerrando_00-35-45.jpg"
+      },
+      {
+       "ts": "35:57",
+       "legenda": "Depoimento 2 ('It was my salvation!') no mockup do telão e B-rolls de antes e depois",
+       "arquivo": "b20_depoimento_2_00-35-57.jpg"
+      },
+      {
+       "ts": "36:05",
+       "legenda": "Prova social: antes e depois ('Over 67,000 American women…') e o início do financiamento ('Midlife Women's Health Fund')",
+       "arquivo": "b20_prova_social_00-36-05.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "34:51",
+       "texto": "Aqui é a parte de transformação da Valerie, que no caso vai ter estoque, vai ter esse estoque de antes e depois, vai ter ela aqui. E a cada frase eu coloquei ali o que inserir, né. De vídeo já. Aqui tem outras pessoas que fazem referência, que ela fala algumas celebridades ali, vai colocar os antes e depois. Aqui vai ser as entradas no telão, que nem eu falei, para utilizar, né? Que aqui no caso vai ser aquela parada que eu falei, vai ter o background no meio, vai ser centralizado, os lados ali vão ter as laterais do layout ainda dela e tudo mais."
+      },
+      {
+       "ts": "35:30",
+       "texto": "E aí vai ter a conversação, né, tipo elas falando ali com a mulher lá do telão. Então tipo aqui, ó, que nem aqui, tá ligado? Aqui ela fala que dá tchau para câmera, só que não faz sentido, ela teria que dar tchau lá para frente. Mas enfim, vou até descartar isso aqui. Aqui outra que entra, tá? E obviamente sempre colocando antes e depois, fazendo esse jogo de câmera de longe a pessoa no telão, a pessoa em tela cheia, antes e depois, tudo mais."
+      },
+      {
+       "ts": "36:01",
+       "texto": "Letterings aqui, qualidade de B-rolls bem alto ali, né? E é importante, que nem eu falei, de 35 para cima."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "parte": "B",
+   "titulo": "FINANCIAMENTO E A CAMPANHA 'NEW YEAR, NEW BODY'",
+   "resumo": "O financiamento de 100-200 milhões: a empresa, bandeira, ela com os investidores, a fábrica construída. Logo da campanha 'New Year, New Body' (ano novo, corpo novo) já gerada para usar.",
+   "inicio": "36:11",
+   "fim": "36:43",
+   "mini": [
+    {
+     "inicio": "36:11",
+     "fim": "36:43",
+     "prints": [
+      {
+       "ts": "36:17",
+       "legenda": "Financiamento: B-rolls 'FDA-registered facility' e 'A consortium of private wellness investors'; 'They wrote a $100 million check…' e '$200M' em verde",
+       "arquivo": "b21_financiamento_00-36-17.jpg"
+      },
+      {
+       "ts": "36:23",
+       "legenda": "Financiamento: mesma sequência com a fábrica ('We built a state-of-the-art…')",
+       "arquivo": "b21_financiamento_00-36-23.jpg"
+      },
+      {
+       "ts": "36:29",
+       "legenda": "Financiamento: '$200M' e a fábrica em Salt Lake City, Utah; logo da campanha (dourado) logo abaixo",
+       "arquivo": "b21_financiamento_00-36-29.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "36:11",
+       "texto": "Aqui tem quando ela fala que ela conseguiu um financiamento de 200 milhões, de 100 milhões de uma empresa e tal para construir e tal. Então, tipo assim, Sabe, aqui mostra a empresa, bandeira, ela ali com os caras. Aqui tem a empresa construída já e tudo mais. Então tipo, tudo isso é importante. Aqui é a logo da iniciativa da campanha New Year, New Year, New Body, ano novo, corpo novo. Então eu já gerei aqui para vocês utilizarem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "parte": "B",
+   "titulo": "BIG OFFER: B-ROLLS, GOTAS E NAD+",
+   "resumo": "Big offer padrão com detalhes diferentes. B-rolls novos e orgânicos de TikTok, nada de B-roll morto do ano passado. Gerar muitas mulheres 40+ com 6 potes na mesa da cozinha pingando o produto na boca; antes e depois; NAD+ e flacidez; vídeos, não fotos; efeito de IA na pele; o frasco.",
+   "inicio": "36:45",
+   "fim": "38:04",
+   "mini": [
+    {
+     "inicio": "36:45",
+     "fim": "38:04",
+     "prints": [
+      {
+       "ts": "36:53",
+       "legenda": "Big offer: 'We call it BalanceMelt…' com referências de produto (AlkaMelt no telão, Gumitide) e take exato da Valerie",
+       "arquivo": "b22_big_offer_00-36-53.jpg"
+      },
+      {
+       "ts": "36:59",
+       "legenda": "Big offer: 'The same hormones those expensive injections try to replace…' com B-rolls ('No needles', 'No dependency', $1.000 a $2.000)",
+       "arquivo": "b22_big_offer_00-36-59.jpg"
+      },
+      {
+       "ts": "37:05",
+       "legenda": "Big offer: B-rolls de recaída ('of birthday cake', 'All that weight') e animações do intestino ('your satiety signal')",
+       "arquivo": "b22_big_offer_00-37-05.jpg"
+      },
+      {
+       "ts": "37:15",
+       "legenda": "Big offer: 'That's why BalanceMelt is so different…' com animação do intestino, raio vermelho (AMPK) e GLP-1",
+       "arquivo": "b22_big_offer_00-37-15.jpg"
+      },
+      {
+       "ts": "37:30",
+       "legenda": "Big offer: mulheres 40+ tomando as gotas na cozinha ('From the very…', 'even 40 pounds') e o NAD+",
+       "arquivo": "b22_big_offer_00-37-30.jpg"
+      },
+      {
+       "ts": "37:36",
+       "legenda": "Big offer: 'NAD+' em neon no laboratório e B-rolls de barriga ('weight rapidly', 'lose 50 pounds')",
+       "arquivo": "b22_big_offer_00-37-36.jpg"
+      },
+      {
+       "ts": "37:48",
+       "legenda": "Big offer: NAD+ e pele ('cellular repair system'), estudo de 2024 na Molecular Metabolism e B-roll da pele 'while the fat melts'",
+       "arquivo": "b22_big_offer_00-37-48.jpg"
+      },
+      {
+       "ts": "38:00",
+       "legenda": "Big offer: mulheres 40+ com as gotas e o pote ('natural, yet powerful enough to truly help women lose…')",
+       "arquivo": "b22_big_offer_00-38-00.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "36:45",
+       "texto": "E aqui vem a big offer, tá, para fechar tudo. A big offer é basicamente bem, bem padrãozinha, com algumas coisas diferentes que eu vou mostrar para vocês, tá? Aqui tem alguns B-rolls para utilizar, do que utilizar e tudo mais como referência. Percebam que é vídeos muito orgânicos de TikTok e tudo mais, vídeos curiosos que chamam atenção. Não são B-rolls nada a ver, sabe? Ou B-rolls mortos, ou B-rolls que a gente usava o ano passado."
+      },
+      {
+       "ts": "37:17",
+       "texto": "Não, são novos, sabe? Gerar muitas, muitas mulheres acima de 40 com 6 potes na mesa da cozinha pingando o produto na boca, sabe? Que nem aqui, antes e depois. Aí aqui fala da fórmula com NAD+, aqui flacidez. Então tipo mostrar tudo isso, sabe? E vídeos, tá? Não são fotos, são vídeos. R$20 de pessoas reais mesmo assim, é tudo de TikTok."
+      },
+      {
+       "ts": "37:49",
+       "texto": "Aqui basicamente o efeito de IA, né, da pele ali, como é que fica. Aqui tem basicamente mostrando também. Aqui eu falei para gerar pingando as gotas, que nem aqui, aqui mostrando o frasco, sabe. Então basicamente isso."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "parte": "B",
+   "titulo": "O COMISSÁRIO DA FDA E A DEMONSTRAÇÃO DOS FRASCOS",
+   "resumo": "Gerar o Dr. Kyle Diamantas (comissário da FDA) falando no púlpito com o RFK e o Dr. Oz, e no laboratório repetindo a demonstração da gordura com líquido: frasco transparente como água (não derrete) x amarelo bem escuro (derrete). Antes e depois de corpo e de rosto.",
+   "inicio": "38:05",
+   "fim": "39:05",
+   "mini": [
+    {
+     "inicio": "38:05",
+     "fim": "39:05",
+     "prints": [
+      {
+       "ts": "38:06",
+       "legenda": "Comissário da FDA: B-rolls do anúncio na Casa Branca, RFK Jr. e o '[Dr. Kyle Diamantas - No laboratório]' com a copy 'Today marks the beginning of the end…'",
+       "arquivo": "b23_comissario_da_fda_00-38-06.jpg"
+      },
+      {
+       "ts": "38:16",
+       "legenda": "FDA: '[Dr. Kyle Diamantas - No púlpito ao lado do Dr. Oz e RFK JR]' com os B-rolls do anúncio ('Today marks the beginning of the end…')",
+       "arquivo": "b23_fda_00-38-16.jpg"
+      },
+      {
+       "ts": "38:22",
+       "legenda": "FDA: '[Dr. Kyle Diamantas - No laboratório]' com as referências do teste da gordura em recipientes (logo FDA, 'designed to enhance its effect', 'Sodatide fat cam')",
+       "arquivo": "b23_fda_00-38-22.jpg"
+      },
+      {
+       "ts": "38:56",
+       "legenda": "FDA: mesma demonstração de referência no laboratório (Mounjaro à esquerda x fórmula à direita) e a copy 'Here I have 2 identical containers…'",
+       "arquivo": "b23_fda_00-38-56.jpg"
+      },
+      {
+       "ts": "39:02",
+       "legenda": "Depois da FDA: antes e depois de corpo e de rosto ('I get messages every day', 'showing me their before') e 'More vibrant'",
+       "arquivo": "b23_depois_da_fda_00-39-02.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "38:05",
+       "texto": "Aqui vai ter o Dr. Kyle Diamantas, que no caso é esse cara aqui, que é o novo comissário da FDA. Então gerar ele aqui falando essa frase, essa parte aqui com o RFK e o Dr. Oz lá. E aqui ele vai fazer essa demonstração, tá, a mesma demonstração, só que obviamente trocando esse cara e trocando o conteúdo de dentro dos frascos. Ali ele usou pó, no caso a gente vai usar líquido, tá. Então líquido seria laranja, seria transparente, branco ali, tipo como se fosse água."
+      },
+      {
+       "ts": "38:42",
+       "texto": "E o outro que era roxo vai ser amarelo escuro, bem escuro, desse tom aqui, como para diferenciar da gordura, né? No caso, quando botar esse líquido amarelo escuro, vai derreter a gordura, e o outro com água não vai derreter, tá? Basicamente isso. Aqui vários antes e depois, tanto de assim quanto de rosto. A flacidez que tinha não tem mais."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "parte": "B",
+   "titulo": "DEPOIMENTOS, SENHORAS 60+ E MÉDICOS",
+   "resumo": "Depoimentos gerados em cenários diferentes (cozinha, praia, jantar), pingando as gotas no sofá; a Valerie pingando também. B-rolls de senhoras de 60-70 anos para hipertensão, diabetes e colesterol. Dr. Fung e Dr. Gundry com o produto na mão, sempre com lower third. B-rolls de milhares de pílulas ('é lixo').",
+   "inicio": "39:07",
+   "fim": "40:30",
+   "mini": [
+    {
+     "inicio": "39:07",
+     "fim": "40:30",
+     "prints": [
+      {
+       "ts": "39:08",
+       "legenda": "Depoimentos: '[Depoimento - Mãe, com o bebê]' com a referência visual exata (mulher segurando o bebê) e B-rolls da mãe antes e depois na praia",
+       "arquivo": "b24_depoimentos_00-39-08.jpg"
+      },
+      {
+       "ts": "39:21",
+       "legenda": "Depoimentos: '[Depoimento - Mulher de 50 anos]' com a referência exata e B-rolls dela no jantar e de biquíni na praia ('34 pounds lighter')",
+       "arquivo": "b24_depoimentos_00-39-21.jpg"
+      },
+      {
+       "ts": "39:29",
+       "legenda": "Como tomar: 'How do you take it? Is it safe for everyone?' e '5 drops under your tongue before bed' com B-rolls de mulheres pingando as gotas",
+       "arquivo": "b24_como_tomar_00-39-29.jpg"
+      },
+      {
+       "ts": "39:41",
+       "legenda": "Segurança: 'BalanceMelt is 100% natural…' com B-rolls do frasco, linha de produção ('batch is tested') e senhoras 60+ com o pote ('So even women with health issues can use')",
+       "arquivo": "b24_seguranca_00-39-41.jpg"
+      },
+      {
+       "ts": "39:47",
+       "legenda": "Segurança: senhoras com o produto e a copy sobre tireoide, pré-diabetes e colesterol",
+       "arquivo": "b24_seguranca_00-39-47.jpg"
+      },
+      {
+       "ts": "39:53",
+       "legenda": "Depoimento médico: '[Depoimento Médico - Jason Fung]' com a referência exata do Dr. Jason Fung na cozinha",
+       "arquivo": "b24_depoimento_medico_00-39-53.jpg"
+      },
+      {
+       "ts": "40:04",
+       "legenda": "Depoimento médico: Dr. Steven Gundry com lower third ('AlkaMelt has proven to be safer') como referência",
+       "arquivo": "b24_depoimento_medico_00-40-04.jpg"
+      },
+      {
+       "ts": "40:10",
+       "legenda": "Depoimento médico: Dr. Gundry e B-rolls de fábrica de pílulas ('They use a…', 'same pill for everyone')",
+       "arquivo": "b24_depoimento_medico_00-40-10.jpg"
+      },
+      {
+       "ts": "40:16",
+       "legenda": "Personalização: B-rolls de pílulas e o quiz da AlkaMelt ('Your age. Your weight.', 'Your main symptoms')",
+       "arquivo": "b24_personalizacao_00-40-16.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "39:07",
+       "texto": "Aí aqui são os depoimentos que eu coloquei. Gerar, né? Já tem aqui o link também. Vocês vão gerar e gerar em cenários diferentes. A própria mulher sabe. Então tipo, aqui gerou na cozinha e na praia, mesma coisa, tá? Aqui gerou num jantar comendo comida ali, tudo mais, e na praia também. Gerar, pega essa daqui, gera também. Sacou? Aqui pingando as gotas na casa, pingando as gotas no sofá da casa. Aqui a Valerie vai gerar Valerie pingando também."
+      },
+      {
+       "ts": "39:40",
+       "texto": "Aqui vários B-rolls de produção, senhoras mais idosas, que aqui eu falo de hipertensão, diabetes, colesterol. Então tipo, coloquei ali basicamente para gerar com mulheres, só que mulheres mais idosas de 60, 70 anos. Aqui os depoimentos, gerar aqui o Dr. Fang com o produto aqui na mão dele, aqui o Dr. Gundry também a mesma coisa. Como eu sempre falei, colocar os lower thirds sempre quando aparecer o médico ali, alguém entrando e o que que ele é e tal, sabe?"
+      },
+      {
+       "ts": "40:14",
+       "texto": "É importante. Vários B-rolls orgânicos ali de muitos milhares ali de pílulas, de medicamentos, assim para dar a ideia de que é lixo, sabe? Não tem nada ali. Então, tipo, é só para encher linguiça mesmo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "parte": "B",
+   "titulo": "O QUIZ",
+   "resumo": "Quiz idêntico ao da referência trocando o nome para Balance Melt e a fonte; minutagem no vídeo de referência; a demonstração calculando e os potes aparecendo.",
+   "inicio": "40:32",
+   "fim": "41:31",
+   "mini": [
+    {
+     "inicio": "40:32",
+     "fim": "41:31",
+     "prints": [
+      {
+       "ts": "40:56",
+       "legenda": "Quiz: telas do quiz da referência AlkaMelt ('Preparing your personalized formula…', 'You're a perfect match', 'This tells us exactly what your body needs')",
+       "arquivo": "b25_quiz_00-40-56.jpg"
+      },
+      {
+       "ts": "41:18",
+       "legenda": "Quiz na referência: 'AlkaMelt — What are your main goals right now?' ('a quick health profile')",
+       "arquivo": "b25_quiz_na_referencia_00-41-18.jpg"
+      },
+      {
+       "ts": "41:26",
+       "legenda": "Expert ('so we can customize')",
+       "arquivo": "b25_expert_00-41-26.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "40:32",
+       "texto": "Aqui vai ser basicamente o quiz. Aí eu vou ter que ver como é que vai ficar para esse produto, mas eu vou solicitar a geração desse quiz. Provavelmente vai ser idêntico, só vai trocar o nome do produto ali, trocar só o nome do produto basicamente, que o resto vai ser igual. Então, geral, o Connect vai ser Balance Melt e a E a fonte também ali vai trocar. E aí tem esses passos, né? Tem basicamente no vídeo também. Eu vou colocar aqui a minutagem agora, inclusive."
+      },
+      {
+       "ts": "41:03",
+       "texto": "Aqui eu coloquei basicamente o link do vídeo, né, onde vocês vão encontrar ali na minutagem como gerar esse, esse quiz, né? Como é que vai ser isso? Até coloquei aqui, eu vou mostrar para vocês. O quiz aqui, né, vai ter essa demonstração como se tivesse gravando ali, calculando e tal, e aparece os pods, tá. Então tipo, isso daí vai ser mostrado lá."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "parte": "B",
+   "titulo": "O APP MIDIBALANCE",
+   "resumo": "O app: agendamentos, médicas disponíveis a qualquer hora, Academy com treinamentos e o Circle (comunidade para antes e depois). Gerar tudo no nosso layout, celular abrindo, Start, Expert Consultations, tela rolando; referência nas minutagens 33:37 a 34:18 do vídeo.",
+   "inicio": "41:32",
+   "fim": "44:12",
+   "mini": [
+    {
+     "inicio": "41:32",
+     "fim": "43:02",
+     "prints": [
+      {
+       "ts": "41:32",
+       "legenda": "Doc: mockup 'MidiBalance' do app e a copy da seção",
+       "arquivo": "b26_doc_00-41-32.jpg"
+      },
+      {
+       "ts": "42:11",
+       "legenda": "Expert explicando o app ('so we can customize')",
+       "arquivo": "b26_expert_explicando_o_app_00-42-11.jpg"
+      },
+      {
+       "ts": "42:29",
+       "legenda": "Expert ('to our brand-new…')",
+       "arquivo": "b26_expert_00-42-29.jpg"
+      },
+      {
+       "ts": "42:35",
+       "legenda": "App na referência: tela 'Expert Consultations'",
+       "arquivo": "b26_app_na_referencia_00-42-35.jpg"
+      },
+      {
+       "ts": "42:41",
+       "legenda": "B-roll: médico com headset ('with top specialists')",
+       "arquivo": "b26_b_roll_00-42-41.jpg"
+      },
+      {
+       "ts": "42:49",
+       "legenda": "App: 'The AlkaMelt Academy'",
+       "arquivo": "b26_app_00-42-49.jpg"
+      },
+      {
+       "ts": "42:55",
+       "legenda": "B-roll: mulher no sofá ('menopause support')",
+       "arquivo": "b26_b_roll_00-42-55.jpg"
+      },
+      {
+       "ts": "43:01",
+       "legenda": "App: 'Inner Circle' (comunidade) ('Your own private…')",
+       "arquivo": "b26_app_00-43-01.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "41:32",
+       "texto": "Outra parada aqui, a gente vai dar o aplicativo, vai ser o MidiBalance App. A gente vai dar aqui basicamente mostrando por dentro as apps, no caso agendamentos e tudo mais. Médicas a qualquer momento disponíveis para consulta. Aqui vai ser uma Academy onde vai ter vários treinamentos, vídeos e tudo mais. E aqui vai ser o The Circle, que no caso vai ser um lugar para networking, para as pessoas postarem antes e depois, comentar e tudo mais."
+      },
+      {
+       "ts": "42:03",
+       "texto": "E aí, cara, como é que vai ser isso? Como é que vai ser gerado isso, tá? Obviamente eu também selecionei aqui Eu vou colocar para vocês exatamente o minuto que vai ser feito isso, que vai ser basicamente aqui, ó. E aí vocês vão ter que gerar isso, tipo assim, tudo que for gerado vai ser também congruente com dessa forma aqui, tá? Então vai abrir celular ali, ó, apertou em Start, vai ter por dentro ali o nome da pessoa, tudo mais."
+      },
+      {
+       "ts": "42:36",
+       "texto": "Expert Consultations, vai ter esse daí que eu já gerei e tal, do nosso layout. Tudo vai ser com o nosso layout, em cima do nosso layout. Então tipo, ela vai explicando tudinho e vai aparecer na tela, sacou? De novo, ó, aí vai arrastando a tela ali, mostrando e tal, sabe? Então tipo, a gente vai fazer essa mesma pegada, essa mesma parada ali. Terceiro, que vai ser a comunidade."
+      }
+     ]
+    },
+    {
+     "inicio": "43:03",
+     "fim": "44:12",
+     "prints": [
+      {
+       "ts": "43:13",
+       "legenda": "App: tela rolando dentro do celular ('on the exact…')",
+       "arquivo": "b26_app_00-43-13.jpg"
+      },
+      {
+       "ts": "43:21",
+       "legenda": "App: 'AlkaMelt App' com botão Start ('as your personal…')",
+       "arquivo": "b26_app_00-43-21.jpg"
+      },
+      {
+       "ts": "43:27",
+       "legenda": "App na referência: tela 'AlkaMelt App' com botão Start e legenda 'weight-loss coach'",
+       "arquivo": "b26_app_na_referencia_00-43-27.jpg"
+      },
+      {
+       "ts": "44:07",
+       "legenda": "App: referência exata do 'MidiBalanceApp — Experts' (consultas com especialistas, 'An endocrinologist?') e a copy 'Along with your kit, you get access to our brand-new MidiBalanceApp…'",
+       "arquivo": "b26_app_00-44-07.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "43:03",
+       "texto": "Desse Circle, tá? Ali tem estoques, tudo mais. Então, cara, é isso. Beleza, deixa eu só pegar a minutagem aqui que eu vou colocar. 34:18, 34:11, 33:45, 33:37, 33:37."
+      },
+      {
+       "ts": "43:41",
+       "texto": "Então assim, vocês vão ter basicamente tudo aqui, tá, em referência de como fazer. Beleza, colocar selecionar tudo aqui. Então vocês vão ter basicamente a referência do que fazer nesses blocos aqui, tá? Deixa eu correr um pouco aqui, senão a gente não termina."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "parte": "B",
+   "titulo": "PERGUNTA NO TELÃO, PITCH E CASHBACK",
+   "resumo": "Pergunta de uma pessoa no telão em tempo real ('5 minutos atrás', curtidas), publicações e Amazon rolando a tela, a expert fazendo isso; a campanha; o pitch com os frascos na bancada dentro do cenário da Drew; recapitulação, 90% de desconto e o cashback.",
+   "inicio": "44:20",
+   "fim": "45:26",
+   "mini": [
+    {
+     "inicio": "44:20",
+     "fim": "45:26",
+     "prints": [
+      {
+       "ts": "44:47",
+       "legenda": "Escassez: B-rolls da prateleira de frascos ('Our last batch was gone in 48 hours') e o post da Oprah no Facebook",
+       "arquivo": "b27_escassez_00-44-47.jpg"
+      },
+      {
+       "ts": "44:56",
+       "legenda": "Campanha: 'New Year, New Body' com 4 frascos 'COMPLETELY FREE' e '6 MONTHS' (mulher com a caixa de frascos)",
+       "arquivo": "b27_campanha_00-44-56.jpg"
+      },
+      {
+       "ts": "45:10",
+       "legenda": "Oferta: '6 MONTHS' e os frascos com '$98' e '$49'; 'you pay for just 2 bottles and we give you the other 4…'",
+       "arquivo": "b27_oferta_00-45-10.jpg"
+      },
+      {
+       "ts": "45:18",
+       "legenda": "Oferta: '100% CASHBACK' e convite para o programa; '[Drew Barrymore - OLHANDO PRA CÂMERA] This is it, grab your card…'",
+       "arquivo": "b27_oferta_00-45-18.jpg"
+      },
+      {
+       "ts": "45:26",
+       "legenda": "Close no doc: fala final da Valerie, agradecimentos, '27 bottles left' e o início do FAQ com a Drew",
+       "arquivo": "b27_close_no_doc_00-45-26.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "44:20",
+       "texto": "Essa parte é totalmente essencial, tá? Aqui vem no telão de novo, né, a pergunta de uma pessoa ali e tal. Então, tipo, tempo real ali, 5 minutos atrás, tá? Tantas curtidas e tal. E aí vem aqui tudo mais. Aí eu vim aqui colocando as caixas, né, para gerar aqui acabando aqui, mesma parada de rolar a tela, sabe, que eu fiz da Oprah ali. Rola a tela para publicação. É uma parada diferente. Amazon também rolando a tela."
+      },
+      {
+       "ts": "44:53",
+       "texto": "Aqui, gerando a nossa expert fazendo isso. Aqui é a campanha. Aqui vem assim que deve ser apresentado o pitch, com os frascos na bancada, dentro do cenário da Drew ali e tudo mais. Então isso é essencial ali também. Aqui ele faz uma recapitulação de tudo que a pessoa vai ter acesso. 90% de desconto. Aí que eu coloquei o cashback, não coloquei aqui de outra VSL algumas coisas também interessantes para gerar."
+      },
+      {
+       "ts": "45:25",
+       "texto": "E aí é importante ter essa congruência."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "parte": "B",
+   "titulo": "CLOSE: COMO COMPRAR, ENTREGA, DEPOIMENTOS E BÔNUS",
+   "resumo": "Passo a passo de compra com o quiz, pagamento e cartão, tudo personalizado em menos de 60 s (referência em 46:16); caixas geradas e entrega na porta; depoimentos com B-rolls e antes e depois; bônus gerados na mesma pegada (Steven Gundry); a call; os potes muito parecidos com os nossos.",
+   "inicio": "45:27",
+   "fim": "46:55",
+   "mini": [
+    {
+     "inicio": "45:27",
+     "fim": "46:55",
+     "prints": [
+      {
+       "ts": "46:06",
+       "legenda": "Close: passo a passo de compra ('First, you fill out a quick health profile…') com as telas de checkout da referência ('Your order is reserved', 'Secure Checkout')",
+       "arquivo": "b28_close_00-46-06.jpg"
+      },
+      {
+       "ts": "46:12",
+       "legenda": "Close: entrega ('Most orders arrive in 3 to 5 business days') com B-rolls de caixas e entregador e o take exato da Sunny",
+       "arquivo": "b28_close_00-46-12.jpg"
+      },
+      {
+       "ts": "46:18",
+       "legenda": "Close: '[Depoimento - Ex Mounjaro]' com a referência exata e a copy 'Yeah, I tried Mounjaro for about 2 months…'",
+       "arquivo": "b28_close_00-46-18.jpg"
+      },
+      {
+       "ts": "46:24",
+       "legenda": "Close: '[Depoimento - Ex Mounjaro]' e 'Folks… we only have 63 bottles in stock right now'",
+       "arquivo": "b28_close_00-46-24.jpg"
+      },
+      {
+       "ts": "46:35",
+       "legenda": "Bônus: 'The Runway Waist Formula' (vídeo com a Dra. Lauren Sinclair) e B-rolls",
+       "arquivo": "b28_bonus_00-46-35.jpg"
+      },
+      {
+       "ts": "46:41",
+       "legenda": "Bônus: 'Bloat-Free and Gut Reset Method' (Dr. Steve Gundry) e o presente final 'Free Zoom Call with Dr. Ania' (consulta para as 50 primeiras)",
+       "arquivo": "b28_bonus_00-46-41.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "45:27",
+       "texto": "No close a gente vai ter aqui o passo a passo de como comprar, né, que vai ser basicamente com quiz ali. E aí depois ela explica ali, ó, você vai fazer o seguinte, você vai entrar lá, você vai colocar os pagamentos, os detalhes de pagamento, vai colocar cartão de crédito e pronto. Você vai, em menos de 60 segundos, você vai ter tudo personalizado e tal, tal, tal, e os potes vão para sua casa. Vou até colocar também a minutagem aqui, 46:16."
+      },
+      {
+       "ts": "46:03",
+       "texto": "Vocês vão ter basicamente como é que é esse processo, mas eu coloquei aqui a referência também. Tem geração de ar ali das caixas, entrega da entrega na porta de casa. E aí tem os depoimentos, obviamente também gerar com os B-rolls das pessoas dos depoimentos também, interessante fazer isso antes e depois, pegando, pegando, pegando vários bônus aqui que a gente vai utilizar, tá? Alguns vão ter que ser gerados e tal, gerados nessa mesma pegada de cada um aqui e tal."
+      },
+      {
+       "ts": "46:36",
+       "texto": "Sacou? É importantíssimo. Tipo, aqui tem um Steve Gundry e tal. Então, tipo, vamos usar o máximo de congruência também visual de layout. Aqui também a call, né, e tudo mais. Aqui os pods, mano, é gerar muito parecido com isso para o nosso."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "parte": "B",
+   "titulo": "FAQ",
+   "resumo": "FAQ rápido só com a Valerie e a doutora: uma pergunta e a outra responde, se agradecem e termina o programa.",
+   "inicio": "46:56",
+   "fim": "47:12",
+   "mini": [
+    {
+     "inicio": "46:56",
+     "fim": "47:12",
+     "prints": [
+      {
+       "ts": "46:58",
+       "legenda": "Fim do programa e o título 'FAQ' com o take da Drew",
+       "arquivo": "b29_fim_do_programa_e_o_titulo_faq_com_o_tak_00-46-58.jpg"
+      },
+      {
+       "ts": "47:04",
+       "legenda": "FAQ: take exato da Drew e da Jenna; 'Now, to wrap up our conversation, how about I read a few of the most frequently asked questions…'",
+       "arquivo": "b29_faq_00-47-04.jpg"
+      },
+      {
+       "ts": "47:10",
+       "legenda": "FAQ: perguntas destacadas ('I'm over 50…', 'What are the possible side effects', 'What if BalanceMelt doesn't work for me?', 'How many bottles should I order?')",
+       "arquivo": "b29_faq_00-47-10.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "46:56",
+       "texto": "Aqui as partes finais, B-rolls, e o FAQ que eu coloquei, um FAQ rápido, que no caso vai ser as duas só. A Valerie e a doutora conversando. É uma pergunta e outra responde, uma pergunta, outra responde, e aí elas se agradecem e termina ali o programa. Beleza?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "parte": "C",
+   "titulo": "LEAD 01: REFERÊNCIAS DE EDIÇÃO, EXPERT SÉRIA E TRILHA",
+   "resumo": "A parte mais importante. Ver a lead da referência (o primeiro minuto): como é editada e a trilha. Não gerar a expert sorrindo: ela fala séria, para frente. Trilha mais conspiracional (está no doc). Valerie em cada parte, estoques gerados, depoimentos com antes e depois, mulheres de vestido justo no jantar ou na praia; tudo lip sync, máximo real.",
+   "inicio": "47:12",
+   "fim": "49:21",
+   "mini": [
+    {
+     "inicio": "47:12",
+     "fim": "48:43",
+     "prints": [
+      {
+       "ts": "47:28",
+       "legenda": "Lead 01 [Dra. Kathleen Jordan]: 'Referência Visual EXATA — LEAD TODA QUANDO FOR ELA FALANDO' (cozinha com bicarbonato, gengibre e cúrcuma) e B-rolls",
+       "arquivo": "b30_lead_01_dra_kathleen_jordan_00-47-28.jpg"
+      },
+      {
+       "ts": "48:05",
+       "legenda": "Lead 01: B-rolls (copo, barriga, Oprah de verde) e a copy 'I'm about to call the police…'",
+       "arquivo": "b30_lead_01_00-48-05.jpg"
+      },
+      {
+       "ts": "48:15",
+       "legenda": "Lead 01: Valerie com o copo na varanda (referência exata) e a copy 'Ladies, this is unbelievable…'",
+       "arquivo": "b30_lead_01_00-48-15.jpg"
+      },
+      {
+       "ts": "48:39",
+       "legenda": "Lead 01: antes e depois 'I was 38 pounds' e a copy final da lead",
+       "arquivo": "b30_lead_01_00-48-39.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "47:12",
+       "texto": "E para fechar, vou passar ali rapidinho com vocês aqui, que a parte também mais importante desse vídeo, tá, da VSL. Aqui a gente vai ter as referências de edição. Então vocês vão entrar nesse vídeo aqui Vamos ver ali a lead, que é o primeiro minuto. Vocês vão ver como é que é feito, como é que é editado, qual é a trilha, tá? E vão utilizar isso. Importante não gerar, não gerar essa expert sorrindo. Eu que criei isso daqui, vai ser a nossa expert, e ela vai estar falando sério ali para frente, tá?"
+      },
+      {
+       "ts": "47:47",
+       "texto": "A trilha ela vai ser um pouco mais conspiracional. Até coloquei um pouco mais ali para cima, não tá aparecendo aqui. Eu deixa eu ver se aparece aqui, ó, trilha sonora. Eu coloquei aqui a trilha sonora, tá? Então vocês vão ver a trilha sonora aqui, vão usar da lead. Aqui eu coloquei várias coisas já para colocar, estoques e tal, é importante. Aqui vai ser a Valerie que vai ter o que que eu quero em cada parte."
+      },
+      {
+       "ts": "48:17",
+       "texto": "Aqui os estoques do destino gerados com IA, os depoimentos antes e depois, estilo de antes e depois para gerar E aí entra naquela mesma pegada, gerar B-rolls dessas mulheres de depoimentos também, ou de vestido justo no jantar ou na praia e tal. Então, tipo assim, sempre gerar esse daí, a gente ter essa visualização, cara. Tudo muito lip sync, tudo muito real, tudo muito máximo real."
+      }
+     ]
+    },
+    {
+     "inicio": "48:44",
+     "fim": "49:21",
+     "prints": [
+      {
+       "ts": "48:45",
+       "legenda": "Lead 01: depoimento (referência exata com link) e o antes e depois 'I was 38 pounds'",
+       "arquivo": "b30_lead_01_00-48-45.jpg"
+      },
+      {
+       "ts": "49:09",
+       "legenda": "Lead 01: fim da copy ('They've already tried to take this presentation down 3 times…')",
+       "arquivo": "b30_lead_01_00-49-09.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "48:44",
+       "texto": "Não quero ficar batendo cabeça com depoimento que parece um desenho. Tá ligado? Então tipo, não tá aqui o vídeo, tá aqui, é só pegar e animar essa parada, deixar falando e é isso, mano, é isso, beleza? No caso nem animar, né, só fazer o lip sync ali. Então é mais isso. E as qualidades aqui também fazendo o máximo de qualidade bem feita, né? E ali também é para gerar ali. Lembrando que ali já é a parte mais importante da VSL, tá? Então tem algumas coisas que eu coloquei aqui também."
+      },
+      {
+       "ts": "49:16",
+       "texto": "Ali de 1 é essa, lead 2 também coloquei referência de edição."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "parte": "C",
+   "titulo": "LEAD 02: REFERÊNCIA DA ALKAMELT E MINI DEMONSTRAÇÃO",
+   "resumo": "Clicar na referência de edição (começo da AlkaMelt) e na trilha e fazer igual. Antes e depois, famosas preparando a receita em casa, depoimento e uma mini demonstração com o Dr. Eric Berg (já gerado): frasco da esquerda não faz nada, o da direita derrete a gordura.",
+   "inicio": "49:21",
+   "fim": "50:11",
+   "mini": [
+    {
+     "inicio": "49:21",
+     "fim": "50:11",
+     "prints": [
+      {
+       "ts": "49:35",
+       "legenda": "Lead 02: antes e depois da mãe e a Dra. Kathleen na cozinha ('LEAD TODA QUANDO FOR ELA FALANDO')",
+       "arquivo": "b31_lead_02_00-49-35.jpg"
+      },
+      {
+       "ts": "49:41",
+       "legenda": "Lead 02: B-rolls de famosas preparando a receita ('Kelly Clarkson', 'used to melt') e '[Mulher 2 — depoimento]'",
+       "arquivo": "b31_lead_02_00-49-41.jpg"
+      },
+      {
+       "ts": "50:08",
+       "legenda": "Lead 02: mini demonstração (médico de jaleco com 2 recipientes de gordura) e '[Mulher 3 — depoimento]'",
+       "arquivo": "b31_lead_02_00-50-08.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "49:21",
+       "texto": "Vocês vão clicar aqui, vão assistir ali o começo de edição, que no caso da AlkaMelt também. A trilha sonora também vocês vão clicar, que vocês vão ouvir aqui a VSL, vocês vão ver a trilha sonora, fazer igual, tá, o máximo possível. Aqui antes, depois, mesma parada que eu coloquei alguns de referência de algumas famosas que tava fazendo receita, preparando essa receita em casa, na cozinha e tudo mais. Aqui o depoimento. Aqui vai ser um mini, uma mini demonstração do que a gente vai ter lá na frente, que é só que é com o Dr."
+      },
+      {
+       "ts": "49:55",
+       "texto": "Eric Berg. Eu já gerei tudinho aqui. E aí ele vai fazer só demonstração, ele vai despejar esse frasco da esquerda aqui, não vai acontecer nada, e vai despejar outro aqui, vai derreter gordura. Simples assim, tá? Simples assim. É bem de boa, bem de boa. Aqui depoimento."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "parte": "C",
+   "titulo": "LEAD 03: A VALERIE E O RITUAL (NÃO É SÓ BICARBONATO)",
+   "resumo": "Valerie Bertinelli como principal (já gerada). Nas receitas, nunca só a caixa e o copo: bicarbonato com gengibre ao lado e um potinho de berberina (parece cúrcuma), para passar que é um ritual, não só bicarbonato.",
+   "inicio": "50:11",
+   "fim": "51:04",
+   "mini": [
+    {
+     "inicio": "50:11",
+     "fim": "51:04",
+     "prints": [
+      {
+       "ts": "50:14",
+       "legenda": "Lead 03 [Valerie Bertinelli]: referência exata (Instagram) da Valerie na cozinha com bicarbonato, gengibre e cúrcuma",
+       "arquivo": "b32_lead_03_valerie_bertinelli_00-50-14.jpg"
+      },
+      {
+       "ts": "50:54",
+       "legenda": "Lead 03: mesma referência selecionada no doc",
+       "arquivo": "b32_lead_03_00-50-54.jpg"
+      },
+      {
+       "ts": "51:00",
+       "legenda": "Lead 03: copy destacada e B-rolls do intestino",
+       "arquivo": "b32_lead_03_00-51-00.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "50:11",
+       "texto": "E na lead 3, Valerie Bertinelli como principal. Eu gerei ela, tá? Então é importante, tá, vocês colocarem também nas edições que não é só bicarbonato, não é só a caixinha de bicarbonato, a receita. Isso é muito importante, tá? Então sempre quando tiver receitas, deixa o estoquezinho gerando de bicarbonato, mas do lado um gengibre, do lado um potezinho que nem foi colocado aqui, ó, de como se fosse uma cúrcuma, só que não é cúrcuma, é berberina, sabe?"
+      },
+      {
+       "ts": "50:44",
+       "texto": "Para pessoa entender que não é só o bicarbonato, tá entendendo? Que é outras coisas também. Então, tipo, não deixar só a caixa e o copo, não. Coloca uns gengibre, coloca um negocinho, entende? Para passar essa visão que não é só isso, é um ritual, existe uma coisa por trás. E aqui algumas coisas que eu coloquei."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "parte": "C",
+   "titulo": "A TRILHA DA LEAD (0.9) E ENCERRAMENTO",
+   "resumo": "A trilha exata do doc: tirar a voz, deixar só a melodia e rodar em 0.9 de velocidade (é rápida demais), na lead inteira. Referências de takes no meio da copy. Fechamento: elementos de edição bem encaixados no programa, máxima realidade possível.",
+   "inicio": "51:05",
+   "fim": "52:21",
+   "mini": [
+    {
+     "inicio": "51:05",
+     "fim": "52:21",
+     "prints": [
+      {
+       "ts": "51:06",
+       "legenda": "Lead 03: topo da seção",
+       "arquivo": "b33_lead_03_00-51-06.jpg"
+      },
+      {
+       "ts": "51:46",
+       "legenda": "Lead 03: título destacado",
+       "arquivo": "b33_lead_03_00-51-46.jpg"
+      },
+      {
+       "ts": "51:55",
+       "legenda": "Lead 03: copy e B-rolls ('straight into the gut', 'the pH, and neutralizes that acid')",
+       "arquivo": "b33_lead_03_00-51-55.jpg"
+      },
+      {
+       "ts": "52:01",
+       "legenda": "Lead 03: B-rolls de famosas ('Kelly Clarkson', 'used to melt') e 'So I went on The Drew Barrymore Show with Dr. Jordan…'",
+       "arquivo": "b33_lead_03_00-52-01.jpg"
+      },
+      {
+       "ts": "52:07",
+       "legenda": "Lead 03: referência exata da Valerie (topo)",
+       "arquivo": "b33_lead_03_00-52-07.jpg"
+      },
+      {
+       "ts": "52:14",
+       "legenda": "Fim do vídeo: Lead 01 com o antes e depois 'I was 38 pounds' na tela",
+       "arquivo": "b33_fim_do_video_00-52-14.jpg"
+      }
+     ],
+     "paras": [
+      {
+       "ts": "51:05",
+       "texto": "Aqui também coloquei referência de música, tá? Eu quero exatamente essa trilha, essa trilha. Só que o que vocês vão fazer? Vocês vão tirar a fala, né? No caso, vocês vão tirar a pessoa cantando, as vozes, né? Vocês vão deixar só a melodia, a mesma música, só a melodia sem voz, e vão colocar ela na velocidade 0.9. 0.9. Por quê? Porque ela é muito rápida."
+      },
+      {
+       "ts": "51:36",
+       "texto": "E aí vocês vão colocar na 0.9. Eu testei aqui, deu muito bom. Vamos colocar na 0.9 e ela vai funcionar, tá? E aí ela vai para toda lead, tá? Então basicamente tem referência aqui também de edição. Vocês vão aqui e clicam, assistam, vocês vão ter noção. Aqui tem várias coisas que eu coloquei para colocar durante o meio da copy. Alguns takes, o que usar, quem usar. Então tá muito bem explicado, cara. A VSL, ela precisa, que nem eu falei, tá com esses elementos de edição muito bem feitos, encaixados no programa, e que nem eu falei, com a máxima realidade possível, tá?"
+      },
+      {
+       "ts": "52:18",
+       "texto": "Máxima realidade possível. Beleza, gente, é isso aí. Um abraço."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
