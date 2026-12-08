@@ -31,7 +31,7 @@ And it's with great joy and happiness that today I present to you Bull Soda Rise
 
 [Dr. Andrew Huberman]
 
-And it doesn't work only on the regular man. It works on the public man, who can afford anything and chose to test this. The first to pick up the phone was Arnold Schwarzenegger.
+**Safe enough that men who could afford any treatment on the planet chose this one. Because it doesn't just work on the regular guy. The first to pick up the phone was Arnold Schwarzenegger.**
 
 [Depoimento - Arnold Schwarzenegger]
 
