@@ -15,11 +15,11 @@ Palavras de fala (sem tags, rubricas e notas de edição). Ritmo efetivo BSR = 1
 | MUS: 4 ingredientes | 1,650 | 844 | -806 | 00:24:59 |
 | Build Up: Mike + Lakiha | 661 | 478 | -183 | 00:27:26 |
 | Build Up: 47, depoimentos, lab, trial | 972 | 619 | -353 | 00:30:37 |
-| Big Offer até o $49 | 1,709 | 948 | -761 | 00:35:29 |
-| **Total até o $49** | **12,292** | **6,906** | **-5,386** | **00:35:29** |
+| Big Offer até o $49 | 1,709 | 1,013 | -696 | 00:35:49 |
+| **Total até o $49** | **12,292** | **6,971** | **-5,321** | **00:35:49** |
 
-Referência em outros ritmos: $49 em 00:31:23 a 220 ppm e 00:29:01 a 238 ppm.
+Referência em outros ritmos: $49 em 00:31:41 a 220 ppm e 00:29:17 a 238 ppm.
 
-Pós-pitch intacto: 2,680 palavras (00:13:46). Vídeo completo com Lead 01: 9,586 palavras = 00:49:16 (antes: 14,972 = 01:16:56).
+Pós-pitch intacto: 2,680 palavras (00:13:46). Vídeo completo com Lead 01: 9,651 palavras = 00:49:36 (antes: 14,972 = 01:16:56).
 
-Com Lead 02 (1,044 palavras) o $49 cai em 00:36:18; com Lead 03 (1,251) em 00:37:22.
+Com Lead 02 (1,044 palavras) o $49 cai em 00:36:38; com Lead 03 (1,251) em 00:37:42.

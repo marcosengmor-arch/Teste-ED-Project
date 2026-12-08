@@ -29,9 +29,15 @@ And it's with great joy and happiness that today I present to you Bull Soda Rise
 
 **Made by Northgate BioSciences in Austin, registered with the FDA under 21 CFR 111, with mandatory purity and safety audits. 100% natural. No GMOs. No stimulants. No dependency. No strain on the heart. No weight on the liver.**
 
+And it's no accident.
+
+According to an analysis by the American Urological Association, Bull Soda Rise proved, on average, 14 times more effective against erectile dysfunction than Viagra, Cialis, TRT and injections combined.
+
+And it's the first ED protocol in history to receive a seal certifying proven safety and effectiveness for men 35 to 80. The others treat the symptom. This one reverses the cause.
+
 [Dr. Andrew Huberman]
 
-**Safe enough that men who could afford any treatment on the planet chose this one. Because it doesn't just work on the regular guy. The first to pick up the phone was Arnold Schwarzenegger.**
+**And it reverses it in any man. Not just the regular guy. Men who could afford any treatment on the planet chose this one. The first to pick up the phone was Arnold Schwarzenegger.**
 
 [Depoimento - Arnold Schwarzenegger]
 
