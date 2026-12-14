@@ -1,6 +1,8 @@
 import json, re, os, glob
 from PIL import Image, ImageDraw, ImageFont
 W='VSL-Pipeline-HONEYPOWER'
+import sys
+EMBED_EXPLICIT='--embed-explicit' in sys.argv  # cenas explícitas com o frame real (versão só para entrega direta, não vai pro GitHub)
 os.chdir('/home/user/Teste-ED-Project/work')
 blocos=json.load(open(f'{W}/blocos_phase1.json'))
 # merge translations
@@ -47,10 +49,11 @@ for p in PICKS:
     else:
         n,m=[(n,m) for n,m in allm if tosec(m['fim'])<sec][-1]; ts=tosec(m['fim'])
     fn=f"b{n:02d}_{slug}_00-{ts//60:02d}-{ts%60:02d}.jpg"
-    if expl:
+    if expl and not EMBED_EXPLICIT:
         placeholder(sec,leg,f'{fd}/{fn}'); nph+=1
         leg="[CENA EXPLÍCITA – imagem não reproduzida; ver no vídeo original em %02d:%02d] "%(sec//60,sec%60)+leg
     else:
+        if expl: nph+=1
         Image.open(f'{W}/full/{sec:05d}.jpg').save(f'{fd}/{fn}',quality=88)
     m['prints'].append({"ts":f"{ts//60}:{ts%60:02d}","legenda":leg,"arquivo":fn})
 falantes=[]
@@ -60,11 +63,11 @@ for b in blocos:
             if fa['falante'] not in falantes: falantes.append(fa['falante'])
 doc={"titulo":"HONEYPOWER — VSL completa (0:00 → 42:48) — Transcrição EN + Tradução PT-BR + Prints",
  "fonte":"Fonte: 'honeypower.mp4' (Drive, 42:48, 576x720 vertical, 255 MB). Transcrição: AssemblyAI com identificação de falantes (18 vozes detectadas; mapeadas manualmente pelos frames). Tradução fiel: nomes, marcas, valores em dólares, polegadas e referências dos EUA mantidos como falados; registro vulgar/explícito do original preservado. Formato: dois pré-leads com apresentadoras (avatares) e a esposa de um ator pornô (0:00–5:12), depois VSL principal narrada por um avatar deepfake de Jeff Bezos (Bezos Foundation), com avatares deepfake do Dr. Yoshinori Osumi, Dr. Mehmet Oz, Elon Musk, The Rock, Mel Gibson, Dra. Rena Malik e Dr. Samadi, depoimentos de 'clientes', animações 3D de vasos/placas, b-roll do Nepal/mel vermelho, demonstração em béqueres e MUITO b-roll pornográfico explícito ao longo de todo o vídeo. Produto: HoneyPower (gomas), 6 frascos, $49/frasco ($294) vs $1.134, garantia de 60 dias, 3 bônus.",
- "nota_prints":"Timing: cada mini-bloco traz o intervalo x → y em que a fala acontece no vídeo. Prints: frames dos momentos mais importantes (narradores, deepfakes, legendas-chave, animações, provas, preços, CTA, bônus), nomeados bNN_descricao_HH-MM-SS.jpg na pasta frames/. As cenas pornográficas explícitas (sexo/genitália) NÃO foram reproduzidas como imagem: entram como cartão cinza 'CENA EXPLÍCITA' com o timestamp e a descrição da cena na legenda, para o editor localizar no vídeo original. Cenas sugestivas sem sexo/genitália (lingerie, modelos com o frasco, casais vestidos) entram normalmente.",
+ "nota_prints":("Timing: cada mini-bloco traz o intervalo x → y em que a fala acontece no vídeo. Prints: frames dos momentos mais importantes (narradores, deepfakes, legendas-chave, animações, provas, preços, CTA, bônus, b-roll explícito), nomeados bNN_descricao_HH-MM-SS.jpg na pasta frames/. Inclui 92 frames de b-roll pornográfico explícito (uma seleção, não todos os cortes), para mostrar como a edição alterna narrador, deepfakes e cenas explícitas." if EMBED_EXPLICIT else "Timing: cada mini-bloco traz o intervalo x → y em que a fala acontece no vídeo. Prints: frames dos momentos mais importantes (narradores, deepfakes, legendas-chave, animações, provas, preços, CTA, bônus), nomeados bNN_descricao_HH-MM-SS.jpg na pasta frames/. As cenas pornográficas explícitas (sexo/genitália) NÃO foram reproduzidas como imagem: entram como cartão cinza 'CENA EXPLÍCITA' com o timestamp e a descrição da cena na legenda, para o editor localizar no vídeo original. Cenas sugestivas sem sexo/genitália (lingerie, modelos com o frasco, casais vestidos) entram normalmente."),
  "correcoes_asr":"'Amazon Fonder' → Amazon founder; 'Dr.' + 'Yoshinori Osumi' unidos em todas as ocorrências (ASR variou Osumi/Asumi/Ozumi → padronizado 'Osumi', como pronunciado; o nome real do Nobel é Yoshinori Ohsumi); 'vicarin/icarin/icairen/acrin/Ikran' → icariin; 'their ADS' → their 80s; '4.2-inch inches' → 4.2 inches; 'penis No pumps' → penis pumps; 'Honey Power'/'HoneyPower power' → HoneyPower; 'the largest bee These bees' separado; 'the only woman who ever That's why' completado com 'loved him'; '3 exclusive Bonus number 1' separado; 'it's not fake It's a psychological' completado com 'charm' (legenda na tela 'NOT FAKE CHARM'); 'The story of I showed you' completado com a legenda na tela ('my personal story / richest / his own bed'): 'the richest man in the world who failed in his own bed'; 'Dr. John Samadi' mantido como falado. Falantes corrigidos pelos frames: 23:34–23:40 (ator pornô, não Osumi), 24:00–24:50 (Dr. Oz), 33:48 (cowboy), 36:50–37:07 (homem de barba e camisa amarela). Observação: em 21:21 ('But think about the men…') só se ouve o lado do Jeff na ligação; a voz do CEO não foi captada. Em 38:10 a frase 'I don't believe you.' está isolada no áudio (provável interjeição/corte de edição).",
  "falantes":falantes,"frames_dir":f"{W}/frames","img_width_in":2.35,"blocos":blocos}
 json.dump(doc,open(f'{W}/doc.json','w'),ensure_ascii=False,indent=1)
-print(len(blocos),'blocos',sum(len(b['mini']) for b in blocos),'minis',sum(len(m['prints']) for b in blocos for m in b['mini']),'prints',nph,'placeholders')
+print(len(blocos),'blocos',sum(len(b['mini']) for b in blocos),'minis',sum(len(m['prints']) for b in blocos for m in b['mini']),'prints',nph,('explícitos com imagem' if EMBED_EXPLICIT else 'placeholders'))
 bad=[]
 for b in blocos:
     for m in b['mini']:
