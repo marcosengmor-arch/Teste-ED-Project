@@ -1,4 +1,4 @@
-# HONEYPOWER — 3 Microleads (EN nativo + PT-BR) — v2
+# HONEYPOWER — 3 Microleads (EN nativo + PT-BR) — v3
 
 ## ML 1 — THE ER AT 4 AM (ref. Microlead 11a → adult actress, hospital)
 
@@ -10,7 +10,7 @@ _[0:00 — Abre no corredor/quarto de hospital. Avatar: atriz adulta, loira, 25-
 
 _[0:14 — Corte para ela sentada na cama, sorrindo. Lettering: 71 YEARS OLD / 3 DAYS]_
 
-**NARRADORA:** I film for the biggest studios in the industry, and I had never seen a man that age that hard. The doctor ran every test. Blood, heart, prostate, everything. And came back laughing. "Sir, there's nothing wrong with you. Your blood flow is just back."
+**NARRADORA:** I film for the biggest studios in the industry, and I had never seen a man that age that hard. The doctor pulled the sheet back and that thing was almost reaching his knee. He ran every test. Blood, heart, prostate, everything. And came back laughing. "Sir, there's nothing wrong with you. Your blood flow is just back."
 
 _[0:32 — B-roll: Cialis na mesinha, bomba peniana, seringa. Depois a pia do banheiro com o mel e a água oxigenada.]_
 
@@ -22,7 +22,7 @@ _[0:50 — Animação simples: vaso sanguíneo entupido, mistura limpando. Lette
 
 _[1:12 — Volta para ela. Lettering: $3 AT WALMART]_
 
-**NARRADORA:** Doesn't matter if he's 60, if he's diabetic, if he has an enlarged prostate. No pump, no injections, no surgery. 100% natural, and less than 3 dollars at Walmart. Now the only problem is this man cums, stays hard, and goes again. The nurses were staring. His wife called me to say thank you, and to beg me to never give him the recipe again.
+**NARRADORA:** Doesn't matter if he's 60, if he's diabetic, if he has an enlarged prostate. No pump, no injections, no surgery. 100% natural, and less than 3 dollars at Walmart. Now the only problem is this man cums, stays hard, and goes again. The nurses were staring. He walked out of that hospital crooked. His wife called me to say thank you, that just the head makes her squirt like a broken fire hydrant, and to beg me to never give him the recipe again.
 
 _[1:30 — Close nela, tom de confissão.]_
 
@@ -34,13 +34,13 @@ _[1:48 — Corte seco para a Lead 1: "I'm going to show you, in real life, the e
 
 **NARRADORA (ATRIZ ADULTA):** Terça passada eu levei um homem de 71 anos pro pronto-socorro às 4 da manhã porque o pau dele não baixava. Três dias. Duro feito pedra, grosso, veia saltando, e ele queria todo santo dia, duas vezes por dia. Ele tinha certeza que era efeito colateral de alguma coisa.
 
-**NARRADORA:** Eu gravo pros maiores estúdios da indústria, e nunca tinha visto um homem daquela idade daquele jeito. O médico fez todo exame. Sangue, coração, próstata, tudo. E voltou rindo. "Senhor, não tem nada de errado com o senhor. Sua circulação só voltou."
+**NARRADORA:** Eu gravo pros maiores estúdios da indústria, e nunca tinha visto um homem daquela idade daquele jeito. O médico puxou o lençol e aquilo quase chegava no joelho. Fez todo exame. Sangue, coração, próstata, tudo. E voltou rindo. "Senhor, não tem nada de errado com o senhor. Sua circulação só voltou."
 
 **NARRADORA:** Só isso. Porque 2 semanas antes, esse homem tomava Cialis há 4 anos, já tinha tentado bomba, comprimido, injeção, e não ficava duro nem 3 minutos. Aí ele começou a misturar mel com água oxigenada na pia do banheiro. 13 segundos toda manhã. O mesmo truque caseiro que os caras com quem eu gravo usam antes de cada cena.
 
 **NARRADORA:** Cientistas de Harvard provaram o que acontece. Primeiro, a gosma da comida processada fica presa dentro dos vasinhos do seu pênis, e nenhuma pílula azul tira ela de lá. Ela só força o sangue por um cano entupido por algumas horas. Segundo, quando a água oxigenada entra no mel na ordem certa, ela dissolve essa gosma em segundos, e o sangue inunda lá embaixo de novo como se você tivesse 20 anos. Até 340% a mais de fluxo em 12 dias.
 
-**NARRADORA:** Não importa se ele tem 60, se é diabético, se tem próstata aumentada. Sem bomba, sem injeção, sem cirurgia. 100% natural, e menos de 3 dólares no Walmart. Agora o único problema é que esse homem goza, continua duro e vai de novo. As enfermeiras ficaram olhando. A esposa dele me ligou pra agradecer, e pra implorar que eu nunca mais desse a receita pra ele.
+**NARRADORA:** Não importa se ele tem 60, se é diabético, se tem próstata aumentada. Sem bomba, sem injeção, sem cirurgia. 100% natural, e menos de 3 dólares no Walmart. Agora o único problema é que esse homem goza, continua duro e vai de novo. As enfermeiras ficaram olhando. Ele saiu daquele hospital andando torto. A esposa dele me ligou pra agradecer, dizer que só a cabeça já faz ela esguichar feito hidrante quebrado, e implorar que eu nunca mais desse a receita pra ele.
 
 **NARRADORA:** Se você ainda toma pílula azul e não faz isso, você está ficando pra trás. E ela também. Eu implorei pra menina que ensinou ele gravar o passo a passo exato. Ela não queria. Se os estúdios descobrem que ela está dando isso de graça, ela está acabada. Ela topou com uma condição: esse vídeo não fica no ar mais do que algumas horas. Aqui está ela.
 
@@ -70,7 +70,7 @@ _[0:34 — Ele mexe a mistura com força. Close no copo.]_
 
 _[0:57 — Ele bate o copo na bancada. Lettering: HITS LIKE A PUNCH]_
 
-**NARRADOR:** This mix hits your body like a punch. It flushes that gunk out, unlocks the blood flow, and that thing swells up absurdly thick. You'll fuck for 1, 2, 3 hours without losing it. You cum, you stay hard, you go again. Like this.
+**NARRADOR:** This mix hits your body like a punch. It flushes that gunk out, unlocks the blood flow, and that thing swells up absurdly thick. You'll fuck for 1, 2, 3 hours without losing it. You cum, you stay hard, you go again. Your bed turns into a meat grinder. She might have to call a friend just to keep up with you. Like this.
 
 **VOZ (SFX):** Oh, oh, oh, oh.
 
@@ -80,7 +80,7 @@ _[0:57 — Ele bate o copo na bancada. Lettering: HITS LIKE A PUNCH]_
 
 _[1:14 — Lettering: 4 INCHES / 12 DAYS / 58 YEARS OLD]_
 
-**NARRADOR:** The first week I did it, my girl's legs were shaking so bad she couldn't get out of bed by herself. I gained 4 inches in 12 days, and I'm 58 years old. Doesn't matter if you're 40, 60, 70, fat, diabetic, sitting on the couch all day. Your dick is gonna get rock hard regardless.
+**NARRADOR:** The first week I did it, my girl's legs were shaking so bad she couldn't get out of bed by herself. I gained 4 inches in 12 days, and I'm 58 years old. Drink this today and watch your underwear almost rip open. Doesn't matter if you're 40, 60, 70, fat, diabetic, sitting on the couch all day. Your dick is gonna get rock hard regardless. Some women hide this mix from their husbands because they can't handle the guy wanting to fuck them all day long.
 
 _[1:32 — B-roll: iate, mansão, frasco sendo enchido em laboratório.]_
 
@@ -104,7 +104,7 @@ _[2:04 — Corte seco para a Lead 1.]_
 
 **NARRADOR:** Mel, água oxigenada, e 2 coisas da minha cozinha que eu não vou falar na câmera. 13 segundos de manhã. Teve uma época que eu não ficava duro de jeito nenhum. Pílula azul, bomba, injeção no pau, milhares de dólares por 3 minutos de meia-bomba. Porque nada disso tira a gosma que a comida americana vem deixando dentro das artérias do seu pênis desde os anos 70. Só força o sangue por um cano entupido.
 
-**NARRADOR:** Essa mistura bate no seu corpo feito um soco. Ela expulsa essa gosma, destrava a circulação, e aquilo incha de um jeito absurdamente grosso. Você vai comer por 1, 2, 3 horas sem perder a dureza. Você goza, continua duro, vai de novo. Assim.
+**NARRADOR:** Essa mistura bate no seu corpo feito um soco. Ela expulsa essa gosma, destrava a circulação, e aquilo incha de um jeito absurdamente grosso. Você vai comer por 1, 2, 3 horas sem perder a dureza. Você goza, continua duro, vai de novo. Sua cama vira um moedor de carne. Ela pode ter que chamar uma amiga só pra dar conta de você. Assim.
 
 **VOZ (SFX):** Ah, ah, ah, ah.
 
@@ -112,7 +112,7 @@ _[2:04 — Corte seco para a Lead 1.]_
 
 **VOZ (SFX):** Ah, ah, ah, ah.
 
-**NARRADOR:** Na primeira semana que eu fiz, a perna da minha mulher tremia tanto que ela não conseguia levantar da cama sozinha. Eu ganhei 4 polegadas em 12 dias, e eu tenho 58 anos. Não importa se você tem 40, 60, 70, se é gordo, diabético, se fica o dia inteiro no sofá. Seu pau vai ficar duro feito pedra de qualquer jeito.
+**NARRADOR:** Na primeira semana que eu fiz, a perna da minha mulher tremia tanto que ela não conseguia levantar da cama sozinha. Eu ganhei 4 polegadas em 12 dias, e eu tenho 58 anos. Bebe isso hoje e vê sua cueca quase rasgar. Não importa se você tem 40, 60, 70, se é gordo, diabético, se fica o dia inteiro no sofá. Seu pau vai ficar duro feito pedra de qualquer jeito. Tem mulher que esconde essa mistura do marido porque não aguenta o cara querendo comer ela o dia inteiro.
 
 **NARRADOR:** Agora eu entendo. Agora eu entendo por que os homens mais ricos do mundo não perdem tempo com pílula azul. E por que um deles pagou um médico japonês pra colocar isso num frasco depois que a própria esposa foi embora. As mulheres sentem o cheiro. A da academia, a do caixa, as de 25 anos. E quando você termina com uma, tem outra.
 
@@ -140,7 +140,7 @@ _[0:52 — Ela vira o monitor: scan antes/depois. Lettering: WALTER, 61 / CIALIS
 
 _[1:16 — Câmera no Walter.]_
 
-**WALTER (PACIENTE):** I'm Walter, and man, this is 90 times better than any pill I ever took. But it only works if you make it the right way. My dick is throbbing right now, sitting here. My wife won't let me sleep anymore.
+**WALTER (PACIENTE):** I'm Walter, and man, this is 90 times better than any pill I ever took. But it only works if you make it the right way. My dick is throbbing right now, sitting here. I'm gonna walk out of this office crooked. My wife won't let me sleep anymore. She wakes me up at 4 AM already on top of me.
 
 _[1:28 — Volta para a doutora.]_
 
@@ -152,7 +152,7 @@ _[1:35 — Clipe de podcast, homem de costas ou desfocado, voz.]_
 
 _[1:46 — Close na doutora, tom de confissão. Ela abre mais o jaleco.]_
 
-**DOUTORA:** And I'll confess my sin. I didn't find this trick because it's my job. I'm a nymphomaniac. I married a man who spent 2 years going soft right in front of me. Until Walter walked into this office with a dick that wasn't his. 4 inches bigger, harder than a bar of iron. I went home, mixed it myself, and the next morning that thing was standing up under the sheet before he even opened his eyes. We fucked like college kids for 4 hours.
+**DOUTORA:** And I'll confess my sin. I didn't find this trick because it's my job. I'm a nymphomaniac. I married a man who spent 2 years going soft right in front of me. Until Walter walked into this office with a dick that wasn't his. 4 inches bigger, harder than a bar of iron. I went home, mixed it myself, and the next morning that thing was popping out of his underwear and tearing through the sheet before he even opened his eyes. We fucked like college kids for 4 hours. Now I see the bulge in his pants and my mouth waters.
 
 _[2:06 — Ela levanta a tigela com a mistura.]_
 
@@ -170,12 +170,12 @@ _[2:30 — Corte seco para a Lead 1.]_
 
 **DOUTORA:** Olha esse exame. Esse é o Walter, 61 anos, Cialis 20 miligramas há 4 anos. Antes do truque, o fluxo dele era assim. Fraco. Ele não ficava duro nem 3 minutos. Hoje é o 3º dia do Walter fazendo o truque do mel com água oxigenada. E olha. O fluxo de sangue lá embaixo explodiu. Totalmente natural. Quando a água oxigenada entra no mel na ordem certa, ela vai direto pros vasinhos lá embaixo e começa a abrir caminho em segundos. Walter, conta pra eles.
 
-**WALTER (PACIENTE):** Eu sou o Walter, e cara, isso é 90 vezes melhor que qualquer comprimido que eu já tomei. Mas só funciona se você fizer a receita do jeito certo. Meu pau está latejando agora, sentado aqui. Minha esposa não me deixa mais dormir.
+**WALTER (PACIENTE):** Eu sou o Walter, e cara, isso é 90 vezes melhor que qualquer comprimido que eu já tomei. Mas só funciona se você fizer a receita do jeito certo. Meu pau está latejando agora, sentado aqui. Eu vou sair desse consultório andando torto. Minha esposa não me deixa mais dormir. Ela me acorda às 4 da manhã já em cima de mim.
 
 **DOUTORA:** Sem pílula azul, sem bomba, sem preenchimento injetado no seu pau, sem milhares de dólares em tratamento que não funciona. Agora olha o que um paciente famoso de Hollywood disse num podcast.
 
 **PACIENTE DE HOLLYWOOD (PODCAST):** É uma vergonha pra um homem amolecer, né, bem na hora que ele vai comer a mulher dele. Cara, se você tem mel e água oxigenada em casa, seu problema está resolvido. Esse truque te deixa duro a noite inteira até ela implorar pra você parar.
 
-**DOUTORA:** E eu vou confessar meu pecado. Eu não achei esse truque porque é o meu trabalho. Eu sou ninfomaníaca. Eu casei com um homem que passou 2 anos amolecendo na minha frente. Até o dia que o Walter entrou nesse consultório com um pau que não era dele. 4 polegadas maior, mais duro que uma barra de ferro. Eu fui pra casa, misturei eu mesma, e na manhã seguinte aquilo estava de pé embaixo do lençol antes mesmo de ele abrir os olhos. A gente transou feito universitário por 4 horas.
+**DOUTORA:** E eu vou confessar meu pecado. Eu não achei esse truque porque é o meu trabalho. Eu sou ninfomaníaca. Eu casei com um homem que passou 2 anos amolecendo na minha frente. Até o dia que o Walter entrou nesse consultório com um pau que não era dele. 4 polegadas maior, mais duro que uma barra de ferro. Eu fui pra casa, misturei eu mesma, e na manhã seguinte aquilo estava saltando da cueca e rasgando o lençol antes mesmo de ele abrir os olhos. A gente transou feito universitário por 4 horas. Agora eu vejo o volume na calça dele e minha boca enche d'água.
 
 **DOUTORA:** Mas pra isso funcionar de verdade, a água oxigenada tem que entrar no mel numa proporção exata, mais um detalhe que ninguém mostrou até agora nas versões falsas que circulam na internet. E que detalhe é esse? É exatamente isso que você vai ver no vídeo que começa agora, com a mulher que ensinou isso pro Walter. E eu te garanto, se essa combinação não turbinar o seu fluxo em 5 dias, nem Viagra e Cialis juntos vão funcionar pra você. Só não pausa e não deixa pra depois, porque esse vídeo já foi derrubado 14 vezes e pode sair do ar a qualquer minuto. Vamos começar.
