@@ -370,6 +370,16 @@ def cmd_docx(a):
                     rf.font.size, rf.font.color.rgb = Pt(7), GRAY
                     n_caps += 1
                 doc.add_paragraph()
+            cenas = mb.get("cenas_texto", [])
+            if cenas:
+                ph = doc.add_paragraph()
+                rh = ph.add_run(d.get("cenas_texto_titulo", "Cenas explícitas neste trecho (sem imagem — localizar no vídeo original):"))
+                rh.bold, rh.font.size, rh.font.color.rgb = True, Pt(8.5), GRAY
+                for c in cenas:
+                    pc = doc.add_paragraph(style="List Bullet")
+                    rc = pc.add_run(f"{c['ts']} — {c['descricao']}")
+                    rc.italic, rc.font.size = True, Pt(8.5)
+                doc.add_paragraph()
             for f in mb["falas"]:
                 fala(f, "pt")
 

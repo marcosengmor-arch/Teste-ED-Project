@@ -1,0 +1,2385 @@
+{
+  "id": "c535b5f0-aff8-44d0-a9be-1ff2a26a9c35",
+  "language_model": "assemblyai_default",
+  "acoustic_model": "assemblyai_default",
+  "language_code": "en_us",
+  "speech_understanding": null,
+  "translated_texts": null,
+  "status": "completed",
+  "audio_url": "https://drive.usercontent.google.com/download?id=1893DtmxAMbrf0xyim-Ket7q0Ef-COV2D&export=download&confirm=t",
+  "text": "This is the true recipe of horse gelatin that makes the Johnson stay hard for 2 hours nonstop. I know you've seen me naked many times, so don't let your woman catch you watching this video. Today I'm going to show you the real horse gelatin that's making older men hard as a steel bar. My fans always complain that their wives were leaving them for 20-year-olds because they were failing in bed. That's why I decided to record this video. After this gelatin, your wife will beg for mercy when you spend more than 2 hours on top of her without losing firmness. This is the same 15-second trick that adult actors are using to keep their jack big, thick, and hard for several rounds. So, if you want to go back to being the man who makes her legs shake, keep watching here, because one of my colleagues is now on set to record with her fan testing it in practice.",
+  "words": [
+    {
+      "text": "This",
+      "start": 96,
+      "end": 192,
+      "confidence": 0.98494244,
+      "speaker": "A"
+    },
+    {
+      "text": "is",
+      "start": 192,
+      "end": 240,
+      "confidence": 0.99990785,
+      "speaker": "A"
+    },
+    {
+      "text": "the",
+      "start": 353,
+      "end": 433,
+      "confidence": 0.99962056,
+      "speaker": "A"
+    },
+    {
+      "text": "true",
+      "start": 433,
+      "end": 689,
+      "confidence": 0.999616,
+      "speaker": "A"
+    },
+    {
+      "text": "recipe",
+      "start": 754,
+      "end": 1235,
+      "confidence": 0.9997744,
+      "speaker": "A"
+    },
+    {
+      "text": "of",
+      "start": 1251,
+      "end": 1363,
+      "confidence": 0.9997243,
+      "speaker": "A"
+    },
+    {
+      "text": "horse",
+      "start": 1395,
+      "end": 1716,
+      "confidence": 0.99810684,
+      "speaker": "A"
+    },
+    {
+      "text": "gelatin",
+      "start": 1716,
+      "end": 2246,
+      "confidence": 0.99971914,
+      "speaker": "A"
+    },
+    {
+      "text": "that",
+      "start": 2278,
+      "end": 2406,
+      "confidence": 0.9973539,
+      "speaker": "A"
+    },
+    {
+      "text": "makes",
+      "start": 2438,
+      "end": 2679,
+      "confidence": 0.9997508,
+      "speaker": "A"
+    },
+    {
+      "text": "the",
+      "start": 2679,
+      "end": 2840,
+      "confidence": 0.996754,
+      "speaker": "A"
+    },
+    {
+      "text": "Johnson",
+      "start": 2840,
+      "end": 3209,
+      "confidence": 0.98662263,
+      "speaker": "A"
+    },
+    {
+      "text": "stay",
+      "start": 3305,
+      "end": 3481,
+      "confidence": 0.91869813,
+      "speaker": "A"
+    },
+    {
+      "text": "hard",
+      "start": 3546,
+      "end": 3850,
+      "confidence": 0.9999629,
+      "speaker": "A"
+    },
+    {
+      "text": "for",
+      "start": 3899,
+      "end": 4043,
+      "confidence": 0.9998363,
+      "speaker": "A"
+    },
+    {
+      "text": "2",
+      "start": 4043,
+      "end": 4364,
+      "confidence": 0.9999567,
+      "speaker": "A"
+    },
+    {
+      "text": "hours",
+      "start": 4428,
+      "end": 4653,
+      "confidence": 0.9999685,
+      "speaker": "A"
+    },
+    {
+      "text": "nonstop.",
+      "start": 4829,
+      "end": 5471,
+      "confidence": 0.9433707,
+      "speaker": "A"
+    },
+    {
+      "text": "I",
+      "start": 5728,
+      "end": 5760,
+      "confidence": 0.84701914,
+      "speaker": "A"
+    },
+    {
+      "text": "know",
+      "start": 5808,
+      "end": 5936,
+      "confidence": 0.9993755,
+      "speaker": "A"
+    },
+    {
+      "text": "you've",
+      "start": 5969,
+      "end": 6129,
+      "confidence": 0.99964595,
+      "speaker": "A"
+    },
+    {
+      "text": "seen",
+      "start": 6129,
+      "end": 6289,
+      "confidence": 0.99991906,
+      "speaker": "A"
+    },
+    {
+      "text": "me",
+      "start": 6289,
+      "end": 6386,
+      "confidence": 0.9999709,
+      "speaker": "A"
+    },
+    {
+      "text": "naked",
+      "start": 6386,
+      "end": 6707,
+      "confidence": 0.99994755,
+      "speaker": "A"
+    },
+    {
+      "text": "many",
+      "start": 6755,
+      "end": 6979,
+      "confidence": 0.99993026,
+      "speaker": "A"
+    },
+    {
+      "text": "times,",
+      "start": 7012,
+      "end": 7220,
+      "confidence": 0.99930334,
+      "speaker": "A"
+    },
+    {
+      "text": "so",
+      "start": 7332,
+      "end": 7525,
+      "confidence": 0.9989667,
+      "speaker": "A"
+    },
+    {
+      "text": "don't",
+      "start": 7653,
+      "end": 7814,
+      "confidence": 0.9997211,
+      "speaker": "A"
+    },
+    {
+      "text": "let",
+      "start": 7814,
+      "end": 7942,
+      "confidence": 0.9999325,
+      "speaker": "A"
+    },
+    {
+      "text": "your",
+      "start": 7958,
+      "end": 8119,
+      "confidence": 0.99994564,
+      "speaker": "A"
+    },
+    {
+      "text": "woman",
+      "start": 8119,
+      "end": 8343,
+      "confidence": 0.9997904,
+      "speaker": "A"
+    },
+    {
+      "text": "catch",
+      "start": 8359,
+      "end": 8536,
+      "confidence": 0.99996316,
+      "speaker": "A"
+    },
+    {
+      "text": "you",
+      "start": 8536,
+      "end": 8664,
+      "confidence": 0.9998759,
+      "speaker": "A"
+    },
+    {
+      "text": "watching",
+      "start": 8680,
+      "end": 8825,
+      "confidence": 0.9999031,
+      "speaker": "A"
+    },
+    {
+      "text": "this",
+      "start": 9001,
+      "end": 9178,
+      "confidence": 0.99987745,
+      "speaker": "A"
+    },
+    {
+      "text": "video.",
+      "start": 9178,
+      "end": 9563,
+      "confidence": 0.99357796,
+      "speaker": "A"
+    },
+    {
+      "text": "Today",
+      "start": 9739,
+      "end": 9980,
+      "confidence": 0.9767387,
+      "speaker": "A"
+    },
+    {
+      "text": "I'm",
+      "start": 9996,
+      "end": 10205,
+      "confidence": 0.89860964,
+      "speaker": "A"
+    },
+    {
+      "text": "going",
+      "start": 10205,
+      "end": 10349,
+      "confidence": 0.9987931,
+      "speaker": "A"
+    },
+    {
+      "text": "to",
+      "start": 10381,
+      "end": 10461,
+      "confidence": 0.9999331,
+      "speaker": "A"
+    },
+    {
+      "text": "show",
+      "start": 10461,
+      "end": 10750,
+      "confidence": 0.99994826,
+      "speaker": "A"
+    },
+    {
+      "text": "you",
+      "start": 10766,
+      "end": 10959,
+      "confidence": 0.99998224,
+      "speaker": "A"
+    },
+    {
+      "text": "the",
+      "start": 10959,
+      "end": 11135,
+      "confidence": 0.99947244,
+      "speaker": "A"
+    },
+    {
+      "text": "real",
+      "start": 11264,
+      "end": 11536,
+      "confidence": 0.9997869,
+      "speaker": "A"
+    },
+    {
+      "text": "horse",
+      "start": 11665,
+      "end": 12098,
+      "confidence": 0.99992,
+      "speaker": "A"
+    },
+    {
+      "text": "gelatin",
+      "start": 12146,
+      "end": 12595,
+      "confidence": 0.99997073,
+      "speaker": "A"
+    },
+    {
+      "text": "that's",
+      "start": 12692,
+      "end": 12932,
+      "confidence": 0.9995395,
+      "speaker": "A"
+    },
+    {
+      "text": "making",
+      "start": 12932,
+      "end": 13157,
+      "confidence": 0.9999503,
+      "speaker": "A"
+    },
+    {
+      "text": "older",
+      "start": 13414,
+      "end": 13638,
+      "confidence": 0.9999441,
+      "speaker": "A"
+    },
+    {
+      "text": "men",
+      "start": 13638,
+      "end": 13863,
+      "confidence": 0.9999865,
+      "speaker": "A"
+    },
+    {
+      "text": "hard",
+      "start": 13975,
+      "end": 14360,
+      "confidence": 0.9997986,
+      "speaker": "A"
+    },
+    {
+      "text": "as",
+      "start": 14393,
+      "end": 14553,
+      "confidence": 0.9999068,
+      "speaker": "A"
+    },
+    {
+      "text": "a",
+      "start": 14553,
+      "end": 14569,
+      "confidence": 0.9998429,
+      "speaker": "A"
+    },
+    {
+      "text": "steel",
+      "start": 14569,
+      "end": 14906,
+      "confidence": 0.9999825,
+      "speaker": "A"
+    },
+    {
+      "text": "bar.",
+      "start": 15018,
+      "end": 15291,
+      "confidence": 0.99711937,
+      "speaker": "A"
+    },
+    {
+      "text": "My",
+      "start": 15837,
+      "end": 15997,
+      "confidence": 0.9891187,
+      "speaker": "A"
+    },
+    {
+      "text": "fans",
+      "start": 16077,
+      "end": 16366,
+      "confidence": 0.99983263,
+      "speaker": "A"
+    },
+    {
+      "text": "always",
+      "start": 16543,
+      "end": 16848,
+      "confidence": 0.99981195,
+      "speaker": "A"
+    },
+    {
+      "text": "complain",
+      "start": 16880,
+      "end": 17313,
+      "confidence": 0.73775697,
+      "speaker": "A"
+    },
+    {
+      "text": "that",
+      "start": 17425,
+      "end": 17538,
+      "confidence": 0.99995327,
+      "speaker": "A"
+    },
+    {
+      "text": "their",
+      "start": 17538,
+      "end": 17650,
+      "confidence": 0.99997044,
+      "speaker": "A"
+    },
+    {
+      "text": "wives",
+      "start": 17762,
+      "end": 18131,
+      "confidence": 0.99999416,
+      "speaker": "A"
+    },
+    {
+      "text": "were",
+      "start": 18163,
+      "end": 18308,
+      "confidence": 0.99966156,
+      "speaker": "A"
+    },
+    {
+      "text": "leaving",
+      "start": 18324,
+      "end": 18613,
+      "confidence": 0.9999906,
+      "speaker": "A"
+    },
+    {
+      "text": "them",
+      "start": 18629,
+      "end": 18741,
+      "confidence": 0.9999769,
+      "speaker": "A"
+    },
+    {
+      "text": "for",
+      "start": 18869,
+      "end": 19030,
+      "confidence": 0.9999465,
+      "speaker": "A"
+    },
+    {
+      "text": "20-year-olds",
+      "start": 19030,
+      "end": 19896,
+      "confidence": 0.9997083,
+      "speaker": "A"
+    },
+    {
+      "text": "because",
+      "start": 20089,
+      "end": 20458,
+      "confidence": 0.9868759,
+      "speaker": "A"
+    },
+    {
+      "text": "they",
+      "start": 20474,
+      "end": 20538,
+      "confidence": 0.9999788,
+      "speaker": "A"
+    },
+    {
+      "text": "were",
+      "start": 20570,
+      "end": 20666,
+      "confidence": 0.9998995,
+      "speaker": "A"
+    },
+    {
+      "text": "failing",
+      "start": 20666,
+      "end": 21100,
+      "confidence": 0.9995372,
+      "speaker": "A"
+    },
+    {
+      "text": "in",
+      "start": 21196,
+      "end": 21244,
+      "confidence": 0.99995947,
+      "speaker": "A"
+    },
+    {
+      "text": "bed.",
+      "start": 21292,
+      "end": 21501,
+      "confidence": 0.9995193,
+      "speaker": "A"
+    },
+    {
+      "text": "That's",
+      "start": 22175,
+      "end": 22480,
+      "confidence": 0.99548185,
+      "speaker": "A"
+    },
+    {
+      "text": "why",
+      "start": 22480,
+      "end": 22640,
+      "confidence": 0.9999896,
+      "speaker": "A"
+    },
+    {
+      "text": "I",
+      "start": 22672,
+      "end": 22736,
+      "confidence": 0.9999424,
+      "speaker": "A"
+    },
+    {
+      "text": "decided",
+      "start": 22801,
+      "end": 23218,
+      "confidence": 0.99988747,
+      "speaker": "A"
+    },
+    {
+      "text": "to",
+      "start": 23218,
+      "end": 23378,
+      "confidence": 0.99997604,
+      "speaker": "A"
+    },
+    {
+      "text": "record",
+      "start": 23378,
+      "end": 23779,
+      "confidence": 0.9999187,
+      "speaker": "A"
+    },
+    {
+      "text": "this",
+      "start": 23779,
+      "end": 24020,
+      "confidence": 0.9999865,
+      "speaker": "A"
+    },
+    {
+      "text": "video.",
+      "start": 24020,
+      "end": 24485,
+      "confidence": 0.99885076,
+      "speaker": "A"
+    },
+    {
+      "text": "After",
+      "start": 25127,
+      "end": 25384,
+      "confidence": 0.99685824,
+      "speaker": "A"
+    },
+    {
+      "text": "this",
+      "start": 25384,
+      "end": 25609,
+      "confidence": 0.99988794,
+      "speaker": "A"
+    },
+    {
+      "text": "gelatin,",
+      "start": 25609,
+      "end": 26058,
+      "confidence": 0.99989986,
+      "speaker": "A"
+    },
+    {
+      "text": "your",
+      "start": 26266,
+      "end": 26379,
+      "confidence": 0.9998542,
+      "speaker": "A"
+    },
+    {
+      "text": "wife",
+      "start": 26491,
+      "end": 26732,
+      "confidence": 0.99999046,
+      "speaker": "A"
+    },
+    {
+      "text": "will",
+      "start": 26732,
+      "end": 26876,
+      "confidence": 0.99996746,
+      "speaker": "A"
+    },
+    {
+      "text": "beg",
+      "start": 26908,
+      "end": 27165,
+      "confidence": 0.9999149,
+      "speaker": "A"
+    },
+    {
+      "text": "for",
+      "start": 27213,
+      "end": 27342,
+      "confidence": 0.9999478,
+      "speaker": "A"
+    },
+    {
+      "text": "mercy",
+      "start": 27342,
+      "end": 27759,
+      "confidence": 0.99998355,
+      "speaker": "A"
+    },
+    {
+      "text": "when",
+      "start": 27791,
+      "end": 27951,
+      "confidence": 0.99970573,
+      "speaker": "A"
+    },
+    {
+      "text": "you",
+      "start": 27951,
+      "end": 28032,
+      "confidence": 0.99996877,
+      "speaker": "A"
+    },
+    {
+      "text": "spend",
+      "start": 28032,
+      "end": 28288,
+      "confidence": 0.99997437,
+      "speaker": "A"
+    },
+    {
+      "text": "more",
+      "start": 28336,
+      "end": 28449,
+      "confidence": 0.99995816,
+      "speaker": "A"
+    },
+    {
+      "text": "than",
+      "start": 28497,
+      "end": 28641,
+      "confidence": 0.999902,
+      "speaker": "A"
+    },
+    {
+      "text": "2",
+      "start": 28673,
+      "end": 28850,
+      "confidence": 0.9999825,
+      "speaker": "A"
+    },
+    {
+      "text": "hours",
+      "start": 29058,
+      "end": 29283,
+      "confidence": 0.99994624,
+      "speaker": "A"
+    },
+    {
+      "text": "on",
+      "start": 29395,
+      "end": 29476,
+      "confidence": 0.9998888,
+      "speaker": "A"
+    },
+    {
+      "text": "top",
+      "start": 29476,
+      "end": 29732,
+      "confidence": 0.99993575,
+      "speaker": "A"
+    },
+    {
+      "text": "of",
+      "start": 29732,
+      "end": 29845,
+      "confidence": 0.9999,
+      "speaker": "A"
+    },
+    {
+      "text": "her",
+      "start": 29861,
+      "end": 30053,
+      "confidence": 0.99985826,
+      "speaker": "A"
+    },
+    {
+      "text": "without",
+      "start": 30182,
+      "end": 30487,
+      "confidence": 0.9958478,
+      "speaker": "A"
+    },
+    {
+      "text": "losing",
+      "start": 30519,
+      "end": 30727,
+      "confidence": 0.99993336,
+      "speaker": "A"
+    },
+    {
+      "text": "firmness.",
+      "start": 30904,
+      "end": 31209,
+      "confidence": 0.9972352,
+      "speaker": "A"
+    },
+    {
+      "text": "This",
+      "start": 31706,
+      "end": 31883,
+      "confidence": 0.87861365,
+      "speaker": "A"
+    },
+    {
+      "text": "is",
+      "start": 31883,
+      "end": 32011,
+      "confidence": 0.9999721,
+      "speaker": "A"
+    },
+    {
+      "text": "the",
+      "start": 32028,
+      "end": 32124,
+      "confidence": 0.9999052,
+      "speaker": "A"
+    },
+    {
+      "text": "same",
+      "start": 32124,
+      "end": 32493,
+      "confidence": 0.99989796,
+      "speaker": "A"
+    },
+    {
+      "text": "15-second",
+      "start": 32606,
+      "end": 33489,
+      "confidence": 0.9990498,
+      "speaker": "A"
+    },
+    {
+      "text": "trick",
+      "start": 33489,
+      "end": 33971,
+      "confidence": 0.9996288,
+      "speaker": "A"
+    },
+    {
+      "text": "that",
+      "start": 34052,
+      "end": 34196,
+      "confidence": 0.9999317,
+      "speaker": "A"
+    },
+    {
+      "text": "adult",
+      "start": 34196,
+      "end": 34598,
+      "confidence": 0.9999399,
+      "speaker": "A"
+    },
+    {
+      "text": "actors",
+      "start": 34678,
+      "end": 35080,
+      "confidence": 0.99996984,
+      "speaker": "A"
+    },
+    {
+      "text": "are",
+      "start": 35080,
+      "end": 35241,
+      "confidence": 0.99993694,
+      "speaker": "A"
+    },
+    {
+      "text": "using",
+      "start": 35241,
+      "end": 35546,
+      "confidence": 0.9999753,
+      "speaker": "A"
+    },
+    {
+      "text": "to",
+      "start": 35739,
+      "end": 35899,
+      "confidence": 0.9994492,
+      "speaker": "A"
+    },
+    {
+      "text": "keep",
+      "start": 35899,
+      "end": 36140,
+      "confidence": 0.99996185,
+      "speaker": "A"
+    },
+    {
+      "text": "their",
+      "start": 36140,
+      "end": 36269,
+      "confidence": 0.9999765,
+      "speaker": "A"
+    },
+    {
+      "text": "jack",
+      "start": 36381,
+      "end": 36783,
+      "confidence": 0.88879746,
+      "speaker": "A"
+    },
+    {
+      "text": "big,",
+      "start": 36928,
+      "end": 37168,
+      "confidence": 0.99985754,
+      "speaker": "A"
+    },
+    {
+      "text": "thick,",
+      "start": 37506,
+      "end": 37811,
+      "confidence": 0.99977404,
+      "speaker": "A"
+    },
+    {
+      "text": "and",
+      "start": 37907,
+      "end": 37972,
+      "confidence": 0.999941,
+      "speaker": "A"
+    },
+    {
+      "text": "hard",
+      "start": 38052,
+      "end": 38598,
+      "confidence": 0.9999827,
+      "speaker": "A"
+    },
+    {
+      "text": "for",
+      "start": 38614,
+      "end": 38727,
+      "confidence": 0.998528,
+      "speaker": "A"
+    },
+    {
+      "text": "several",
+      "start": 38727,
+      "end": 39257,
+      "confidence": 0.99995446,
+      "speaker": "A"
+    },
+    {
+      "text": "rounds.",
+      "start": 39337,
+      "end": 39771,
+      "confidence": 0.9920297,
+      "speaker": "A"
+    },
+    {
+      "text": "So,",
+      "start": 39996,
+      "end": 40285,
+      "confidence": 0.77346605,
+      "speaker": "A"
+    },
+    {
+      "text": "if",
+      "start": 40558,
+      "end": 40639,
+      "confidence": 0.9998745,
+      "speaker": "A"
+    },
+    {
+      "text": "you",
+      "start": 40639,
+      "end": 40735,
+      "confidence": 0.99999106,
+      "speaker": "A"
+    },
+    {
+      "text": "want",
+      "start": 40783,
+      "end": 40944,
+      "confidence": 0.6732861,
+      "speaker": "A"
+    },
+    {
+      "text": "to",
+      "start": 40944,
+      "end": 40976,
+      "confidence": 0.99998426,
+      "speaker": "A"
+    },
+    {
+      "text": "go",
+      "start": 41024,
+      "end": 41169,
+      "confidence": 0.999632,
+      "speaker": "A"
+    },
+    {
+      "text": "back",
+      "start": 41185,
+      "end": 41426,
+      "confidence": 0.999992,
+      "speaker": "A"
+    },
+    {
+      "text": "to",
+      "start": 41426,
+      "end": 41522,
+      "confidence": 0.99997365,
+      "speaker": "A"
+    },
+    {
+      "text": "being",
+      "start": 41522,
+      "end": 41747,
+      "confidence": 0.9999809,
+      "speaker": "A"
+    },
+    {
+      "text": "the",
+      "start": 41747,
+      "end": 41844,
+      "confidence": 0.99977857,
+      "speaker": "A"
+    },
+    {
+      "text": "man",
+      "start": 41844,
+      "end": 42036,
+      "confidence": 0.9999652,
+      "speaker": "A"
+    },
+    {
+      "text": "who",
+      "start": 42245,
+      "end": 42390,
+      "confidence": 0.9999589,
+      "speaker": "A"
+    },
+    {
+      "text": "makes",
+      "start": 42390,
+      "end": 42631,
+      "confidence": 0.9999714,
+      "speaker": "A"
+    },
+    {
+      "text": "her",
+      "start": 42631,
+      "end": 42679,
+      "confidence": 0.9999454,
+      "speaker": "A"
+    },
+    {
+      "text": "legs",
+      "start": 42807,
+      "end": 43097,
+      "confidence": 0.9777656,
+      "speaker": "A"
+    },
+    {
+      "text": "shake,",
+      "start": 43113,
+      "end": 43450,
+      "confidence": 0.99907136,
+      "speaker": "A"
+    },
+    {
+      "text": "keep",
+      "start": 43996,
+      "end": 44253,
+      "confidence": 0.9992244,
+      "speaker": "A"
+    },
+    {
+      "text": "watching",
+      "start": 44253,
+      "end": 44623,
+      "confidence": 0.9999596,
+      "speaker": "A"
+    },
+    {
+      "text": "here,",
+      "start": 44639,
+      "end": 44751,
+      "confidence": 0.91740286,
+      "speaker": "A"
+    },
+    {
+      "text": "because",
+      "start": 45217,
+      "end": 45458,
+      "confidence": 0.9997379,
+      "speaker": "A"
+    },
+    {
+      "text": "one",
+      "start": 45458,
+      "end": 45619,
+      "confidence": 0.9998417,
+      "speaker": "A"
+    },
+    {
+      "text": "of",
+      "start": 45619,
+      "end": 45667,
+      "confidence": 0.9999782,
+      "speaker": "A"
+    },
+    {
+      "text": "my",
+      "start": 45667,
+      "end": 45844,
+      "confidence": 0.9999713,
+      "speaker": "A"
+    },
+    {
+      "text": "colleagues",
+      "start": 45844,
+      "end": 46278,
+      "confidence": 0.99996626,
+      "speaker": "A"
+    },
+    {
+      "text": "is",
+      "start": 46278,
+      "end": 46390,
+      "confidence": 0.99988174,
+      "speaker": "A"
+    },
+    {
+      "text": "now",
+      "start": 46422,
+      "end": 46663,
+      "confidence": 0.9999205,
+      "speaker": "A"
+    },
+    {
+      "text": "on",
+      "start": 46663,
+      "end": 46824,
+      "confidence": 0.99988055,
+      "speaker": "A"
+    },
+    {
+      "text": "set",
+      "start": 46824,
+      "end": 47097,
+      "confidence": 0.99977154,
+      "speaker": "A"
+    },
+    {
+      "text": "to",
+      "start": 47209,
+      "end": 47306,
+      "confidence": 0.99941826,
+      "speaker": "A"
+    },
+    {
+      "text": "record",
+      "start": 47306,
+      "end": 47707,
+      "confidence": 0.999954,
+      "speaker": "A"
+    },
+    {
+      "text": "with",
+      "start": 47707,
+      "end": 47852,
+      "confidence": 0.9989349,
+      "speaker": "A"
+    },
+    {
+      "text": "her",
+      "start": 47852,
+      "end": 47948,
+      "confidence": 0.999759,
+      "speaker": "A"
+    },
+    {
+      "text": "fan",
+      "start": 47948,
+      "end": 48141,
+      "confidence": 0.9996215,
+      "speaker": "A"
+    },
+    {
+      "text": "testing",
+      "start": 48270,
+      "end": 48639,
+      "confidence": 0.99364907,
+      "speaker": "A"
+    },
+    {
+      "text": "it",
+      "start": 48671,
+      "end": 48736,
+      "confidence": 0.9998023,
+      "speaker": "A"
+    },
+    {
+      "text": "in",
+      "start": 48752,
+      "end": 48848,
+      "confidence": 0.99974626,
+      "speaker": "A"
+    },
+    {
+      "text": "practice.",
+      "start": 48912,
+      "end": 49362,
+      "confidence": 0.98448926,
+      "speaker": "A"
+    }
+  ],
+  "utterances": [
+    {
+      "speaker": "A",
+      "text": "This is the true recipe of horse gelatin that makes the Johnson stay hard for 2 hours nonstop. I know you've seen me naked many times, so don't let your woman catch you watching this video. Today I'm going to show you the real horse gelatin that's making older men hard as a steel bar. My fans always complain that their wives were leaving them for 20-year-olds because they were failing in bed. That's why I decided to record this video. After this gelatin, your wife will beg for mercy when you spend more than 2 hours on top of her without losing firmness. This is the same 15-second trick that adult actors are using to keep their jack big, thick, and hard for several rounds. So, if you want to go back to being the man who makes her legs shake, keep watching here, because one of my colleagues is now on set to record with her fan testing it in practice.",
+      "confidence": 0.9890484,
+      "start": 0,
+      "end": 49362,
+      "words": [
+        {
+          "text": "This",
+          "start": 96,
+          "end": 192,
+          "confidence": 0.98494244,
+          "speaker": "A"
+        },
+        {
+          "text": "is",
+          "start": 192,
+          "end": 240,
+          "confidence": 0.99990785,
+          "speaker": "A"
+        },
+        {
+          "text": "the",
+          "start": 353,
+          "end": 433,
+          "confidence": 0.99962056,
+          "speaker": "A"
+        },
+        {
+          "text": "true",
+          "start": 433,
+          "end": 689,
+          "confidence": 0.999616,
+          "speaker": "A"
+        },
+        {
+          "text": "recipe",
+          "start": 754,
+          "end": 1235,
+          "confidence": 0.9997744,
+          "speaker": "A"
+        },
+        {
+          "text": "of",
+          "start": 1251,
+          "end": 1363,
+          "confidence": 0.9997243,
+          "speaker": "A"
+        },
+        {
+          "text": "horse",
+          "start": 1395,
+          "end": 1716,
+          "confidence": 0.99810684,
+          "speaker": "A"
+        },
+        {
+          "text": "gelatin",
+          "start": 1716,
+          "end": 2246,
+          "confidence": 0.99971914,
+          "speaker": "A"
+        },
+        {
+          "text": "that",
+          "start": 2278,
+          "end": 2406,
+          "confidence": 0.9973539,
+          "speaker": "A"
+        },
+        {
+          "text": "makes",
+          "start": 2438,
+          "end": 2679,
+          "confidence": 0.9997508,
+          "speaker": "A"
+        },
+        {
+          "text": "the",
+          "start": 2679,
+          "end": 2840,
+          "confidence": 0.996754,
+          "speaker": "A"
+        },
+        {
+          "text": "Johnson",
+          "start": 2840,
+          "end": 3209,
+          "confidence": 0.98662263,
+          "speaker": "A"
+        },
+        {
+          "text": "stay",
+          "start": 3305,
+          "end": 3481,
+          "confidence": 0.91869813,
+          "speaker": "A"
+        },
+        {
+          "text": "hard",
+          "start": 3546,
+          "end": 3850,
+          "confidence": 0.9999629,
+          "speaker": "A"
+        },
+        {
+          "text": "for",
+          "start": 3899,
+          "end": 4043,
+          "confidence": 0.9998363,
+          "speaker": "A"
+        },
+        {
+          "text": "2",
+          "start": 4043,
+          "end": 4364,
+          "confidence": 0.9999567,
+          "speaker": "A"
+        },
+        {
+          "text": "hours",
+          "start": 4428,
+          "end": 4653,
+          "confidence": 0.9999685,
+          "speaker": "A"
+        },
+        {
+          "text": "nonstop.",
+          "start": 4829,
+          "end": 5471,
+          "confidence": 0.9433707,
+          "speaker": "A"
+        },
+        {
+          "text": "I",
+          "start": 5728,
+          "end": 5760,
+          "confidence": 0.84701914,
+          "speaker": "A"
+        },
+        {
+          "text": "know",
+          "start": 5808,
+          "end": 5936,
+          "confidence": 0.9993755,
+          "speaker": "A"
+        },
+        {
+          "text": "you've",
+          "start": 5969,
+          "end": 6129,
+          "confidence": 0.99964595,
+          "speaker": "A"
+        },
+        {
+          "text": "seen",
+          "start": 6129,
+          "end": 6289,
+          "confidence": 0.99991906,
+          "speaker": "A"
+        },
+        {
+          "text": "me",
+          "start": 6289,
+          "end": 6386,
+          "confidence": 0.9999709,
+          "speaker": "A"
+        },
+        {
+          "text": "naked",
+          "start": 6386,
+          "end": 6707,
+          "confidence": 0.99994755,
+          "speaker": "A"
+        },
+        {
+          "text": "many",
+          "start": 6755,
+          "end": 6979,
+          "confidence": 0.99993026,
+          "speaker": "A"
+        },
+        {
+          "text": "times,",
+          "start": 7012,
+          "end": 7220,
+          "confidence": 0.99930334,
+          "speaker": "A"
+        },
+        {
+          "text": "so",
+          "start": 7332,
+          "end": 7525,
+          "confidence": 0.9989667,
+          "speaker": "A"
+        },
+        {
+          "text": "don't",
+          "start": 7653,
+          "end": 7814,
+          "confidence": 0.9997211,
+          "speaker": "A"
+        },
+        {
+          "text": "let",
+          "start": 7814,
+          "end": 7942,
+          "confidence": 0.9999325,
+          "speaker": "A"
+        },
+        {
+          "text": "your",
+          "start": 7958,
+          "end": 8119,
+          "confidence": 0.99994564,
+          "speaker": "A"
+        },
+        {
+          "text": "woman",
+          "start": 8119,
+          "end": 8343,
+          "confidence": 0.9997904,
+          "speaker": "A"
+        },
+        {
+          "text": "catch",
+          "start": 8359,
+          "end": 8536,
+          "confidence": 0.99996316,
+          "speaker": "A"
+        },
+        {
+          "text": "you",
+          "start": 8536,
+          "end": 8664,
+          "confidence": 0.9998759,
+          "speaker": "A"
+        },
+        {
+          "text": "watching",
+          "start": 8680,
+          "end": 8825,
+          "confidence": 0.9999031,
+          "speaker": "A"
+        },
+        {
+          "text": "this",
+          "start": 9001,
+          "end": 9178,
+          "confidence": 0.99987745,
+          "speaker": "A"
+        },
+        {
+          "text": "video.",
+          "start": 9178,
+          "end": 9563,
+          "confidence": 0.99357796,
+          "speaker": "A"
+        },
+        {
+          "text": "Today",
+          "start": 9739,
+          "end": 9980,
+          "confidence": 0.9767387,
+          "speaker": "A"
+        },
+        {
+          "text": "I'm",
+          "start": 9996,
+          "end": 10205,
+          "confidence": 0.89860964,
+          "speaker": "A"
+        },
+        {
+          "text": "going",
+          "start": 10205,
+          "end": 10349,
+          "confidence": 0.9987931,
+          "speaker": "A"
+        },
+        {
+          "text": "to",
+          "start": 10381,
+          "end": 10461,
+          "confidence": 0.9999331,
+          "speaker": "A"
+        },
+        {
+          "text": "show",
+          "start": 10461,
+          "end": 10750,
+          "confidence": 0.99994826,
+          "speaker": "A"
+        },
+        {
+          "text": "you",
+          "start": 10766,
+          "end": 10959,
+          "confidence": 0.99998224,
+          "speaker": "A"
+        },
+        {
+          "text": "the",
+          "start": 10959,
+          "end": 11135,
+          "confidence": 0.99947244,
+          "speaker": "A"
+        },
+        {
+          "text": "real",
+          "start": 11264,
+          "end": 11536,
+          "confidence": 0.9997869,
+          "speaker": "A"
+        },
+        {
+          "text": "horse",
+          "start": 11665,
+          "end": 12098,
+          "confidence": 0.99992,
+          "speaker": "A"
+        },
+        {
+          "text": "gelatin",
+          "start": 12146,
+          "end": 12595,
+          "confidence": 0.99997073,
+          "speaker": "A"
+        },
+        {
+          "text": "that's",
+          "start": 12692,
+          "end": 12932,
+          "confidence": 0.9995395,
+          "speaker": "A"
+        },
+        {
+          "text": "making",
+          "start": 12932,
+          "end": 13157,
+          "confidence": 0.9999503,
+          "speaker": "A"
+        },
+        {
+          "text": "older",
+          "start": 13414,
+          "end": 13638,
+          "confidence": 0.9999441,
+          "speaker": "A"
+        },
+        {
+          "text": "men",
+          "start": 13638,
+          "end": 13863,
+          "confidence": 0.9999865,
+          "speaker": "A"
+        },
+        {
+          "text": "hard",
+          "start": 13975,
+          "end": 14360,
+          "confidence": 0.9997986,
+          "speaker": "A"
+        },
+        {
+          "text": "as",
+          "start": 14393,
+          "end": 14553,
+          "confidence": 0.9999068,
+          "speaker": "A"
+        },
+        {
+          "text": "a",
+          "start": 14553,
+          "end": 14569,
+          "confidence": 0.9998429,
+          "speaker": "A"
+        },
+        {
+          "text": "steel",
+          "start": 14569,
+          "end": 14906,
+          "confidence": 0.9999825,
+          "speaker": "A"
+        },
+        {
+          "text": "bar.",
+          "start": 15018,
+          "end": 15291,
+          "confidence": 0.99711937,
+          "speaker": "A"
+        },
+        {
+          "text": "My",
+          "start": 15837,
+          "end": 15997,
+          "confidence": 0.9891187,
+          "speaker": "A"
+        },
+        {
+          "text": "fans",
+          "start": 16077,
+          "end": 16366,
+          "confidence": 0.99983263,
+          "speaker": "A"
+        },
+        {
+          "text": "always",
+          "start": 16543,
+          "end": 16848,
+          "confidence": 0.99981195,
+          "speaker": "A"
+        },
+        {
+          "text": "complain",
+          "start": 16880,
+          "end": 17313,
+          "confidence": 0.73775697,
+          "speaker": "A"
+        },
+        {
+          "text": "that",
+          "start": 17425,
+          "end": 17538,
+          "confidence": 0.99995327,
+          "speaker": "A"
+        },
+        {
+          "text": "their",
+          "start": 17538,
+          "end": 17650,
+          "confidence": 0.99997044,
+          "speaker": "A"
+        },
+        {
+          "text": "wives",
+          "start": 17762,
+          "end": 18131,
+          "confidence": 0.99999416,
+          "speaker": "A"
+        },
+        {
+          "text": "were",
+          "start": 18163,
+          "end": 18308,
+          "confidence": 0.99966156,
+          "speaker": "A"
+        },
+        {
+          "text": "leaving",
+          "start": 18324,
+          "end": 18613,
+          "confidence": 0.9999906,
+          "speaker": "A"
+        },
+        {
+          "text": "them",
+          "start": 18629,
+          "end": 18741,
+          "confidence": 0.9999769,
+          "speaker": "A"
+        },
+        {
+          "text": "for",
+          "start": 18869,
+          "end": 19030,
+          "confidence": 0.9999465,
+          "speaker": "A"
+        },
+        {
+          "text": "20-year-olds",
+          "start": 19030,
+          "end": 19896,
+          "confidence": 0.9997083,
+          "speaker": "A"
+        },
+        {
+          "text": "because",
+          "start": 20089,
+          "end": 20458,
+          "confidence": 0.9868759,
+          "speaker": "A"
+        },
+        {
+          "text": "they",
+          "start": 20474,
+          "end": 20538,
+          "confidence": 0.9999788,
+          "speaker": "A"
+        },
+        {
+          "text": "were",
+          "start": 20570,
+          "end": 20666,
+          "confidence": 0.9998995,
+          "speaker": "A"
+        },
+        {
+          "text": "failing",
+          "start": 20666,
+          "end": 21100,
+          "confidence": 0.9995372,
+          "speaker": "A"
+        },
+        {
+          "text": "in",
+          "start": 21196,
+          "end": 21244,
+          "confidence": 0.99995947,
+          "speaker": "A"
+        },
+        {
+          "text": "bed.",
+          "start": 21292,
+          "end": 21501,
+          "confidence": 0.9995193,
+          "speaker": "A"
+        },
+        {
+          "text": "That's",
+          "start": 22175,
+          "end": 22480,
+          "confidence": 0.99548185,
+          "speaker": "A"
+        },
+        {
+          "text": "why",
+          "start": 22480,
+          "end": 22640,
+          "confidence": 0.9999896,
+          "speaker": "A"
+        },
+        {
+          "text": "I",
+          "start": 22672,
+          "end": 22736,
+          "confidence": 0.9999424,
+          "speaker": "A"
+        },
+        {
+          "text": "decided",
+          "start": 22801,
+          "end": 23218,
+          "confidence": 0.99988747,
+          "speaker": "A"
+        },
+        {
+          "text": "to",
+          "start": 23218,
+          "end": 23378,
+          "confidence": 0.99997604,
+          "speaker": "A"
+        },
+        {
+          "text": "record",
+          "start": 23378,
+          "end": 23779,
+          "confidence": 0.9999187,
+          "speaker": "A"
+        },
+        {
+          "text": "this",
+          "start": 23779,
+          "end": 24020,
+          "confidence": 0.9999865,
+          "speaker": "A"
+        },
+        {
+          "text": "video.",
+          "start": 24020,
+          "end": 24485,
+          "confidence": 0.99885076,
+          "speaker": "A"
+        },
+        {
+          "text": "After",
+          "start": 25127,
+          "end": 25384,
+          "confidence": 0.99685824,
+          "speaker": "A"
+        },
+        {
+          "text": "this",
+          "start": 25384,
+          "end": 25609,
+          "confidence": 0.99988794,
+          "speaker": "A"
+        },
+        {
+          "text": "gelatin,",
+          "start": 25609,
+          "end": 26058,
+          "confidence": 0.99989986,
+          "speaker": "A"
+        },
+        {
+          "text": "your",
+          "start": 26266,
+          "end": 26379,
+          "confidence": 0.9998542,
+          "speaker": "A"
+        },
+        {
+          "text": "wife",
+          "start": 26491,
+          "end": 26732,
+          "confidence": 0.99999046,
+          "speaker": "A"
+        },
+        {
+          "text": "will",
+          "start": 26732,
+          "end": 26876,
+          "confidence": 0.99996746,
+          "speaker": "A"
+        },
+        {
+          "text": "beg",
+          "start": 26908,
+          "end": 27165,
+          "confidence": 0.9999149,
+          "speaker": "A"
+        },
+        {
+          "text": "for",
+          "start": 27213,
+          "end": 27342,
+          "confidence": 0.9999478,
+          "speaker": "A"
+        },
+        {
+          "text": "mercy",
+          "start": 27342,
+          "end": 27759,
+          "confidence": 0.99998355,
+          "speaker": "A"
+        },
+        {
+          "text": "when",
+          "start": 27791,
+          "end": 27951,
+          "confidence": 0.99970573,
+          "speaker": "A"
+        },
+        {
+          "text": "you",
+          "start": 27951,
+          "end": 28032,
+          "confidence": 0.99996877,
+          "speaker": "A"
+        },
+        {
+          "text": "spend",
+          "start": 28032,
+          "end": 28288,
+          "confidence": 0.99997437,
+          "speaker": "A"
+        },
+        {
+          "text": "more",
+          "start": 28336,
+          "end": 28449,
+          "confidence": 0.99995816,
+          "speaker": "A"
+        },
+        {
+          "text": "than",
+          "start": 28497,
+          "end": 28641,
+          "confidence": 0.999902,
+          "speaker": "A"
+        },
+        {
+          "text": "2",
+          "start": 28673,
+          "end": 28850,
+          "confidence": 0.9999825,
+          "speaker": "A"
+        },
+        {
+          "text": "hours",
+          "start": 29058,
+          "end": 29283,
+          "confidence": 0.99994624,
+          "speaker": "A"
+        },
+        {
+          "text": "on",
+          "start": 29395,
+          "end": 29476,
+          "confidence": 0.9998888,
+          "speaker": "A"
+        },
+        {
+          "text": "top",
+          "start": 29476,
+          "end": 29732,
+          "confidence": 0.99993575,
+          "speaker": "A"
+        },
+        {
+          "text": "of",
+          "start": 29732,
+          "end": 29845,
+          "confidence": 0.9999,
+          "speaker": "A"
+        },
+        {
+          "text": "her",
+          "start": 29861,
+          "end": 30053,
+          "confidence": 0.99985826,
+          "speaker": "A"
+        },
+        {
+          "text": "without",
+          "start": 30182,
+          "end": 30487,
+          "confidence": 0.9958478,
+          "speaker": "A"
+        },
+        {
+          "text": "losing",
+          "start": 30519,
+          "end": 30727,
+          "confidence": 0.99993336,
+          "speaker": "A"
+        },
+        {
+          "text": "firmness.",
+          "start": 30904,
+          "end": 31209,
+          "confidence": 0.9972352,
+          "speaker": "A"
+        },
+        {
+          "text": "This",
+          "start": 31706,
+          "end": 31883,
+          "confidence": 0.87861365,
+          "speaker": "A"
+        },
+        {
+          "text": "is",
+          "start": 31883,
+          "end": 32011,
+          "confidence": 0.9999721,
+          "speaker": "A"
+        },
+        {
+          "text": "the",
+          "start": 32028,
+          "end": 32124,
+          "confidence": 0.9999052,
+          "speaker": "A"
+        },
+        {
+          "text": "same",
+          "start": 32124,
+          "end": 32493,
+          "confidence": 0.99989796,
+          "speaker": "A"
+        },
+        {
+          "text": "15-second",
+          "start": 32606,
+          "end": 33489,
+          "confidence": 0.9990498,
+          "speaker": "A"
+        },
+        {
+          "text": "trick",
+          "start": 33489,
+          "end": 33971,
+          "confidence": 0.9996288,
+          "speaker": "A"
+        },
+        {
+          "text": "that",
+          "start": 34052,
+          "end": 34196,
+          "confidence": 0.9999317,
+          "speaker": "A"
+        },
+        {
+          "text": "adult",
+          "start": 34196,
+          "end": 34598,
+          "confidence": 0.9999399,
+          "speaker": "A"
+        },
+        {
+          "text": "actors",
+          "start": 34678,
+          "end": 35080,
+          "confidence": 0.99996984,
+          "speaker": "A"
+        },
+        {
+          "text": "are",
+          "start": 35080,
+          "end": 35241,
+          "confidence": 0.99993694,
+          "speaker": "A"
+        },
+        {
+          "text": "using",
+          "start": 35241,
+          "end": 35546,
+          "confidence": 0.9999753,
+          "speaker": "A"
+        },
+        {
+          "text": "to",
+          "start": 35739,
+          "end": 35899,
+          "confidence": 0.9994492,
+          "speaker": "A"
+        },
+        {
+          "text": "keep",
+          "start": 35899,
+          "end": 36140,
+          "confidence": 0.99996185,
+          "speaker": "A"
+        },
+        {
+          "text": "their",
+          "start": 36140,
+          "end": 36269,
+          "confidence": 0.9999765,
+          "speaker": "A"
+        },
+        {
+          "text": "jack",
+          "start": 36381,
+          "end": 36783,
+          "confidence": 0.88879746,
+          "speaker": "A"
+        },
+        {
+          "text": "big,",
+          "start": 36928,
+          "end": 37168,
+          "confidence": 0.99985754,
+          "speaker": "A"
+        },
+        {
+          "text": "thick,",
+          "start": 37506,
+          "end": 37811,
+          "confidence": 0.99977404,
+          "speaker": "A"
+        },
+        {
+          "text": "and",
+          "start": 37907,
+          "end": 37972,
+          "confidence": 0.999941,
+          "speaker": "A"
+        },
+        {
+          "text": "hard",
+          "start": 38052,
+          "end": 38598,
+          "confidence": 0.9999827,
+          "speaker": "A"
+        },
+        {
+          "text": "for",
+          "start": 38614,
+          "end": 38727,
+          "confidence": 0.998528,
+          "speaker": "A"
+        },
+        {
+          "text": "several",
+          "start": 38727,
+          "end": 39257,
+          "confidence": 0.99995446,
+          "speaker": "A"
+        },
+        {
+          "text": "rounds.",
+          "start": 39337,
+          "end": 39771,
+          "confidence": 0.9920297,
+          "speaker": "A"
+        },
+        {
+          "text": "So,",
+          "start": 39996,
+          "end": 40285,
+          "confidence": 0.77346605,
+          "speaker": "A"
+        },
+        {
+          "text": "if",
+          "start": 40558,
+          "end": 40639,
+          "confidence": 0.9998745,
+          "speaker": "A"
+        },
+        {
+          "text": "you",
+          "start": 40639,
+          "end": 40735,
+          "confidence": 0.99999106,
+          "speaker": "A"
+        },
+        {
+          "text": "want",
+          "start": 40783,
+          "end": 40944,
+          "confidence": 0.6732861,
+          "speaker": "A"
+        },
+        {
+          "text": "to",
+          "start": 40944,
+          "end": 40976,
+          "confidence": 0.99998426,
+          "speaker": "A"
+        },
+        {
+          "text": "go",
+          "start": 41024,
+          "end": 41169,
+          "confidence": 0.999632,
+          "speaker": "A"
+        },
+        {
+          "text": "back",
+          "start": 41185,
+          "end": 41426,
+          "confidence": 0.999992,
+          "speaker": "A"
+        },
+        {
+          "text": "to",
+          "start": 41426,
+          "end": 41522,
+          "confidence": 0.99997365,
+          "speaker": "A"
+        },
+        {
+          "text": "being",
+          "start": 41522,
+          "end": 41747,
+          "confidence": 0.9999809,
+          "speaker": "A"
+        },
+        {
+          "text": "the",
+          "start": 41747,
+          "end": 41844,
+          "confidence": 0.99977857,
+          "speaker": "A"
+        },
+        {
+          "text": "man",
+          "start": 41844,
+          "end": 42036,
+          "confidence": 0.9999652,
+          "speaker": "A"
+        },
+        {
+          "text": "who",
+          "start": 42245,
+          "end": 42390,
+          "confidence": 0.9999589,
+          "speaker": "A"
+        },
+        {
+          "text": "makes",
+          "start": 42390,
+          "end": 42631,
+          "confidence": 0.9999714,
+          "speaker": "A"
+        },
+        {
+          "text": "her",
+          "start": 42631,
+          "end": 42679,
+          "confidence": 0.9999454,
+          "speaker": "A"
+        },
+        {
+          "text": "legs",
+          "start": 42807,
+          "end": 43097,
+          "confidence": 0.9777656,
+          "speaker": "A"
+        },
+        {
+          "text": "shake,",
+          "start": 43113,
+          "end": 43450,
+          "confidence": 0.99907136,
+          "speaker": "A"
+        },
+        {
+          "text": "keep",
+          "start": 43996,
+          "end": 44253,
+          "confidence": 0.9992244,
+          "speaker": "A"
+        },
+        {
+          "text": "watching",
+          "start": 44253,
+          "end": 44623,
+          "confidence": 0.9999596,
+          "speaker": "A"
+        },
+        {
+          "text": "here,",
+          "start": 44639,
+          "end": 44751,
+          "confidence": 0.91740286,
+          "speaker": "A"
+        },
+        {
+          "text": "because",
+          "start": 45217,
+          "end": 45458,
+          "confidence": 0.9997379,
+          "speaker": "A"
+        },
+        {
+          "text": "one",
+          "start": 45458,
+          "end": 45619,
+          "confidence": 0.9998417,
+          "speaker": "A"
+        },
+        {
+          "text": "of",
+          "start": 45619,
+          "end": 45667,
+          "confidence": 0.9999782,
+          "speaker": "A"
+        },
+        {
+          "text": "my",
+          "start": 45667,
+          "end": 45844,
+          "confidence": 0.9999713,
+          "speaker": "A"
+        },
+        {
+          "text": "colleagues",
+          "start": 45844,
+          "end": 46278,
+          "confidence": 0.99996626,
+          "speaker": "A"
+        },
+        {
+          "text": "is",
+          "start": 46278,
+          "end": 46390,
+          "confidence": 0.99988174,
+          "speaker": "A"
+        },
+        {
+          "text": "now",
+          "start": 46422,
+          "end": 46663,
+          "confidence": 0.9999205,
+          "speaker": "A"
+        },
+        {
+          "text": "on",
+          "start": 46663,
+          "end": 46824,
+          "confidence": 0.99988055,
+          "speaker": "A"
+        },
+        {
+          "text": "set",
+          "start": 46824,
+          "end": 47097,
+          "confidence": 0.99977154,
+          "speaker": "A"
+        },
+        {
+          "text": "to",
+          "start": 47209,
+          "end": 47306,
+          "confidence": 0.99941826,
+          "speaker": "A"
+        },
+        {
+          "text": "record",
+          "start": 47306,
+          "end": 47707,
+          "confidence": 0.999954,
+          "speaker": "A"
+        },
+        {
+          "text": "with",
+          "start": 47707,
+          "end": 47852,
+          "confidence": 0.9989349,
+          "speaker": "A"
+        },
+        {
+          "text": "her",
+          "start": 47852,
+          "end": 47948,
+          "confidence": 0.999759,
+          "speaker": "A"
+        },
+        {
+          "text": "fan",
+          "start": 47948,
+          "end": 48141,
+          "confidence": 0.9996215,
+          "speaker": "A"
+        },
+        {
+          "text": "testing",
+          "start": 48270,
+          "end": 48639,
+          "confidence": 0.99364907,
+          "speaker": "A"
+        },
+        {
+          "text": "it",
+          "start": 48671,
+          "end": 48736,
+          "confidence": 0.9998023,
+          "speaker": "A"
+        },
+        {
+          "text": "in",
+          "start": 48752,
+          "end": 48848,
+          "confidence": 0.99974626,
+          "speaker": "A"
+        },
+        {
+          "text": "practice.",
+          "start": 48912,
+          "end": 49362,
+          "confidence": 0.98448926,
+          "speaker": "A"
+        }
+      ]
+    }
+  ],
+  "confidence": 0.98952186,
+  "audio_duration": 51,
+  "punctuate": true,
+  "format_text": true,
+  "dual_channel": false,
+  "webhook_url": null,
+  "webhook_status_code": null,
+  "webhook_auth": false,
+  "webhook_auth_header_name": null,
+  "speed_boost": false,
+  "auto_highlights_result": null,
+  "auto_highlights": false,
+  "audio_start_from": null,
+  "audio_end_at": null,
+  "word_boost": [],
+  "boost_param": null,
+  "prompt": null,
+  "keyterms_prompt": [],
+  "filter_profanity": false,
+  "redact_pii": false,
+  "redact_pii_audio": false,
+  "redact_pii_audio_quality": null,
+  "redact_pii_audio_options": null,
+  "redact_pii_policies": null,
+  "redact_pii_sub": null,
+  "redact_static_entities": null,
+  "speaker_labels": true,
+  "speaker_options": {
+    "min_speakers_expected": null,
+    "max_speakers_expected": null,
+    "advanced_speaker_segmentation": true
+  },
+  "content_safety": false,
+  "iab_categories": false,
+  "content_safety_labels": {
+    "status": "unavailable",
+    "results": [],
+    "summary": {}
+  },
+  "iab_categories_result": {
+    "status": "unavailable",
+    "results": [],
+    "summary": {}
+  },
+  "language_detection": false,
+  "language_detection_options": null,
+  "language_detection_results": null,
+  "language_confidence_threshold": null,
+  "language_confidence": null,
+  "custom_spelling": null,
+  "throttled": false,
+  "auto_chapters": false,
+  "summarization": false,
+  "summary_type": null,
+  "summary_model": null,
+  "custom_topics": false,
+  "topics": [],
+  "speech_threshold": null,
+  "speech_model": null,
+  "speech_models": [
+    "universal-3-5-pro",
+    "universal-2"
+  ],
+  "speech_model_used": "universal-3-5-pro",
+  "temperature": null,
+  "remove_audio_tags": "all",
+  "chapters": null,
+  "disfluencies": false,
+  "entity_detection": false,
+  "sentiment_analysis": false,
+  "sentiment_analysis_results": null,
+  "entities": null,
+  "speakers_expected": null,
+  "summary": null,
+  "custom_topics_results": null,
+  "is_deleted": null,
+  "multichannel": null,
+  "project_id": 1431881,
+  "token_id": 1443892
+}

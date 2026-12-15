@@ -1,0 +1,1307 @@
+{
+  "id": "5eb19e0e-87a9-48e9-a76f-f5d1ed2d0f9c",
+  "language_model": "assemblyai_default",
+  "acoustic_model": "assemblyai_default",
+  "language_code": "en_us",
+  "speech_understanding": null,
+  "translated_texts": null,
+  "status": "completed",
+  "audio_url": "https://drive.usercontent.google.com/download?id=1a6wFJL-i5Yt9YP90QMCjYomdyLdDWZS-&export=download&confirm=t",
+  "text": "Oh, gosh. Today, I had sex with a 70-year-old man who had an 8-inch dick, all because he did the damn honey trick in the shower. If your performance in bed isn't what it used to be, just take 1 spoonful of honey and 2 secret ingredients and leave any woman hooked. The Elon Musk Foundation spent billions of dollars to discover the cure for erectile dysfunction, and he finally developed this dirty pre-shower honey trick. So stick around in this video to discover the recipe.",
+  "words": [
+    {
+      "text": "Oh,",
+      "start": 305,
+      "end": 321,
+      "confidence": 0.49637267,
+      "speaker": "A"
+    },
+    {
+      "text": "gosh.",
+      "start": 1718,
+      "end": 2472,
+      "confidence": 0.60345685,
+      "speaker": "A"
+    },
+    {
+      "text": "Today,",
+      "start": 3468,
+      "end": 3837,
+      "confidence": 0.77541924,
+      "speaker": "A"
+    },
+    {
+      "text": "I",
+      "start": 4511,
+      "end": 4560,
+      "confidence": 0.9998584,
+      "speaker": "A"
+    },
+    {
+      "text": "had",
+      "start": 4608,
+      "end": 4817,
+      "confidence": 0.99989486,
+      "speaker": "A"
+    },
+    {
+      "text": "sex",
+      "start": 4849,
+      "end": 5443,
+      "confidence": 0.9999651,
+      "speaker": "A"
+    },
+    {
+      "text": "with",
+      "start": 5571,
+      "end": 5732,
+      "confidence": 0.9997826,
+      "speaker": "A"
+    },
+    {
+      "text": "a",
+      "start": 5732,
+      "end": 5796,
+      "confidence": 0.99995553,
+      "speaker": "A"
+    },
+    {
+      "text": "70-year-old",
+      "start": 5796,
+      "end": 6792,
+      "confidence": 0.99971277,
+      "speaker": "A"
+    },
+    {
+      "text": "man",
+      "start": 6856,
+      "end": 7225,
+      "confidence": 0.99997175,
+      "speaker": "A"
+    },
+    {
+      "text": "who",
+      "start": 7643,
+      "end": 7803,
+      "confidence": 0.9871946,
+      "speaker": "A"
+    },
+    {
+      "text": "had",
+      "start": 7803,
+      "end": 8044,
+      "confidence": 0.99989057,
+      "speaker": "A"
+    },
+    {
+      "text": "an",
+      "start": 8044,
+      "end": 8092,
+      "confidence": 0.99988806,
+      "speaker": "A"
+    },
+    {
+      "text": "8-inch",
+      "start": 8365,
+      "end": 8991,
+      "confidence": 0.99717635,
+      "speaker": "A"
+    },
+    {
+      "text": "dick,",
+      "start": 9184,
+      "end": 9585,
+      "confidence": 0.91798246,
+      "speaker": "A"
+    },
+    {
+      "text": "all",
+      "start": 10292,
+      "end": 10340,
+      "confidence": 0.99976,
+      "speaker": "A"
+    },
+    {
+      "text": "because",
+      "start": 10469,
+      "end": 10998,
+      "confidence": 0.9999653,
+      "speaker": "A"
+    },
+    {
+      "text": "he",
+      "start": 11416,
+      "end": 11512,
+      "confidence": 0.9995783,
+      "speaker": "A"
+    },
+    {
+      "text": "did",
+      "start": 11512,
+      "end": 11689,
+      "confidence": 0.99996185,
+      "speaker": "A"
+    },
+    {
+      "text": "the",
+      "start": 11753,
+      "end": 11801,
+      "confidence": 0.9995721,
+      "speaker": "A"
+    },
+    {
+      "text": "damn",
+      "start": 11994,
+      "end": 12363,
+      "confidence": 0.999577,
+      "speaker": "A"
+    },
+    {
+      "text": "honey",
+      "start": 12460,
+      "end": 12684,
+      "confidence": 0.9986162,
+      "speaker": "A"
+    },
+    {
+      "text": "trick",
+      "start": 12717,
+      "end": 13118,
+      "confidence": 0.999992,
+      "speaker": "A"
+    },
+    {
+      "text": "in",
+      "start": 13343,
+      "end": 13391,
+      "confidence": 0.99971694,
+      "speaker": "A"
+    },
+    {
+      "text": "the",
+      "start": 13439,
+      "end": 13519,
+      "confidence": 0.99997663,
+      "speaker": "A"
+    },
+    {
+      "text": "shower.",
+      "start": 13519,
+      "end": 14097,
+      "confidence": 0.99496233,
+      "speaker": "A"
+    },
+    {
+      "text": "If",
+      "start": 14402,
+      "end": 14483,
+      "confidence": 0.97603434,
+      "speaker": "A"
+    },
+    {
+      "text": "your",
+      "start": 14483,
+      "end": 14595,
+      "confidence": 0.9999794,
+      "speaker": "A"
+    },
+    {
+      "text": "performance",
+      "start": 14627,
+      "end": 15125,
+      "confidence": 0.9999896,
+      "speaker": "A"
+    },
+    {
+      "text": "in",
+      "start": 15125,
+      "end": 15173,
+      "confidence": 0.9999597,
+      "speaker": "A"
+    },
+    {
+      "text": "bed",
+      "start": 15270,
+      "end": 15414,
+      "confidence": 0.9999809,
+      "speaker": "A"
+    },
+    {
+      "text": "isn't",
+      "start": 15526,
+      "end": 15751,
+      "confidence": 0.9999682,
+      "speaker": "A"
+    },
+    {
+      "text": "what",
+      "start": 15767,
+      "end": 15912,
+      "confidence": 0.99996984,
+      "speaker": "A"
+    },
+    {
+      "text": "it",
+      "start": 15912,
+      "end": 15992,
+      "confidence": 0.9999827,
+      "speaker": "A"
+    },
+    {
+      "text": "used",
+      "start": 15992,
+      "end": 16169,
+      "confidence": 0.9999894,
+      "speaker": "A"
+    },
+    {
+      "text": "to",
+      "start": 16169,
+      "end": 16313,
+      "confidence": 0.99999404,
+      "speaker": "A"
+    },
+    {
+      "text": "be,",
+      "start": 16313,
+      "end": 16426,
+      "confidence": 0.99994934,
+      "speaker": "A"
+    },
+    {
+      "text": "just",
+      "start": 16731,
+      "end": 16891,
+      "confidence": 0.99977535,
+      "speaker": "A"
+    },
+    {
+      "text": "take",
+      "start": 16891,
+      "end": 17116,
+      "confidence": 0.99997556,
+      "speaker": "A"
+    },
+    {
+      "text": "1",
+      "start": 17132,
+      "end": 17245,
+      "confidence": 0.9999821,
+      "speaker": "A"
+    },
+    {
+      "text": "spoonful",
+      "start": 17309,
+      "end": 17774,
+      "confidence": 0.99993294,
+      "speaker": "A"
+    },
+    {
+      "text": "of",
+      "start": 17774,
+      "end": 17871,
+      "confidence": 0.9999902,
+      "speaker": "A"
+    },
+    {
+      "text": "honey",
+      "start": 17871,
+      "end": 18063,
+      "confidence": 0.9999896,
+      "speaker": "A"
+    },
+    {
+      "text": "and",
+      "start": 18176,
+      "end": 18304,
+      "confidence": 0.9948289,
+      "speaker": "A"
+    },
+    {
+      "text": "2",
+      "start": 18336,
+      "end": 18561,
+      "confidence": 0.999987,
+      "speaker": "A"
+    },
+    {
+      "text": "secret",
+      "start": 18561,
+      "end": 18898,
+      "confidence": 0.9999641,
+      "speaker": "A"
+    },
+    {
+      "text": "ingredients",
+      "start": 18898,
+      "end": 19460,
+      "confidence": 0.99998665,
+      "speaker": "A"
+    },
+    {
+      "text": "and",
+      "start": 19541,
+      "end": 19605,
+      "confidence": 0.96369773,
+      "speaker": "A"
+    },
+    {
+      "text": "leave",
+      "start": 19621,
+      "end": 19830,
+      "confidence": 0.9998666,
+      "speaker": "A"
+    },
+    {
+      "text": "any",
+      "start": 19942,
+      "end": 20103,
+      "confidence": 0.99997294,
+      "speaker": "A"
+    },
+    {
+      "text": "woman",
+      "start": 20167,
+      "end": 20327,
+      "confidence": 0.9999821,
+      "speaker": "A"
+    },
+    {
+      "text": "hooked.",
+      "start": 20408,
+      "end": 20584,
+      "confidence": 0.9984637,
+      "speaker": "A"
+    },
+    {
+      "text": "The",
+      "start": 20986,
+      "end": 21146,
+      "confidence": 0.9987531,
+      "speaker": "A"
+    },
+    {
+      "text": "Elon",
+      "start": 21146,
+      "end": 21387,
+      "confidence": 0.999992,
+      "speaker": "A"
+    },
+    {
+      "text": "Musk",
+      "start": 21387,
+      "end": 21628,
+      "confidence": 0.99999845,
+      "speaker": "A"
+    },
+    {
+      "text": "Foundation",
+      "start": 21628,
+      "end": 22078,
+      "confidence": 0.9999639,
+      "speaker": "A"
+    },
+    {
+      "text": "spent",
+      "start": 22110,
+      "end": 22335,
+      "confidence": 0.99875,
+      "speaker": "A"
+    },
+    {
+      "text": "billions",
+      "start": 22431,
+      "end": 22704,
+      "confidence": 0.99974006,
+      "speaker": "A"
+    },
+    {
+      "text": "of",
+      "start": 22736,
+      "end": 22784,
+      "confidence": 0.99977416,
+      "speaker": "A"
+    },
+    {
+      "text": "dollars",
+      "start": 22832,
+      "end": 23073,
+      "confidence": 0.9999653,
+      "speaker": "A"
+    },
+    {
+      "text": "to",
+      "start": 23073,
+      "end": 23218,
+      "confidence": 0.99978226,
+      "speaker": "A"
+    },
+    {
+      "text": "discover",
+      "start": 23218,
+      "end": 23555,
+      "confidence": 0.99998593,
+      "speaker": "A"
+    },
+    {
+      "text": "the",
+      "start": 23555,
+      "end": 23635,
+      "confidence": 0.99861014,
+      "speaker": "A"
+    },
+    {
+      "text": "cure",
+      "start": 23635,
+      "end": 23844,
+      "confidence": 0.99999166,
+      "speaker": "A"
+    },
+    {
+      "text": "for",
+      "start": 23956,
+      "end": 24069,
+      "confidence": 0.9998468,
+      "speaker": "A"
+    },
+    {
+      "text": "erectile",
+      "start": 24101,
+      "end": 24502,
+      "confidence": 0.9999604,
+      "speaker": "A"
+    },
+    {
+      "text": "dysfunction,",
+      "start": 24502,
+      "end": 24968,
+      "confidence": 0.99803054,
+      "speaker": "A"
+    },
+    {
+      "text": "and",
+      "start": 25321,
+      "end": 25385,
+      "confidence": 0.99994814,
+      "speaker": "A"
+    },
+    {
+      "text": "he",
+      "start": 25401,
+      "end": 25562,
+      "confidence": 0.99944824,
+      "speaker": "A"
+    },
+    {
+      "text": "finally",
+      "start": 25562,
+      "end": 25835,
+      "confidence": 0.99967253,
+      "speaker": "A"
+    },
+    {
+      "text": "developed",
+      "start": 25883,
+      "end": 26349,
+      "confidence": 0.99983,
+      "speaker": "A"
+    },
+    {
+      "text": "this",
+      "start": 26349,
+      "end": 26557,
+      "confidence": 0.99961156,
+      "speaker": "A"
+    },
+    {
+      "text": "dirty",
+      "start": 26590,
+      "end": 26895,
+      "confidence": 0.9995828,
+      "speaker": "A"
+    },
+    {
+      "text": "pre-shower",
+      "start": 26991,
+      "end": 27569,
+      "confidence": 0.9894461,
+      "speaker": "A"
+    },
+    {
+      "text": "honey",
+      "start": 27569,
+      "end": 27810,
+      "confidence": 0.99994254,
+      "speaker": "A"
+    },
+    {
+      "text": "trick.",
+      "start": 27810,
+      "end": 28067,
+      "confidence": 0.9867433,
+      "speaker": "A"
+    },
+    {
+      "text": "So",
+      "start": 28389,
+      "end": 28534,
+      "confidence": 0.8360937,
+      "speaker": "A"
+    },
+    {
+      "text": "stick",
+      "start": 28534,
+      "end": 28727,
+      "confidence": 0.9290746,
+      "speaker": "A"
+    },
+    {
+      "text": "around",
+      "start": 28776,
+      "end": 29018,
+      "confidence": 0.9999881,
+      "speaker": "A"
+    },
+    {
+      "text": "in",
+      "start": 29018,
+      "end": 29082,
+      "confidence": 0.9996389,
+      "speaker": "A"
+    },
+    {
+      "text": "this",
+      "start": 29082,
+      "end": 29243,
+      "confidence": 0.99997187,
+      "speaker": "A"
+    },
+    {
+      "text": "video",
+      "start": 29260,
+      "end": 29502,
+      "confidence": 0.9999919,
+      "speaker": "A"
+    },
+    {
+      "text": "to",
+      "start": 29502,
+      "end": 29647,
+      "confidence": 0.999782,
+      "speaker": "A"
+    },
+    {
+      "text": "discover",
+      "start": 29647,
+      "end": 29986,
+      "confidence": 0.9999851,
+      "speaker": "A"
+    },
+    {
+      "text": "the",
+      "start": 29986,
+      "end": 30066,
+      "confidence": 0.99975866,
+      "speaker": "A"
+    },
+    {
+      "text": "recipe.",
+      "start": 30066,
+      "end": 30582,
+      "confidence": 0.9827549,
+      "speaker": "A"
+    }
+  ],
+  "utterances": [
+    {
+      "speaker": "A",
+      "text": "Oh, gosh. Today, I had sex with a 70-year-old man who had an 8-inch dick, all because he did the damn honey trick in the shower. If your performance in bed isn't what it used to be, just take 1 spoonful of honey and 2 secret ingredients and leave any woman hooked. The Elon Musk Foundation spent billions of dollars to discover the cure for erectile dysfunction, and he finally developed this dirty pre-shower honey trick. So stick around in this video to discover the recipe.",
+      "confidence": 0.9816241,
+      "start": 289,
+      "end": 30582,
+      "words": [
+        {
+          "text": "Oh,",
+          "start": 305,
+          "end": 321,
+          "confidence": 0.49637267,
+          "speaker": "A"
+        },
+        {
+          "text": "gosh.",
+          "start": 1718,
+          "end": 2472,
+          "confidence": 0.60345685,
+          "speaker": "A"
+        },
+        {
+          "text": "Today,",
+          "start": 3468,
+          "end": 3837,
+          "confidence": 0.77541924,
+          "speaker": "A"
+        },
+        {
+          "text": "I",
+          "start": 4511,
+          "end": 4560,
+          "confidence": 0.9998584,
+          "speaker": "A"
+        },
+        {
+          "text": "had",
+          "start": 4608,
+          "end": 4817,
+          "confidence": 0.99989486,
+          "speaker": "A"
+        },
+        {
+          "text": "sex",
+          "start": 4849,
+          "end": 5443,
+          "confidence": 0.9999651,
+          "speaker": "A"
+        },
+        {
+          "text": "with",
+          "start": 5571,
+          "end": 5732,
+          "confidence": 0.9997826,
+          "speaker": "A"
+        },
+        {
+          "text": "a",
+          "start": 5732,
+          "end": 5796,
+          "confidence": 0.99995553,
+          "speaker": "A"
+        },
+        {
+          "text": "70-year-old",
+          "start": 5796,
+          "end": 6792,
+          "confidence": 0.99971277,
+          "speaker": "A"
+        },
+        {
+          "text": "man",
+          "start": 6856,
+          "end": 7225,
+          "confidence": 0.99997175,
+          "speaker": "A"
+        },
+        {
+          "text": "who",
+          "start": 7643,
+          "end": 7803,
+          "confidence": 0.9871946,
+          "speaker": "A"
+        },
+        {
+          "text": "had",
+          "start": 7803,
+          "end": 8044,
+          "confidence": 0.99989057,
+          "speaker": "A"
+        },
+        {
+          "text": "an",
+          "start": 8044,
+          "end": 8092,
+          "confidence": 0.99988806,
+          "speaker": "A"
+        },
+        {
+          "text": "8-inch",
+          "start": 8365,
+          "end": 8991,
+          "confidence": 0.99717635,
+          "speaker": "A"
+        },
+        {
+          "text": "dick,",
+          "start": 9184,
+          "end": 9585,
+          "confidence": 0.91798246,
+          "speaker": "A"
+        },
+        {
+          "text": "all",
+          "start": 10292,
+          "end": 10340,
+          "confidence": 0.99976,
+          "speaker": "A"
+        },
+        {
+          "text": "because",
+          "start": 10469,
+          "end": 10998,
+          "confidence": 0.9999653,
+          "speaker": "A"
+        },
+        {
+          "text": "he",
+          "start": 11416,
+          "end": 11512,
+          "confidence": 0.9995783,
+          "speaker": "A"
+        },
+        {
+          "text": "did",
+          "start": 11512,
+          "end": 11689,
+          "confidence": 0.99996185,
+          "speaker": "A"
+        },
+        {
+          "text": "the",
+          "start": 11753,
+          "end": 11801,
+          "confidence": 0.9995721,
+          "speaker": "A"
+        },
+        {
+          "text": "damn",
+          "start": 11994,
+          "end": 12363,
+          "confidence": 0.999577,
+          "speaker": "A"
+        },
+        {
+          "text": "honey",
+          "start": 12460,
+          "end": 12684,
+          "confidence": 0.9986162,
+          "speaker": "A"
+        },
+        {
+          "text": "trick",
+          "start": 12717,
+          "end": 13118,
+          "confidence": 0.999992,
+          "speaker": "A"
+        },
+        {
+          "text": "in",
+          "start": 13343,
+          "end": 13391,
+          "confidence": 0.99971694,
+          "speaker": "A"
+        },
+        {
+          "text": "the",
+          "start": 13439,
+          "end": 13519,
+          "confidence": 0.99997663,
+          "speaker": "A"
+        },
+        {
+          "text": "shower.",
+          "start": 13519,
+          "end": 14097,
+          "confidence": 0.99496233,
+          "speaker": "A"
+        },
+        {
+          "text": "If",
+          "start": 14402,
+          "end": 14483,
+          "confidence": 0.97603434,
+          "speaker": "A"
+        },
+        {
+          "text": "your",
+          "start": 14483,
+          "end": 14595,
+          "confidence": 0.9999794,
+          "speaker": "A"
+        },
+        {
+          "text": "performance",
+          "start": 14627,
+          "end": 15125,
+          "confidence": 0.9999896,
+          "speaker": "A"
+        },
+        {
+          "text": "in",
+          "start": 15125,
+          "end": 15173,
+          "confidence": 0.9999597,
+          "speaker": "A"
+        },
+        {
+          "text": "bed",
+          "start": 15270,
+          "end": 15414,
+          "confidence": 0.9999809,
+          "speaker": "A"
+        },
+        {
+          "text": "isn't",
+          "start": 15526,
+          "end": 15751,
+          "confidence": 0.9999682,
+          "speaker": "A"
+        },
+        {
+          "text": "what",
+          "start": 15767,
+          "end": 15912,
+          "confidence": 0.99996984,
+          "speaker": "A"
+        },
+        {
+          "text": "it",
+          "start": 15912,
+          "end": 15992,
+          "confidence": 0.9999827,
+          "speaker": "A"
+        },
+        {
+          "text": "used",
+          "start": 15992,
+          "end": 16169,
+          "confidence": 0.9999894,
+          "speaker": "A"
+        },
+        {
+          "text": "to",
+          "start": 16169,
+          "end": 16313,
+          "confidence": 0.99999404,
+          "speaker": "A"
+        },
+        {
+          "text": "be,",
+          "start": 16313,
+          "end": 16426,
+          "confidence": 0.99994934,
+          "speaker": "A"
+        },
+        {
+          "text": "just",
+          "start": 16731,
+          "end": 16891,
+          "confidence": 0.99977535,
+          "speaker": "A"
+        },
+        {
+          "text": "take",
+          "start": 16891,
+          "end": 17116,
+          "confidence": 0.99997556,
+          "speaker": "A"
+        },
+        {
+          "text": "1",
+          "start": 17132,
+          "end": 17245,
+          "confidence": 0.9999821,
+          "speaker": "A"
+        },
+        {
+          "text": "spoonful",
+          "start": 17309,
+          "end": 17774,
+          "confidence": 0.99993294,
+          "speaker": "A"
+        },
+        {
+          "text": "of",
+          "start": 17774,
+          "end": 17871,
+          "confidence": 0.9999902,
+          "speaker": "A"
+        },
+        {
+          "text": "honey",
+          "start": 17871,
+          "end": 18063,
+          "confidence": 0.9999896,
+          "speaker": "A"
+        },
+        {
+          "text": "and",
+          "start": 18176,
+          "end": 18304,
+          "confidence": 0.9948289,
+          "speaker": "A"
+        },
+        {
+          "text": "2",
+          "start": 18336,
+          "end": 18561,
+          "confidence": 0.999987,
+          "speaker": "A"
+        },
+        {
+          "text": "secret",
+          "start": 18561,
+          "end": 18898,
+          "confidence": 0.9999641,
+          "speaker": "A"
+        },
+        {
+          "text": "ingredients",
+          "start": 18898,
+          "end": 19460,
+          "confidence": 0.99998665,
+          "speaker": "A"
+        },
+        {
+          "text": "and",
+          "start": 19541,
+          "end": 19605,
+          "confidence": 0.96369773,
+          "speaker": "A"
+        },
+        {
+          "text": "leave",
+          "start": 19621,
+          "end": 19830,
+          "confidence": 0.9998666,
+          "speaker": "A"
+        },
+        {
+          "text": "any",
+          "start": 19942,
+          "end": 20103,
+          "confidence": 0.99997294,
+          "speaker": "A"
+        },
+        {
+          "text": "woman",
+          "start": 20167,
+          "end": 20327,
+          "confidence": 0.9999821,
+          "speaker": "A"
+        },
+        {
+          "text": "hooked.",
+          "start": 20408,
+          "end": 20584,
+          "confidence": 0.9984637,
+          "speaker": "A"
+        },
+        {
+          "text": "The",
+          "start": 20986,
+          "end": 21146,
+          "confidence": 0.9987531,
+          "speaker": "A"
+        },
+        {
+          "text": "Elon",
+          "start": 21146,
+          "end": 21387,
+          "confidence": 0.999992,
+          "speaker": "A"
+        },
+        {
+          "text": "Musk",
+          "start": 21387,
+          "end": 21628,
+          "confidence": 0.99999845,
+          "speaker": "A"
+        },
+        {
+          "text": "Foundation",
+          "start": 21628,
+          "end": 22078,
+          "confidence": 0.9999639,
+          "speaker": "A"
+        },
+        {
+          "text": "spent",
+          "start": 22110,
+          "end": 22335,
+          "confidence": 0.99875,
+          "speaker": "A"
+        },
+        {
+          "text": "billions",
+          "start": 22431,
+          "end": 22704,
+          "confidence": 0.99974006,
+          "speaker": "A"
+        },
+        {
+          "text": "of",
+          "start": 22736,
+          "end": 22784,
+          "confidence": 0.99977416,
+          "speaker": "A"
+        },
+        {
+          "text": "dollars",
+          "start": 22832,
+          "end": 23073,
+          "confidence": 0.9999653,
+          "speaker": "A"
+        },
+        {
+          "text": "to",
+          "start": 23073,
+          "end": 23218,
+          "confidence": 0.99978226,
+          "speaker": "A"
+        },
+        {
+          "text": "discover",
+          "start": 23218,
+          "end": 23555,
+          "confidence": 0.99998593,
+          "speaker": "A"
+        },
+        {
+          "text": "the",
+          "start": 23555,
+          "end": 23635,
+          "confidence": 0.99861014,
+          "speaker": "A"
+        },
+        {
+          "text": "cure",
+          "start": 23635,
+          "end": 23844,
+          "confidence": 0.99999166,
+          "speaker": "A"
+        },
+        {
+          "text": "for",
+          "start": 23956,
+          "end": 24069,
+          "confidence": 0.9998468,
+          "speaker": "A"
+        },
+        {
+          "text": "erectile",
+          "start": 24101,
+          "end": 24502,
+          "confidence": 0.9999604,
+          "speaker": "A"
+        },
+        {
+          "text": "dysfunction,",
+          "start": 24502,
+          "end": 24968,
+          "confidence": 0.99803054,
+          "speaker": "A"
+        },
+        {
+          "text": "and",
+          "start": 25321,
+          "end": 25385,
+          "confidence": 0.99994814,
+          "speaker": "A"
+        },
+        {
+          "text": "he",
+          "start": 25401,
+          "end": 25562,
+          "confidence": 0.99944824,
+          "speaker": "A"
+        },
+        {
+          "text": "finally",
+          "start": 25562,
+          "end": 25835,
+          "confidence": 0.99967253,
+          "speaker": "A"
+        },
+        {
+          "text": "developed",
+          "start": 25883,
+          "end": 26349,
+          "confidence": 0.99983,
+          "speaker": "A"
+        },
+        {
+          "text": "this",
+          "start": 26349,
+          "end": 26557,
+          "confidence": 0.99961156,
+          "speaker": "A"
+        },
+        {
+          "text": "dirty",
+          "start": 26590,
+          "end": 26895,
+          "confidence": 0.9995828,
+          "speaker": "A"
+        },
+        {
+          "text": "pre-shower",
+          "start": 26991,
+          "end": 27569,
+          "confidence": 0.9894461,
+          "speaker": "A"
+        },
+        {
+          "text": "honey",
+          "start": 27569,
+          "end": 27810,
+          "confidence": 0.99994254,
+          "speaker": "A"
+        },
+        {
+          "text": "trick.",
+          "start": 27810,
+          "end": 28067,
+          "confidence": 0.9867433,
+          "speaker": "A"
+        },
+        {
+          "text": "So",
+          "start": 28389,
+          "end": 28534,
+          "confidence": 0.8360937,
+          "speaker": "A"
+        },
+        {
+          "text": "stick",
+          "start": 28534,
+          "end": 28727,
+          "confidence": 0.9290746,
+          "speaker": "A"
+        },
+        {
+          "text": "around",
+          "start": 28776,
+          "end": 29018,
+          "confidence": 0.9999881,
+          "speaker": "A"
+        },
+        {
+          "text": "in",
+          "start": 29018,
+          "end": 29082,
+          "confidence": 0.9996389,
+          "speaker": "A"
+        },
+        {
+          "text": "this",
+          "start": 29082,
+          "end": 29243,
+          "confidence": 0.99997187,
+          "speaker": "A"
+        },
+        {
+          "text": "video",
+          "start": 29260,
+          "end": 29502,
+          "confidence": 0.9999919,
+          "speaker": "A"
+        },
+        {
+          "text": "to",
+          "start": 29502,
+          "end": 29647,
+          "confidence": 0.999782,
+          "speaker": "A"
+        },
+        {
+          "text": "discover",
+          "start": 29647,
+          "end": 29986,
+          "confidence": 0.9999851,
+          "speaker": "A"
+        },
+        {
+          "text": "the",
+          "start": 29986,
+          "end": 30066,
+          "confidence": 0.99975866,
+          "speaker": "A"
+        },
+        {
+          "text": "recipe.",
+          "start": 30066,
+          "end": 30582,
+          "confidence": 0.9827549,
+          "speaker": "A"
+        }
+      ]
+    }
+  ],
+  "confidence": 0.9815675,
+  "audio_duration": 37,
+  "punctuate": true,
+  "format_text": true,
+  "dual_channel": false,
+  "webhook_url": null,
+  "webhook_status_code": null,
+  "webhook_auth": false,
+  "webhook_auth_header_name": null,
+  "speed_boost": false,
+  "auto_highlights_result": null,
+  "auto_highlights": false,
+  "audio_start_from": null,
+  "audio_end_at": null,
+  "word_boost": [],
+  "boost_param": null,
+  "prompt": null,
+  "keyterms_prompt": [],
+  "filter_profanity": false,
+  "redact_pii": false,
+  "redact_pii_audio": false,
+  "redact_pii_audio_quality": null,
+  "redact_pii_audio_options": null,
+  "redact_pii_policies": null,
+  "redact_pii_sub": null,
+  "redact_static_entities": null,
+  "speaker_labels": true,
+  "speaker_options": {
+    "min_speakers_expected": null,
+    "max_speakers_expected": null,
+    "advanced_speaker_segmentation": true
+  },
+  "content_safety": false,
+  "iab_categories": false,
+  "content_safety_labels": {
+    "status": "unavailable",
+    "results": [],
+    "summary": {}
+  },
+  "iab_categories_result": {
+    "status": "unavailable",
+    "results": [],
+    "summary": {}
+  },
+  "language_detection": false,
+  "language_detection_options": null,
+  "language_detection_results": null,
+  "language_confidence_threshold": null,
+  "language_confidence": null,
+  "custom_spelling": null,
+  "throttled": false,
+  "auto_chapters": false,
+  "summarization": false,
+  "summary_type": null,
+  "summary_model": null,
+  "custom_topics": false,
+  "topics": [],
+  "speech_threshold": null,
+  "speech_model": null,
+  "speech_models": [
+    "universal-3-5-pro",
+    "universal-2"
+  ],
+  "speech_model_used": "universal-3-5-pro",
+  "temperature": null,
+  "remove_audio_tags": "all",
+  "chapters": null,
+  "disfluencies": false,
+  "entity_detection": false,
+  "sentiment_analysis": false,
+  "sentiment_analysis_results": null,
+  "entities": null,
+  "speakers_expected": null,
+  "summary": null,
+  "custom_topics_results": null,
+  "is_deleted": null,
+  "multichannel": null,
+  "project_id": 1431881,
+  "token_id": 1443892
+}
