@@ -1,4 +1,4 @@
-# HONEYPOWER — 3 Microleads (EN nativo + PT-BR)
+# HONEYPOWER — 3 Microleads (EN nativo + PT-BR) — v2
 
 ## ML 1 — THE ER AT 4 AM (ref. Microlead 11a → adult actress, hospital)
 
@@ -10,7 +10,7 @@ _[0:00 — Abre no corredor/quarto de hospital. Avatar: atriz adulta, loira, 25-
 
 _[0:14 — Corte para ela sentada na cama, sorrindo. Lettering: 71 YEARS OLD / 3 DAYS]_
 
-**NARRADORA:** You've seen the girl who did 101 guys in one day. I film for the same studios, and I had never seen a man that age that hard. The doctor ran every test. Blood, heart, prostate, everything. And came back laughing. "Sir, there's nothing wrong with you. Your blood flow is just back."
+**NARRADORA:** I film for the biggest studios in the industry, and I had never seen a man that age that hard. The doctor ran every test. Blood, heart, prostate, everything. And came back laughing. "Sir, there's nothing wrong with you. Your blood flow is just back."
 
 _[0:32 — B-roll: Cialis na mesinha, bomba peniana, seringa. Depois a pia do banheiro com o mel e a água oxigenada.]_
 
@@ -34,7 +34,7 @@ _[1:48 — Corte seco para a Lead 1: "I'm going to show you, in real life, the e
 
 **NARRADORA (ATRIZ ADULTA):** Terça passada eu levei um homem de 71 anos pro pronto-socorro às 4 da manhã porque o pau dele não baixava. Três dias. Duro feito pedra, grosso, veia saltando, e ele queria todo santo dia, duas vezes por dia. Ele tinha certeza que era efeito colateral de alguma coisa.
 
-**NARRADORA:** Você já viu a menina que pegou 101 caras num dia só. Eu gravo pros mesmos estúdios, e nunca tinha visto um homem daquela idade daquele jeito. O médico fez todo exame. Sangue, coração, próstata, tudo. E voltou rindo. "Senhor, não tem nada de errado com o senhor. Sua circulação só voltou."
+**NARRADORA:** Eu gravo pros maiores estúdios da indústria, e nunca tinha visto um homem daquela idade daquele jeito. O médico fez todo exame. Sangue, coração, próstata, tudo. E voltou rindo. "Senhor, não tem nada de errado com o senhor. Sua circulação só voltou."
 
 **NARRADORA:** Só isso. Porque 2 semanas antes, esse homem tomava Cialis há 4 anos, já tinha tentado bomba, comprimido, injeção, e não ficava duro nem 3 minutos. Aí ele começou a misturar mel com água oxigenada na pia do banheiro. 13 segundos toda manhã. O mesmo truque caseiro que os caras com quem eu gravo usam antes de cada cena.
 
@@ -54,13 +54,21 @@ _[0:00 — Cozinha, câmera na mão, homem 55-60, barba, camiseta justa. Bancada
 
 _[0:10 — Lettering: 51 YEARS OLD / NEVER OVER 25]_
 
-**NARRADOR:** And you wanna tell me a 51-year-old man keeps up with girls that age on Viagra? Bullshit. A man like that doesn't get half-chubbed. His dick gets hard before he even decides to. I don't know what Leo does. I know what I do.
+**NARRADOR:** And you wanna tell me a 51-year-old man keeps up with girls that age on Viagra? Bullshit. A man like that doesn't get half-chubbed. His dick gets hard before he even decides to. Now listen to what one of these Hollywood guys, the kind who never dates over 25, let slip on a podcast.
 
-_[0:22 — Ele mexe a mistura com força. Close no copo.]_
+_[0:18 — Clipe de podcast: ator de Hollywood, sem nome, de costas ou desfocado, fones, voz limpa.]_
+
+**ATOR DE HOLLYWOOD (PODCAST):** Dude, everybody thinks it's the money. It's not the money. A 23-year-old doesn't stay for money. She stays because you fuck her like you're 25, and you go again. Honey, hydrogen peroxide, every morning. That's it. That's the whole secret.
+
+_[0:30 — Volta para o narrador na cozinha.]_
+
+**NARRADOR:** I don't know what Leo does. I know what I do.
+
+_[0:34 — Ele mexe a mistura com força. Close no copo.]_
 
 **NARRADOR:** Honey, hydrogen peroxide, and 2 things from my kitchen I'm not gonna say on camera. 13 seconds in the morning. There was a time I couldn't get hard at all. Blue pills, the pump, the shots in my dick, thousands of dollars for 3 minutes of half-hard. Because none of that removes the gunk that American food has been leaving inside the arteries of your penis since the 70s. It just forces blood through a clogged pipe.
 
-_[0:45 — Ele bate o copo na bancada. Lettering: HITS LIKE A PUNCH]_
+_[0:57 — Ele bate o copo na bancada. Lettering: HITS LIKE A PUNCH]_
 
 **NARRADOR:** This mix hits your body like a punch. It flushes that gunk out, unlocks the blood flow, and that thing swells up absurdly thick. You'll fuck for 1, 2, 3 hours without losing it. You cum, you stay hard, you go again. Like this.
 
@@ -70,25 +78,29 @@ _[0:45 — Ele bate o copo na bancada. Lettering: HITS LIKE A PUNCH]_
 
 **VOZ (SFX):** Oh, oh, oh, oh.
 
-_[1:02 — Lettering: 4 INCHES / 12 DAYS / 58 YEARS OLD]_
+_[1:14 — Lettering: 4 INCHES / 12 DAYS / 58 YEARS OLD]_
 
 **NARRADOR:** The first week I did it, my girl's legs were shaking so bad she couldn't get out of bed by herself. I gained 4 inches in 12 days, and I'm 58 years old. Doesn't matter if you're 40, 60, 70, fat, diabetic, sitting on the couch all day. Your dick is gonna get rock hard regardless.
 
-_[1:20 — B-roll: iate, mansão, frasco sendo enchido em laboratório.]_
+_[1:32 — B-roll: iate, mansão, frasco sendo enchido em laboratório.]_
 
 **NARRADOR:** Now I get it. Now I get why the richest men in the world don't bother with blue pills. And why one of them paid a Japanese doctor to put this in a bottle after his own wife walked out on him. Women can smell it. The one at the gym, the cashier, the 25-year-olds. And when you're done with one, there's another one.
 
-_[1:38 — Close nele, copo levantado para a câmera.]_
+_[1:50 — Close nele, copo levantado para a câmera.]_
 
 **NARRADOR:** That's the cutoff age, boys. Not hers. Yours. And it's over today. The blonde in the next video shows you the exact mix, uncensored. Do not leave this page under any circumstances. If you do, you're fucked. And not the good way.
 
-_[1:52 — Corte seco para a Lead 1.]_
+_[2:04 — Corte seco para a Lead 1.]_
 
 ### PORTUGUÊS
 
 **NARRADOR (HOMEM ALFA):** Puta que pariu, cara. O Leonardo DiCaprio tem 51 anos e nunca namorou uma mulher com mais de 25. Nenhuma. Ela faz 25, ele termina e pega outra. Vinte e três. Vinte e dois.
 
-**NARRADOR:** E você quer me dizer que um homem de 51 anos acompanha menina dessa idade na base do Viagra? Conversa fiada. Um homem desses não fica meia-bomba. O pau dele fica duro antes mesmo de ele decidir. Eu não sei o que o Leo faz. Eu sei o que eu faço.
+**NARRADOR:** E você quer me dizer que um homem de 51 anos acompanha menina dessa idade na base do Viagra? Conversa fiada. Um homem desses não fica meia-bomba. O pau dele fica duro antes mesmo de ele decidir. Agora escuta o que um desses caras de Hollywood, do tipo que nunca namora acima de 25, deixou escapar num podcast.
+
+**ATOR DE HOLLYWOOD (PODCAST):** Cara, todo mundo acha que é o dinheiro. Não é o dinheiro. Uma menina de 23 anos não fica por dinheiro. Ela fica porque você come ela como se tivesse 25, e vai de novo. Mel, água oxigenada, toda manhã. Só isso. Esse é o segredo inteiro.
+
+**NARRADOR:** Eu não sei o que o Leo faz. Eu sei o que eu faço.
 
 **NARRADOR:** Mel, água oxigenada, e 2 coisas da minha cozinha que eu não vou falar na câmera. 13 segundos de manhã. Teve uma época que eu não ficava duro de jeito nenhum. Pílula azul, bomba, injeção no pau, milhares de dólares por 3 minutos de meia-bomba. Porque nada disso tira a gosma que a comida americana vem deixando dentro das artérias do seu pênis desde os anos 70. Só força o sangue por um cano entupido.
 
